@@ -11,6 +11,8 @@ dependencies = [
     "alembic>=1.13",
     "sqlalchemy>=2.0",
     "psycopg[binary]>=3.2",
+    "torch>=2.14",
+    "numpy>=2.5.5",
 ]
 
 [dependency-groups]
@@ -62,3 +64,13 @@ markers = [
     "gee: needs Earth Engine credentials (skipped without them)",
     "docker: needs the docker compose stack running",
 ]
+
+# Windows dev machine: CUDA 13.2 build (driver supports up to CUDA 13.3).
+# Other platforms (CI on Linux) resolve torch from PyPI / the CPU index.
+[[tool.uv.index]]
+name = "pytorch-cu132"
+url = "https://download.pytorch.org/whl/cu132"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu132", marker = "sys_platform == 'win32'" }
