@@ -103,3 +103,58 @@ def group_scenes(records: Iterable[dict[str, Any]]) -> dict[tuple[str, int, str]
         key = (str(r["datetime"])[:10], int(r["sat:relative_orbit"]), str(r["sat:orbit_state"]))
         groups[key].append(str(r["id"]))
     return {k: sorted(v) for k, v in sorted(groups.items())}
+
+
+# --- aligned loading (odc-stac) ------------------------------------------------------------------
+
+RTC_NODATA = -32768.0
+
+
+def s1_block_to_int16(
+    lin: npt.NDArray[np.floating[Any]],
+    *,
+    min_linear: float = 1e-6,
+    scale: float = 0.01,
+    nodata_in: float = RTC_NODATA,
+    nodata_out: int = -32768,
+) -> npt.NDArray[np.int16]:
+    """One block of RTC linear gamma0 -> int16 dB. Invalid = NaN, the -32768 fill value that
+    odc-stac leaves outside a scene footprint, or non-positive power (not physical)."""
+    invalid = np.isnan(lin) | (lin == nodata_in) | (lin <= 0)
+    db = linear_to_db(np.where(invalid, np.float32(np.nan), lin), min_linear)
+    return db_to_int16(db, scale, nodata_out)
+
+
+def load_s1_group(items: list[Any], geobox: Any, *, chunk: int = 512) -> da.Array:
+    """Lazy (2, y, x) float32 linear VV/VH for ONE group (same date + orbit) on ``geobox``.
+
+    Bilinear resampling is right for continuous backscatter. ``groupby='solar_day'`` merges
+    the consecutive frames of one pass; more than one day in a group means a grouping bug.
+    """
+    import odc.stac
+
+    ds = odc.stac.load(
+        items,
+        bands=["vv", "vh"],
+        geobox=geobox,
+        chunks={"x": chunk, "y": chunk},
+        groupby="solar_day",
+        resampling="bilinear",
+    )
+    if ds.sizes["time"] != 1:
+        raise ValueError(f"expected one solar day per S1 group, got {ds.sizes['time']}")
+    arr: da.Array = ds.to_dataarray("band").isel(time=0).data
+    return arr
+
+
+def s1_int16_lazy(
+    lin: da.Array, *, min_linear: float = 1e-6, scale: float = 0.01, nodata_out: int = -32768
+) -> da.Array:
+    out: da.Array = lin.map_blocks(
+        s1_block_to_int16,
+        dtype=np.int16,
+        min_linear=min_linear,
+        scale=scale,
+        nodata_out=nodata_out,
+    )
+    return out
