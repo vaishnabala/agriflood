@@ -21,8 +21,9 @@ class Grid(_Frozen):
 
 
 class Speckle(_Frozen):
-    method: Literal["lee", "refined_lee", "none"]
+    method: Literal["lee", "none"]
     size: int = Field(ge=3)
+    enl: float = Field(gt=0)
 
 
 class S1Config(_Frozen):
