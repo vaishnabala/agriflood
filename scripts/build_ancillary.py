@@ -30,18 +30,20 @@ def main(keys: list[str]) -> None:
     for key, ev in load_events().events.items():
         if keys and key not in keys:
             continue
-        bbox, _ = event_aoi(ev, gdf)
+        bbox, sel = event_aoi(ev, gdf)
+        mask = None if sel is None else sel.geometry.union_all()
         out_dir = ROOT / "data" / "interim" / "cogs" / key
         record: dict[str, object] = {
             "event": key,
             "bbox": [round(v, 4) for v in bbox],
+            "masked_to_districts": list(ev.districts),
             "layers": {},
         }
         for name, coll, asset, dtf, kind, nodata in LAYERS:
             items = find_items(coll, bbox, datetime=dtf)
             path = mosaic_to_cog(
                 signed_hrefs(items, asset, pc.sign), bbox, out_dir / f"{name}.tif",
-                kind=kind, nodata=nodata,
+                kind=kind, nodata=nodata, mask_geom=mask,
             )  # fmt: skip
             assert_cog(path)
             layers = record["layers"]

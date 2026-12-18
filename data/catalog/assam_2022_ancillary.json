@@ -14,12 +14,12 @@
      512
     ],
     "bounds": [
-     90.60463,
-     25.67304,
-     93.37113,
-     26.74854
+     90.6045,
+     25.67275,
+     93.37125,
+     26.74875
     ],
-    "bytes": 6608535,
+    "bytes": 4872581,
     "compression": "DEFLATE",
     "crs": "EPSG:4326",
     "dtype": "uint8",
@@ -33,8 +33,8 @@
     "path": "jrc_gsw_occurrence.tif",
     "shape": [
      1,
-     4302,
-     11066
+     4304,
+     11067
     ]
    },
    "items": [
@@ -48,12 +48,12 @@
      512
     ],
     "bounds": [
-     90.60463,
-     25.672957,
-     93.371047,
-     26.74854
+     90.604583,
+     25.672917,
+     93.371083,
+     26.748583
     ],
-    "bytes": 35433932,
+    "bytes": 16376820,
     "compression": "DEFLATE",
     "crs": "EPSG:4326",
     "dtype": "uint8",
@@ -68,8 +68,8 @@
     "path": "worldcover_2021.tif",
     "shape": [
      1,
-     12907,
-     33197
+     12908,
+     33198
     ]
    },
    "items": [
@@ -77,5 +77,13 @@
     "ESA_WorldCover_10m_2021_v200_N24E093"
    ]
   }
- }
+ },
+ "masked_to_districts": [
+  "Barpeta",
+  "Nalbari",
+  "Nagaon",
+  "Morigaon",
+  "Kamrup",
+  "Darrang"
+ ]
 }
