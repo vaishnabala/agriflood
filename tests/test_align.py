@@ -85,3 +85,32 @@ def test_peak_memory_bounded_by_window_not_grid(tmp_path: Path) -> None:
     assert peak < max(0.6 * whole, 16 * 2**20), (
         f"peak {peak / 2**20:.1f} MiB vs whole {whole / 2**20:.1f} MiB"
     )
+
+
+def test_windows_outside_valid_geom_are_skipped_without_computing(tmp_path: Path) -> None:
+    gb = event_geobox(box(91.80, 26.20, 91.90, 26.30), "EPSG:32646", 10)
+    h, w = gb.height, gb.width
+    computed: list[tuple[int, int]] = []
+
+    def block(x: np.ndarray, block_info: dict | None = None) -> np.ndarray:
+        loc = block_info[0]["array-location"]  # type: ignore[index]
+        computed.append((loc[1][0], loc[2][0]))
+        return np.full(x.shape, 7, dtype=np.int16)
+
+    lazy = da.zeros((1, h, w), chunks=(1, 256, 256), dtype="int16").map_blocks(block, dtype="int16")
+    # valid data only in the left third of the grid (like a scene footprint)
+    left = to_crs(box(91.80, 26.20, 91.833, 26.30), "EPSG:4326", "EPSG:32646")
+    out = write_masked_cog(
+        lazy, gb, tmp_path / "v.tif", nodata=-1, kind="continuous", valid_geom=left,
+        window=256, workers=2,
+    )  # fmt: skip
+    with rasterio.open(out) as ds:
+        arr = ds.read(1)
+    assert (arr[:, : w // 4] == 7).all()  # inside the footprint: computed
+    assert (arr[:, -w // 4 :] == -1).all()  # far outside: nodata
+    assert computed and max(c for _, c in computed) < w  # something was computed ...
+    n_all = len(list(windows(h, w, 256)))
+    assert (
+        len({(r, c) for r, c in computed}) < n_all * 4
+    )  # ... but far fewer chunks than a full pass
+    assert all(c < w * 0.6 for _, c in computed)  # no chunk computed in the far-right windows

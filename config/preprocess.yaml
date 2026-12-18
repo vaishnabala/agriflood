@@ -18,6 +18,9 @@ s1:
     enl: 4.4                  # equivalent number of looks for IW GRDH (estimate; check in Phase 2 notes)
     size: 5
   # Scenes are grouped into one mosaic per (date, relative orbit, orbit state).
+  # Groups covering less than this share of the district area are skipped (bbox search returns
+  # scenes that only touch the buffered box).
+  min_district_coverage: 0.05
 
 s2:
   bands: [B02, B03, B04, B08, B11, B12]
@@ -42,5 +45,6 @@ chips:
   min_valid_frac: 0.5
 
 compute:
-  dask_workers: 4
+  dask_workers: 4            # CPU-bound steps (filters, indices)
+  io_workers: 16             # reading COGs over HTTP is latency-bound: many concurrent reads
   chunk_px: 2048

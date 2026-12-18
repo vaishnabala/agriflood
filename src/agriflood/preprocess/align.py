@@ -14,7 +14,7 @@ from __future__ import annotations
 
 import shutil
 import tempfile
-from collections.abc import Iterator
+from collections.abc import Callable, Iterator
 from pathlib import Path
 from typing import Any
 
@@ -27,7 +27,9 @@ from odc.geo.geobox import GeoBox
 from pyproj import Transformer
 from rasterio.features import geometry_mask
 from rasterio.windows import Window
+from rasterio.windows import bounds as window_bounds
 from rasterio.windows import transform as window_transform
+from shapely.geometry import box
 from shapely.geometry.base import BaseGeometry
 
 from agriflood.data.cog import Kind, translate_to_cog
@@ -72,12 +74,17 @@ def write_masked_cog(
     nodata: float,
     kind: Kind,
     mask_geom: BaseGeometry | None = None,
+    valid_geom: BaseGeometry | None = None,
     window: int = 2048,
     workers: int = 4,
     descriptions: tuple[str, ...] | None = None,
+    progress: Callable[[int, int, int], None] | None = None,
 ) -> Path:
     """Compute ``lazy`` (bands, y, x) window by window, mask outside ``mask_geom`` (in the grid's
-    CRS) to ``nodata``, and write a COG. Peak memory ~ one window, not the AOI."""
+    CRS) to ``nodata``, and write a COG. Peak memory ~ one window, not the AOI.
+
+    ``valid_geom`` (grid CRS) is where data can exist at all (e.g. the scene footprint): windows
+    that do not touch it are written as nodata WITHOUT being computed, which skips the reads."""
     if lazy.ndim != 3 or tuple(lazy.shape[1:]) != (geobox.height, geobox.width):
         raise ValueError(f"array {lazy.shape} does not match geobox {geobox.shape}")
     bands = lazy.shape[0]
@@ -92,11 +99,23 @@ def write_masked_cog(
             if descriptions:
                 for i, d in enumerate(descriptions, start=1):
                     dst.set_band_description(i, d)
-            for w in windows(geobox.height, geobox.width, window):
+            all_windows = list(windows(geobox.height, geobox.width, window))
+            computed = 0
+            for n, w in enumerate(all_windows, start=1):
+                if progress is not None:
+                    progress(n, len(all_windows), computed)
                 rs, cs = (
                     slice(int(w.row_off), int(w.row_off + w.height)),
                     slice(int(w.col_off), int(w.col_off + w.width)),
                 )
+                if valid_geom is not None and not valid_geom.intersects(
+                    box(*window_bounds(w, geobox.affine))
+                ):
+                    dst.write(
+                        np.full((bands, int(w.height), int(w.width)), nodata, lazy.dtype), window=w
+                    )
+                    continue
+                computed += 1
                 block: npt.NDArray[Any] = lazy[:, rs, cs].compute(
                     scheduler="threads", num_workers=workers
                 )

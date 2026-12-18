@@ -33,6 +33,7 @@ class S1Config(_Frozen):
     nodata_int16: int
     min_linear: float = Field(gt=0)
     speckle: Speckle
+    min_district_coverage: float = Field(ge=0, le=1)
 
 
 class S2Config(_Frozen):
@@ -60,6 +61,7 @@ class ChipsConfig(_Frozen):
 
 class ComputeConfig(_Frozen):
     dask_workers: int = Field(ge=1)
+    io_workers: int = Field(ge=1)
     chunk_px: int = Field(ge=256)
 
 

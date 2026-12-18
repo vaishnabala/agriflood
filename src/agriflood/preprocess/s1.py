@@ -16,6 +16,8 @@ import dask.array as da
 import numpy as np
 import numpy.typing as npt
 from scipy.ndimage import uniform_filter
+from shapely.geometry.base import BaseGeometry
+from shapely.ops import unary_union
 
 Array = npt.NDArray[np.floating[Any]]
 
@@ -89,6 +91,29 @@ def lee_filter_dask(x: da.Array, size: int = 5, enl: float = 4.4) -> da.Array:
         lee_filter, depth=depth, boundary="reflect", dtype=np.float32, size=size, enl=enl
     )
     return out
+
+
+def footprint_coverage(footprints: Iterable[BaseGeometry], region: BaseGeometry) -> float:
+    """Share of ``region``'s area covered by the union of ``footprints`` (same CRS, projected)."""
+    feet = list(footprints)
+    if not feet or region.area == 0:
+        return 0.0
+    covered: float = unary_union(feet).intersection(region).area
+    return covered / float(region.area)
+
+
+Group = tuple[str, int, str]
+
+
+def pair_pre_flood(pre: Iterable[Group], flood: Iterable[Group]) -> list[tuple[Group, Group]]:
+    """Pre/flood group pairs that share relative orbit AND orbit state (same viewing geometry).
+
+    Different orbits see the ground at different incidence angles, so backscatter differs even
+    without a flood; only same-orbit pairs are valid for change detection. Ordered by orbit.
+    """
+    flood_by = {(o, st): g for g in sorted(flood) for (_, o, st) in [g]}
+    pairs = [(p, flood_by[(p[1], p[2])]) for p in sorted(pre) if (p[1], p[2]) in flood_by]
+    return sorted(pairs, key=lambda t: (t[0][1], t[0][2]))
 
 
 def group_scenes(records: Iterable[dict[str, Any]]) -> dict[tuple[str, int, str], list[str]]:

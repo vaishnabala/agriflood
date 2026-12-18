@@ -115,3 +115,36 @@ def test_group_scenes_by_date_orbit_state() -> None:
     assert g[("2022-07-14", 19, "descending")] == ["a", "b"]
     assert g[("2022-07-14", 129, "ascending")] == ["c"]
     assert len(g) == 2
+
+
+def test_footprint_coverage_union_and_partial() -> None:
+    from shapely.geometry import box
+
+    from agriflood.preprocess.s1 import footprint_coverage
+
+    region = box(0, 0, 10, 10)
+    assert footprint_coverage([box(0, 0, 5, 10)], region) == pytest.approx(0.5)
+    # two overlapping frames are a union, not a sum
+    assert footprint_coverage([box(0, 0, 6, 10), box(4, 0, 10, 10)], region) == pytest.approx(1.0)
+    assert (
+        footprint_coverage([box(20, 20, 30, 30)], region) == 0.0
+    )  # touches the bbox, not the region
+    assert footprint_coverage([], region) == 0.0
+
+
+def test_pair_pre_flood_requires_same_orbit_and_state() -> None:
+    from agriflood.preprocess.s1 import pair_pre_flood
+
+    pre = [("2022-07-02", 92, "descending"), ("2022-07-07", 165, "descending")]
+    flood = [
+        ("2022-07-14", 92, "descending"),
+        ("2022-07-16", 129, "ascending"),  # no matching pre-flood scene -> not a pair
+        ("2022-07-19", 165, "descending"),
+    ]
+    pairs = pair_pre_flood(pre, flood)
+    assert pairs == [
+        (("2022-07-02", 92, "descending"), ("2022-07-14", 92, "descending")),
+        (("2022-07-07", 165, "descending"), ("2022-07-19", 165, "descending")),
+    ]
+    # same orbit number but different state (ascending vs descending) is NOT the same geometry
+    assert pair_pre_flood([("d", 41, "ascending")], [("e", 41, "descending")]) == []
