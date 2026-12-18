@@ -8,5 +8,15 @@
   "key": "cogs/assam_2022/worldcover_2021.tif",
   "bytes": 16376820,
   "uri": "s3://agriflood/cogs/assam_2022/worldcover_2021.tif"
+ },
+ {
+  "key": "cogs/godavari_2022/jrc_gsw_occurrence.tif",
+  "bytes": 4399315,
+  "uri": "s3://agriflood/cogs/godavari_2022/jrc_gsw_occurrence.tif"
+ },
+ {
+  "key": "cogs/godavari_2022/worldcover_2021.tif",
+  "bytes": 40111041,
+  "uri": "s3://agriflood/cogs/godavari_2022/worldcover_2021.tif"
  }
 ]

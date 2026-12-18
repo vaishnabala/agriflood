@@ -1,0 +1,93 @@
+{
+ "bbox": [
+  79.5229,
+  16.2588,
+  82.6542,
+  18.9331
+ ],
+ "event": "godavari_2022",
+ "layers": {
+  "jrc_gsw_occurrence": {
+   "cog": {
+    "blocks": [
+     512,
+     512
+    ],
+    "bounds": [
+     79.52275,
+     16.25875,
+     82.65425,
+     18.93325
+    ],
+    "bytes": 4399315,
+    "compression": "DEFLATE",
+    "crs": "EPSG:4326",
+    "dtype": "uint8",
+    "nodata": 255.0,
+    "overviews": [
+     2,
+     4,
+     8,
+     16,
+     32
+    ],
+    "path": "jrc_gsw_occurrence.tif",
+    "shape": [
+     1,
+     10698,
+     12526
+    ]
+   },
+   "items": [
+    "70E_20Nv1_3_2020",
+    "80E_20Nv1_3_2020"
+   ]
+  },
+  "worldcover_2021": {
+   "cog": {
+    "blocks": [
+     512,
+     512
+    ],
+    "bounds": [
+     79.522917,
+     16.25875,
+     82.65425,
+     18.933167
+    ],
+    "bytes": 40111041,
+    "compression": "DEFLATE",
+    "crs": "EPSG:4326",
+    "dtype": "uint8",
+    "nodata": 0.0,
+    "overviews": [
+     2,
+     4,
+     8,
+     16,
+     32,
+     64
+    ],
+    "path": "worldcover_2021.tif",
+    "shape": [
+     1,
+     32093,
+     37576
+    ]
+   },
+   "items": [
+    "ESA_WorldCover_10m_2021_v200_N15E078",
+    "ESA_WorldCover_10m_2021_v200_N15E081",
+    "ESA_WorldCover_10m_2021_v200_N18E078",
+    "ESA_WorldCover_10m_2021_v200_N18E081"
+   ]
+  }
+ },
+ "masked_to_districts": [
+  "East Godavari",
+  "West Godavari",
+  "Bhadradri",
+  "Mulugu",
+  "Jayashankar"
+ ]
+}

@@ -7,9 +7,8 @@ flood water from Sentinel-1 SAR (fused with Sentinel-2 where cloud-free), finds 
 Primary event: Godavari floods, July 2022. Domain-shift test: Assam (Brahmaputra) floods, June 2022.
 Event AOIs and dates live in [config/events.yaml](config/events.yaml).
 
-> Status: **Phase 0 (setup) complete. Phase 1 (data access and catalog) in progress:** district-derived AOIs,
-> STAC item catalogs, Sen1Floods11 hand-labelled chips and Assam land-cover/water COGs are in place; Godavari
-> COGs are pending. No models yet.
+> Status: **Phases 0 and 1 complete:** district-derived AOIs, STAC item catalogs, Sen1Floods11 hand-labelled
+> chips, and WorldCover/JRC COGs for both events are in place. No models yet.
 
 ## Quick start (Windows, uv, Docker)
 
@@ -46,8 +45,8 @@ against the original pages before any redistribution of derived data.
 uv run python scripts/load_boundaries.py ADM2 ADM3   # boundaries -> PostGIS, provenance catalog
 uv run python scripts/build_catalog.py               # STAC item IDs -> data/catalog/*.json
 uv run python scripts/fetch_sen1floods11.py          # MD5-verified chips + manifest (1.7 GB)
-uv run python scripts/build_ancillary.py assam_2022  # WorldCover/JRC COGs, masked to districts
-uv run python scripts/upload_cogs.py assam_2022      # COGs -> MinIO (served by TiTiler)
+uv run python scripts/build_ancillary.py            # WorldCover/JRC COGs for both events, masked to districts
+uv run python scripts/upload_cogs.py                # COGs -> MinIO (served by TiTiler)
 ```
 
 ## Results
