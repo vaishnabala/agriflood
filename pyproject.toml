@@ -36,6 +36,7 @@ dev = [
     "types-requests>=2.33.0.20261030",
     "types-boto3>=1.45.3",
     "pandas-stubs>=3.1.2.261202",
+    "moto[s3]>=5.2.7",
 ]
 
 [build-system]
