@@ -26,3 +26,20 @@
 - Problem: the official `minio/minio` images are no longer pullable from Docker Hub or quay.io.
 - Choice: Chainguard's MinIO build, pinned by digest (`@sha256:2ef0154c...`, RELEASE.2026-12-14) because only `latest` exists as a tag.
 - Consequence: reproducible; upgrading means deliberately bumping the digest.
+
+## D007 AOI definition
+- Options: hand-drawn bounding boxes, or named districts.
+- Choice: each event lists geoBoundaries ADM2 districts (2021 snapshot); the bbox is derived (+0.05 degrees) and rasters are masked to the district polygons.
+- Consequence: the AOI ties to the district KPI. 2021 boundaries predate the April 2022 Andhra Pradesh reorganisation, so new districts (Konaseema, Alluri Sitharama Raju, Eluru) are contained in, or partly outside, the older polygons. The Assam AOI covers Brahmaputra-valley districts only.
+
+## D008 Boundary resolution
+- Choice: simplified geoBoundaries geometry for AOI selection and PostGIS for now (735 of 736 ADM2, 6,820 of 6,836 ADM3 units).
+- Consequence: Phase 7 zonal statistics must reload full-resolution boundaries.
+
+## D009 Large-raster processing
+- Problem: `rasterio.merge` reads whole source tiles and exhausted memory on a 32 GB machine with limited commit headroom.
+- Choice: own windowed mosaic (2048 px windows), per-window polygon mask, block-wise COG translate; a unit test bounds peak memory.
+- Consequence: memory is independent of AOI size; tiles must share a pixel grid (checked).
+
+## D010 Data provenance
+- Choice: commit STAC item IDs, boundary snapshot URLs and hashes, and the Sen1Floods11 manifest under `data/catalog/`; raw data and COGs stay out of git.
