@@ -9,6 +9,7 @@ from __future__ import annotations
 import base64
 import csv
 import json
+import time
 from collections.abc import Iterable
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -35,6 +36,8 @@ EXPECTED_BANDS = {
     "JRCWaterHand": 1,
     "S1OtsuLabelHand": 1,
 }
+MEMORY_RETRIES = 40
+GRID_TOL_PIXELS = 1e-6  # transform tolerance as a fraction of a pixel
 S1_BAND_ORDER = ("VV", "VH")
 S2_BAND_ORDER = (
     "B1", "B2", "B3", "B4", "B5", "B6", "B7", "B8", "B8A", "B9", "B10", "B11", "B12",
@@ -90,10 +93,15 @@ def download_handlabeled(
 
     def fetch(o: dict[str, Any]) -> str:
         rel = o["name"].removeprefix("v1.1/")
-        download_file(
-            OBJECT_URL.format(name=o["name"]), dest / rel, expected={"md5": md5_hex(o["md5Hash"])}
-        )
-        return str(o["md5Hash"])
+        url = OBJECT_URL.format(name=o["name"])
+        want = {"md5": md5_hex(o["md5Hash"])}
+        for attempt in range(MEMORY_RETRIES):
+            try:
+                download_file(url, dest / rel, expected=want)
+                return str(o["md5Hash"])
+            except MemoryError:  # transient system memory pressure: wait, then resume
+                time.sleep(min(15, 1 + attempt))
+        raise RuntimeError(f"gave up after {MEMORY_RETRIES} memory-pressure retries: {rel}")
 
     with ThreadPoolExecutor(workers) as ex:
         hashes = list(ex.map(fetch, objs))
@@ -145,8 +153,11 @@ def validate_chip(root: Path, chip: str) -> dict[str, Any]:
                 info["water_frac_of_valid"] = (
                     float((lab[valid] == 1).mean()) if valid.any() else 0.0
                 )
-    if len({(str(c), tuple(t), s) for c, t, s in grids}) > 1:
-        raise ValueError(f"{chip}: products are not on an identical grid")
+    if grids:
+        c0, t0, s0 = grids[0]
+        for c, t, sh in grids[1:]:
+            if c != c0 or sh != s0 or not t0.almost_equals(t, precision=GRID_TOL_PIXELS * t0.a):
+                raise ValueError(f"{chip}: products are not on an identical grid")
     return info
 
 

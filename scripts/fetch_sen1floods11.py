@@ -5,6 +5,7 @@ Raw data goes to data/raw/sen1floods11 (git-ignored); the manifest to data/catal
 """
 
 import json
+import os
 import sys
 import time
 from pathlib import Path
@@ -19,7 +20,7 @@ def main(skip_download: bool) -> None:
     prov: dict[str, object] = {}
     if not skip_download:
         t0 = time.time()
-        prov = download_handlabeled(RAW)
+        prov = download_handlabeled(RAW, workers=int(os.environ.get("S1F_WORKERS", "4")))
         prov["download_seconds"] = round(time.time() - t0, 1)
         print("downloaded", prov, flush=True)
     rows = build_manifest(RAW)

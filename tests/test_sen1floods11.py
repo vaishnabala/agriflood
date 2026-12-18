@@ -144,3 +144,9 @@ def test_list_objects_follows_pagination() -> None:
     pager = _Pager()
     out = s1f.list_objects("p/", session=pager)  # type: ignore[arg-type]
     assert [o["name"] for o in out] == ["a", "b"] and len(pager.calls) == 2
+
+
+def test_validate_chip_tolerates_float_noise_in_transform(tmp_path: Path) -> None:
+    make_chip(tmp_path, "Ghana_1")
+    _write(tmp_path / "data/flood_events/HandLabeled/S1Hand/Ghana_1_S1Hand.tif", 2, x0=1e-12)
+    assert s1f.validate_chip(tmp_path, "Ghana_1")["chip"] == "Ghana_1"

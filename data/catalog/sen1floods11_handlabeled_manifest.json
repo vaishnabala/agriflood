@@ -1,0 +1,8476 @@
+[
+ {
+  "chip": "Bolivia_103757",
+  "country": "Bolivia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -13.010354042053223,
+   -19.286884307861328
+  ],
+  "s1_nan_frac": 0.6123390197753906,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "bolivia",
+  "valid_frac": 0.3359870910644531,
+  "water_frac_of_valid": 0.4014896056859339
+ },
+ {
+  "chip": "Bolivia_129334",
+  "country": "Bolivia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -14.148341178894043,
+   -22.668455123901367
+  ],
+  "s1_nan_frac": 0.002857208251953125,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "bolivia",
+  "valid_frac": 0.9071884155273438,
+  "water_frac_of_valid": 0.6586786311991725
+ },
+ {
+  "chip": "Bolivia_195474",
+  "country": "Bolivia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -7.890311241149902,
+   -14.069745063781738
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "bolivia",
+  "valid_frac": 0.9969139099121094,
+  "water_frac_of_valid": 0.005934911129393307
+ },
+ {
+  "chip": "Bolivia_23014",
+  "country": "Bolivia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.365778923034668,
+   -14.458171844482422
+  ],
+  "s1_nan_frac": 0.26163482666015625,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "bolivia",
+  "valid_frac": 0.7990989685058594,
+  "water_frac_of_valid": 0.03713976102616491
+ },
+ {
+  "chip": "Bolivia_233925",
+  "country": "Bolivia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.433744430541992,
+   -14.914525032043457
+  ],
+  "s1_nan_frac": 0.2460784912109375,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "bolivia",
+  "valid_frac": 0.5742530822753906,
+  "water_frac_of_valid": 6.642885137873081e-06
+ },
+ {
+  "chip": "Bolivia_242570",
+  "country": "Bolivia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.874886512756348,
+   -18.593170166015625
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "bolivia",
+  "valid_frac": 0.6695060729980469,
+  "water_frac_of_valid": 0.15581144911598968
+ },
+ {
+  "chip": "Bolivia_290290",
+  "country": "Bolivia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.22034740447998,
+   -15.589996337890625
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "bolivia",
+  "valid_frac": 0.7806129455566406,
+  "water_frac_of_valid": 0.09626502079332268
+ },
+ {
+  "chip": "Bolivia_294583",
+  "country": "Bolivia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.509017944335938,
+   -15.142971992492676
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "bolivia",
+  "valid_frac": 0.497711181640625,
+  "water_frac_of_valid": 0.11502851186461463
+ },
+ {
+  "chip": "Bolivia_312675",
+  "country": "Bolivia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.245465278625488,
+   -14.914450645446777
+  ],
+  "s1_nan_frac": 0.031219482421875,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "bolivia",
+  "valid_frac": 0.602752685546875,
+  "water_frac_of_valid": 0.060598197559617234
+ },
+ {
+  "chip": "Bolivia_314919",
+  "country": "Bolivia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -13.104927062988281,
+   -20.477741241455078
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "bolivia",
+  "valid_frac": 0.7203865051269531,
+  "water_frac_of_valid": 0.4431041330191427
+ },
+ {
+  "chip": "Bolivia_360519",
+  "country": "Bolivia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.286070823669434,
+   -14.082038879394531
+  ],
+  "s1_nan_frac": 0.043567657470703125,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "bolivia",
+  "valid_frac": 0.9692802429199219,
+  "water_frac_of_valid": 0.011023609651660231
+ },
+ {
+  "chip": "Bolivia_379434",
+  "country": "Bolivia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -7.389987468719482,
+   -14.716201782226562
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "bolivia",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.04116058349609375
+ },
+ {
+  "chip": "Bolivia_432776",
+  "country": "Bolivia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.288257598876953,
+   -20.16659164428711
+  ],
+  "s1_nan_frac": 0.19615554809570312,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "bolivia",
+  "valid_frac": 0.5984840393066406,
+  "water_frac_of_valid": 0.4598474080400793
+ },
+ {
+  "chip": "Bolivia_60373",
+  "country": "Bolivia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.509954452514648,
+   -14.97451114654541
+  ],
+  "s1_nan_frac": 0.15569305419921875,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "bolivia",
+  "valid_frac": 0.7591972351074219,
+  "water_frac_of_valid": 0.06270758068325134
+ },
+ {
+  "chip": "Bolivia_76104",
+  "country": "Bolivia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.232943534851074,
+   -14.743095397949219
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "bolivia",
+  "valid_frac": 0.7284736633300781,
+  "water_frac_of_valid": 2.6182808368025554e-05
+ },
+ {
+  "chip": "Ghana_103272",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.208066940307617,
+   -15.214208602905273
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9890327453613281,
+  "water_frac_of_valid": 0.006009202797094909
+ },
+ {
+  "chip": "Ghana_1033830",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.234260559082031,
+   -17.636310577392578
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.8896980285644531,
+  "water_frac_of_valid": 0.4150898901937581
+ },
+ {
+  "chip": "Ghana_1078550",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.804059982299805,
+   -16.405696868896484
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.005367279052734375
+ },
+ {
+  "chip": "Ghana_1089161",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.73398494720459,
+   -15.530671119689941
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9008941650390625,
+  "water_frac_of_valid": 0.012309242729628564
+ },
+ {
+  "chip": "Ghana_11745",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.181268692016602,
+   -15.3925199508667
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Ghana_124834",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.315675735473633,
+   -15.778768539428711
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Ghana_128663",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.53822135925293,
+   -14.799585342407227
+  ],
+  "s1_nan_frac": 0.00281524658203125,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.6459388732910156,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Ghana_132163",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.342558860778809,
+   -14.73102855682373
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.21271133422851562,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Ghana_134751",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.567797660827637,
+   -14.560405731201172
+  ],
+  "s1_nan_frac": 0.8563270568847656,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.164093017578125,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Ghana_135389",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.643798828125,
+   -15.310807228088379
+  ],
+  "s1_nan_frac": 0.90606689453125,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.09393310546875,
+  "water_frac_of_valid": 0.01023391812865497
+ },
+ {
+  "chip": "Ghana_141271",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.331010818481445,
+   -16.137447357177734
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.0062408447265625
+ },
+ {
+  "chip": "Ghana_141910",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -13.331740379333496,
+   -21.393936157226562
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.26950836181640625
+ },
+ {
+  "chip": "Ghana_142312",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.727821350097656,
+   -16.405099868774414
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Ghana_144050",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.278541564941406,
+   -16.662235260009766
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.08983993530273438,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Ghana_146222",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.730420112609863,
+   -14.748420715332031
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.692962646484375,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Ghana_147015",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.22171688079834,
+   -16.07476806640625
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.01346588134765625
+ },
+ {
+  "chip": "Ghana_154838",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.333635330200195,
+   -15.181062698364258
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.16062545776367188,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Ghana_156478",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.180355072021484,
+   -15.210952758789062
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Ghana_161233",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.164978981018066,
+   -16.428714752197266
+  ],
+  "s1_nan_frac": 0.3794708251953125,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.0072174072265625,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Ghana_167233",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.353737831115723,
+   -15.69881534576416
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Ghana_168875",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.037050247192383,
+   -14.10666275024414
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.1594390869140625,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Ghana_187318",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.152618408203125,
+   -15.346023559570312
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Ghana_194723",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.890314102172852,
+   -14.904197692871094
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.18084716796875,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Ghana_234935",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.807188987731934,
+   -14.944891929626465
+  ],
+  "s1_nan_frac": 0.000736236572265625,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.0,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Ghana_247288",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.116082191467285,
+   -15.993132591247559
+  ],
+  "s1_nan_frac": 0.001979827880859375,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.15325164794921875,
+  "water_frac_of_valid": 0.663364365012197
+ },
+ {
+  "chip": "Ghana_24858",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": 0.0,
+  "s1_mean_vv_vh": [
+   -9.102898597717285,
+   -15.185302734375
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.0018463134765625
+ },
+ {
+  "chip": "Ghana_26376",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.7864351272583,
+   -14.852348327636719
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.0,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Ghana_264787",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.946460723876953,
+   -14.974971771240234
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.6941795349121094,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Ghana_277",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.530070304870605,
+   -18.428163528442383
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.0,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Ghana_308249",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.588916778564453,
+   -15.754707336425781
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.03063201904296875
+ },
+ {
+  "chip": "Ghana_313799",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.639304161071777,
+   -14.553845405578613
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.93255615234375,
+  "water_frac_of_valid": 0.06108465868185091
+ },
+ {
+  "chip": "Ghana_319168",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.382734298706055,
+   -17.090988159179688
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.654693603515625,
+  "water_frac_of_valid": 0.2302766512842027
+ },
+ {
+  "chip": "Ghana_359826",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.214927673339844,
+   -16.427188873291016
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.013336181640625
+ },
+ {
+  "chip": "Ghana_362274",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.98459243774414,
+   -16.631832122802734
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9895591735839844,
+  "water_frac_of_valid": 0.07079222997066387
+ },
+ {
+  "chip": "Ghana_406026",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.519256591796875,
+   -17.068378448486328
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.016422271728515625
+ },
+ {
+  "chip": "Ghana_45911",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.218114852905273,
+   -13.985597610473633
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.11165237426757812,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Ghana_495107",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.500617980957031,
+   -16.542400360107422
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.015102386474609375
+ },
+ {
+  "chip": "Ghana_49890",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.66520881652832,
+   -16.151782989501953
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Ghana_5079",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.219123840332031,
+   -14.38720417022705
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.0,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Ghana_53713",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.879926681518555,
+   -16.748865127563477
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Ghana_597288",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.309233665466309,
+   -15.791728973388672
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.02170562744140625
+ },
+ {
+  "chip": "Ghana_61925",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.986480712890625,
+   -14.789855003356934
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.002483367919921875
+ },
+ {
+  "chip": "Ghana_7496",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.02631664276123,
+   -14.956783294677734
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Ghana_8090",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.13876724243164,
+   -15.025970458984375
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.7425918579101562,
+  "water_frac_of_valid": 2.0548015575395805e-05
+ },
+ {
+  "chip": "Ghana_83200",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.746578216552734,
+   -15.711743354797363
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.3746604919433594,
+  "water_frac_of_valid": 0.00542686962276638
+ },
+ {
+  "chip": "Ghana_83483",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.662405967712402,
+   -14.10535717010498
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.0,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Ghana_866994",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -16.517040252685547,
+   -27.775728225708008
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.4482688903808594,
+  "water_frac_of_valid": 0.901796427568483
+ },
+ {
+  "chip": "Ghana_868803",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.963577270507812,
+   -20.15088653564453
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.5495109558105469
+ },
+ {
+  "chip": "Ghana_887131",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.355619430541992,
+   -15.486353874206543
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.038433074951171875
+ },
+ {
+  "chip": "Ghana_895194",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.65170955657959,
+   -14.751070022583008
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9639968872070312,
+  "water_frac_of_valid": 0.03441548677118866
+ },
+ {
+  "chip": "Ghana_953791",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.145381927490234,
+   -16.53156280517578
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.0105743408203125
+ },
+ {
+  "chip": "Ghana_97059",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.111555099487305,
+   -14.094407081604004
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.10449981689453125,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Ghana_97516",
+  "country": "Ghana",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.76539421081543,
+   -17.131805419921875
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.7154655456542969,
+  "water_frac_of_valid": 0.004110794167044333
+ },
+ {
+  "chip": "India_1017769",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -15.863530158996582,
+   -23.19388198852539
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.6598320007324219,
+  "water_frac_of_valid": 0.5673956906070959
+ },
+ {
+  "chip": "India_1018317",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -18.74233055114746,
+   -25.56049346923828
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.7514076232910156,
+  "water_frac_of_valid": 0.7651147088238729
+ },
+ {
+  "chip": "India_1018327",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.113834381103516,
+   -15.635553359985352
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9999923706054688,
+  "water_frac_of_valid": 0.1398059067223108
+ },
+ {
+  "chip": "India_103447",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.408669471740723,
+   -17.75279998779297
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.6239585876464844,
+  "water_frac_of_valid": 0.1649293561659748
+ },
+ {
+  "chip": "India_1050276",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.835447311401367,
+   -16.910785675048828
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9734535217285156,
+  "water_frac_of_valid": 0.19203714951897644
+ },
+ {
+  "chip": "India_1068117",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.619064331054688,
+   -16.333587646484375
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.87628173828125,
+  "water_frac_of_valid": 0.20878317197186042
+ },
+ {
+  "chip": "India_1072277",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.862981796264648,
+   -16.080387115478516
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999923706054688,
+  "water_frac_of_valid": 0.08600682073074899
+ },
+ {
+  "chip": "India_118868",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -7.735340595245361,
+   -14.431830406188965
+  ],
+  "s1_nan_frac": 0.3924140930175781,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.6185455322265625,
+  "water_frac_of_valid": 0.06649480721316328
+ },
+ {
+  "chip": "India_135434",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.66602611541748,
+   -16.658185958862305
+  ],
+  "s1_nan_frac": 0.01250457763671875,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.44689178466796875,
+  "water_frac_of_valid": 0.08802390098164746
+ },
+ {
+  "chip": "India_136196",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.07149887084961,
+   -14.709855079650879
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.8077392578125,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "India_164336",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.03361701965332,
+   -14.825428009033203
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9883918762207031,
+  "water_frac_of_valid": 0.00725971725311751
+ },
+ {
+  "chip": "India_166709",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.598705291748047,
+   -15.563533782958984
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9799728393554688,
+  "water_frac_of_valid": 0.034407187400250686
+ },
+ {
+  "chip": "India_177319",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -7.7037034034729,
+   -14.04730224609375
+  ],
+  "s1_nan_frac": 0.002803802490234375,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9812355041503906,
+  "water_frac_of_valid": 0.006200796967635339
+ },
+ {
+  "chip": "India_179238",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.142166137695312,
+   -16.34528350830078
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.7342605590820312,
+  "water_frac_of_valid": 0.060223813135773734
+ },
+ {
+  "chip": "India_180633",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.972335815429688,
+   -19.96225929260254
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.6277275085449219,
+  "water_frac_of_valid": 0.46041141259761176
+ },
+ {
+  "chip": "India_207862",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.026313781738281,
+   -15.737085342407227
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.7633781433105469,
+  "water_frac_of_valid": 0.10507957924193588
+ },
+ {
+  "chip": "India_244057",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -5.926623821258545,
+   -12.812427520751953
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.6124000549316406,
+  "water_frac_of_valid": 3.114546802294798e-05
+ },
+ {
+  "chip": "India_25540",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.100974082946777,
+   -15.00474739074707
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.7195472717285156,
+  "water_frac_of_valid": 0.06128031809145129
+ },
+ {
+  "chip": "India_265762",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.669768333435059,
+   -15.996465682983398
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.5618896484375,
+  "water_frac_of_valid": 0.057930968933304364
+ },
+ {
+  "chip": "India_273873",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -6.9828338623046875,
+   -13.519569396972656
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.593597412109375,
+  "water_frac_of_valid": 0.03499820060665262
+ },
+ {
+  "chip": "India_285297",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.770485877990723,
+   -16.860261917114258
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9347610473632812,
+  "water_frac_of_valid": 0.14693807592167873
+ },
+ {
+  "chip": "India_287642",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.550055503845215,
+   -18.342004776000977
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.4401283264160156,
+  "water_frac_of_valid": 0.15526491415100063
+ },
+ {
+  "chip": "India_324254",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -7.124773979187012,
+   -13.758966445922852
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.014812469482421875
+ },
+ {
+  "chip": "India_373039",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.260323524475098,
+   -14.704532623291016
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9261436462402344,
+  "water_frac_of_valid": 0.006215426945049694
+ },
+ {
+  "chip": "India_383430",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.815080642700195,
+   -14.821039199829102
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9585227966308594,
+  "water_frac_of_valid": 0.1561182945903029
+ },
+ {
+  "chip": "India_391908",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.233144760131836,
+   -16.028884887695312
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.808074951171875,
+  "water_frac_of_valid": 0.12268684617999169
+ },
+ {
+  "chip": "India_399883",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -15.446122169494629,
+   -21.868240356445312
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9999046325683594,
+  "water_frac_of_valid": 0.5199623071963497
+ },
+ {
+  "chip": "India_44475",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -6.971157073974609,
+   -13.324892044067383
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9924888610839844,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "India_500266",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.254982948303223,
+   -16.799856185913086
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999885559082031,
+  "water_frac_of_valid": 0.1456506231379296
+ },
+ {
+  "chip": "India_533192",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.700235366821289,
+   -19.284128189086914
+  ],
+  "s1_nan_frac": 0.40155792236328125,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.5159645080566406,
+  "water_frac_of_valid": 0.3627908352247943
+ },
+ {
+  "chip": "India_534470",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.106429100036621,
+   -14.52987289428711
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9558486938476562,
+  "water_frac_of_valid": 0.0296683561479826
+ },
+ {
+  "chip": "India_56450",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -7.823119163513184,
+   -14.2980375289917
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.69140625,
+  "water_frac_of_valid": 0.00045241878531073447
+ },
+ {
+  "chip": "India_566697",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.057474136352539,
+   -16.49664306640625
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.8228416442871094,
+  "water_frac_of_valid": 0.06823734486771162
+ },
+ {
+  "chip": "India_570384",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.830606460571289,
+   -15.432419776916504
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.92315673828125,
+  "water_frac_of_valid": 0.060115702479338846
+ },
+ {
+  "chip": "India_591317",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -14.428080558776855,
+   -20.823192596435547
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9386024475097656,
+  "water_frac_of_valid": 0.4634808513751326
+ },
+ {
+  "chip": "India_591549",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.230189323425293,
+   -14.7293062210083
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9373054504394531,
+  "water_frac_of_valid": 0.044988177071250954
+ },
+ {
+  "chip": "India_592446",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.57879638671875,
+   -14.915399551391602
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.8558464050292969,
+  "water_frac_of_valid": 0.04031111408259232
+ },
+ {
+  "chip": "India_59460",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -7.794496059417725,
+   -14.095084190368652
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.7986183166503906,
+  "water_frac_of_valid": 0.001504635710976198
+ },
+ {
+  "chip": "India_624341",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -7.266775608062744,
+   -14.048036575317383
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999923706054688,
+  "water_frac_of_valid": 0.01229867781584027
+ },
+ {
+  "chip": "India_631692",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -7.05855655670166,
+   -13.763168334960938
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.00305938720703125
+ },
+ {
+  "chip": "India_652725",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.080163955688477,
+   -16.54012680053711
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9998092651367188,
+  "water_frac_of_valid": 0.08315718787915787
+ },
+ {
+  "chip": "India_664410",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.329755783081055,
+   -17.12392807006836
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999923706054688,
+  "water_frac_of_valid": 0.051597988876257904
+ },
+ {
+  "chip": "India_691027",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -7.981541633605957,
+   -14.626948356628418
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9690628051757812,
+  "water_frac_of_valid": 0.033042821039703345
+ },
+ {
+  "chip": "India_698338",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.521663665771484,
+   -15.529294967651367
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.86968994140625,
+  "water_frac_of_valid": 0.04358200575478981
+ },
+ {
+  "chip": "India_70352",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.35506534576416,
+   -15.311649322509766
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9125862121582031,
+  "water_frac_of_valid": 0.05512709579524221
+ },
+ {
+  "chip": "India_707886",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.297677993774414,
+   -14.400787353515625
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9799232482910156,
+  "water_frac_of_valid": 0.02206469143299816
+ },
+ {
+  "chip": "India_73419",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.27374267578125,
+   -15.160404205322266
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.6825790405273438,
+  "water_frac_of_valid": 0.034940257301574885
+ },
+ {
+  "chip": "India_747970",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -7.36868953704834,
+   -13.798434257507324
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9403877258300781,
+  "water_frac_of_valid": 0.02031097246843017
+ },
+ {
+  "chip": "India_747992",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.927324295043945,
+   -18.95465850830078
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9997825622558594,
+  "water_frac_of_valid": 0.44764524757046326
+ },
+ {
+  "chip": "India_764946",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -7.669780731201172,
+   -13.884554862976074
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9250717163085938,
+  "water_frac_of_valid": 0.01297308888174118
+ },
+ {
+  "chip": "India_769408",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.874208450317383,
+   -16.175704956054688
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.6710319519042969,
+  "water_frac_of_valid": 0.048787143206353356
+ },
+ {
+  "chip": "India_772630",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -6.752565383911133,
+   -13.420559883117676
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.5925445556640625,
+  "water_frac_of_valid": 0.00865887260834857
+ },
+ {
+  "chip": "India_773682",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.90231704711914,
+   -16.286924362182617
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9643287658691406,
+  "water_frac_of_valid": 0.12246778985177596
+ },
+ {
+  "chip": "India_774689",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.216493606567383,
+   -16.285152435302734
+  ],
+  "s1_nan_frac": 0.0037689208984375,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9078216552734375,
+  "water_frac_of_valid": 0.07922934700394992
+ },
+ {
+  "chip": "India_79637",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.542540550231934,
+   -15.45294189453125
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.019702911376953125
+ },
+ {
+  "chip": "India_80221",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -17.31524658203125,
+   -23.860258102416992
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.5790443420410156,
+  "water_frac_of_valid": 0.7543562614876839
+ },
+ {
+  "chip": "India_804466",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.232978820800781,
+   -17.05763816833496
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999618530273438,
+  "water_frac_of_valid": 0.19161192367262544
+ },
+ {
+  "chip": "India_828067",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.004618644714355,
+   -14.480865478515625
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.69854736328125,
+  "water_frac_of_valid": 0.03819353429445173
+ },
+ {
+  "chip": "India_833266",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.620372772216797,
+   -15.641491889953613
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.8379898071289062,
+  "water_frac_of_valid": 0.08313227782987517
+ },
+ {
+  "chip": "India_842775",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.699554443359375,
+   -15.511550903320312
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9400100708007812,
+  "water_frac_of_valid": 0.02406074231590225
+ },
+ {
+  "chip": "India_869358",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.19919204711914,
+   -16.474281311035156
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.01926422119140625
+ },
+ {
+  "chip": "India_900498",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -13.395038604736328,
+   -21.48923110961914
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.999420166015625,
+  "water_frac_of_valid": 0.4731174997709854
+ },
+ {
+  "chip": "India_91379",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.267105102539062,
+   -17.066314697265625
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999580383300781,
+  "water_frac_of_valid": 0.11289688822086498
+ },
+ {
+  "chip": "India_943439",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.032740592956543,
+   -15.826770782470703
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.95404052734375,
+  "water_frac_of_valid": 0.19036290064615188
+ },
+ {
+  "chip": "India_952728",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.68172836303711,
+   -15.52845573425293
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.7198944091796875,
+  "water_frac_of_valid": 0.03098836346679667
+ },
+ {
+  "chip": "India_956930",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.351934432983398,
+   -15.581332206726074
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9045791625976562,
+  "water_frac_of_valid": 0.16908868553114326
+ },
+ {
+  "chip": "India_979278",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.875587463378906,
+   -16.90207290649414
+  ],
+  "s1_nan_frac": 0.5267829895019531,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.4160652160644531,
+  "water_frac_of_valid": 0.049849178043257024
+ },
+ {
+  "chip": "India_981708",
+  "country": "India",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.010478973388672,
+   -15.08050537109375
+  ],
+  "s1_nan_frac": 0.1509552001953125,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.854583740234375,
+  "water_frac_of_valid": 0.046370031782309036
+ },
+ {
+  "chip": "Mekong_1111068",
+  "country": "Mekong",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.625513076782227,
+   -17.557586669921875
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9998245239257812,
+  "water_frac_of_valid": 0.02842066707872628
+ },
+ {
+  "chip": "Mekong_1149855",
+  "country": "Mekong",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.09408187866211,
+   -15.248767852783203
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.8574485778808594,
+  "water_frac_of_valid": 0.07678789901012123
+ },
+ {
+  "chip": "Mekong_1191208",
+  "country": "Mekong",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.921846389770508,
+   -16.358945846557617
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.771759033203125,
+  "water_frac_of_valid": 0.07545276602475384
+ },
+ {
+  "chip": "Mekong_119477",
+  "country": "Mekong",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.2174072265625,
+   -14.348751068115234
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.995452880859375,
+  "water_frac_of_valid": 0.011481038658450597
+ },
+ {
+  "chip": "Mekong_1248200",
+  "country": "Mekong",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -15.673486709594727,
+   -24.96988296508789
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9955902099609375,
+  "water_frac_of_valid": 0.7838981102579429
+ },
+ {
+  "chip": "Mekong_1282475",
+  "country": "Mekong",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.093847274780273,
+   -15.290115356445312
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.10128402709960938
+ },
+ {
+  "chip": "Mekong_1395593",
+  "country": "Mekong",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.979331970214844,
+   -14.993520736694336
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9984130859375,
+  "water_frac_of_valid": 0.07211685413864775
+ },
+ {
+  "chip": "Mekong_1396181",
+  "country": "Mekong",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -15.369913101196289,
+   -22.57398223876953
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9272079467773438,
+  "water_frac_of_valid": 0.5965844105619142
+ },
+ {
+  "chip": "Mekong_1413877",
+  "country": "Mekong",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.317242622375488,
+   -14.496334075927734
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.980255126953125,
+  "water_frac_of_valid": 0.009775536253541297
+ },
+ {
+  "chip": "Mekong_1439641",
+  "country": "Mekong",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -16.929927825927734,
+   -27.167816162109375
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9997673034667969,
+  "water_frac_of_valid": 0.7547303716761484
+ },
+ {
+  "chip": "Mekong_1443339",
+  "country": "Mekong",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -16.899349212646484,
+   -24.490474700927734
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9999656677246094,
+  "water_frac_of_valid": 0.7354340320827055
+ },
+ {
+  "chip": "Mekong_16233",
+  "country": "Mekong",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.11740493774414,
+   -17.762603759765625
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999542236328125,
+  "water_frac_of_valid": 0.2373269955594891
+ },
+ {
+  "chip": "Mekong_213094",
+  "country": "Mekong",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.639875411987305,
+   -15.127155303955078
+  ],
+  "s1_nan_frac": 0.00289154052734375,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.879608154296875,
+  "water_frac_of_valid": 0.00048138639281129655
+ },
+ {
+  "chip": "Mekong_221789",
+  "country": "Mekong",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.02130126953125,
+   -14.329574584960938
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.8214073181152344,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Mekong_254910",
+  "country": "Mekong",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.779996871948242,
+   -15.333717346191406
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.7839012145996094,
+  "water_frac_of_valid": 0.0006569502907613324
+ },
+ {
+  "chip": "Mekong_269835",
+  "country": "Mekong",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.920215606689453,
+   -15.02441120147705
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.8096160888671875,
+  "water_frac_of_valid": 0.0022757684841402965
+ },
+ {
+  "chip": "Mekong_293769",
+  "country": "Mekong",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.681087493896484,
+   -17.396350860595703
+  ],
+  "s1_nan_frac": 0.00272369384765625,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.8814239501953125,
+  "water_frac_of_valid": 0.13276638102657318
+ },
+ {
+  "chip": "Mekong_333434",
+  "country": "Mekong",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.968172073364258,
+   -15.86842155456543
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.7748908996582031,
+  "water_frac_of_valid": 0.01616674789423678
+ },
+ {
+  "chip": "Mekong_342411",
+  "country": "Mekong",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.541296005249023,
+   -15.819028854370117
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999885559082031,
+  "water_frac_of_valid": 0.1102994190149576
+ },
+ {
+  "chip": "Mekong_382276",
+  "country": "Mekong",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.325104713439941,
+   -14.517341613769531
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9998741149902344,
+  "water_frac_of_valid": 0.037419261305324844
+ },
+ {
+  "chip": "Mekong_424793",
+  "country": "Mekong",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.446599006652832,
+   -14.466938018798828
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9860496520996094,
+  "water_frac_of_valid": 0.015486272036891603
+ },
+ {
+  "chip": "Mekong_45934",
+  "country": "Mekong",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.061294555664062,
+   -14.252143859863281
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9989128112792969,
+  "water_frac_of_valid": 0.0011303793262786462
+ },
+ {
+  "chip": "Mekong_474783",
+  "country": "Mekong",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.191238403320312,
+   -14.992547988891602
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9999046325683594,
+  "water_frac_of_valid": 0.02205105314761616
+ },
+ {
+  "chip": "Mekong_52610",
+  "country": "Mekong",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -16.733396530151367,
+   -25.889944076538086
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.8036537170410156
+ },
+ {
+  "chip": "Mekong_596495",
+  "country": "Mekong",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -19.497163772583008,
+   -27.81001853942871
+  ],
+  "s1_nan_frac": 3.814697265625e-06,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.8754119873046875,
+  "water_frac_of_valid": 0.7719230970350874
+ },
+ {
+  "chip": "Mekong_774566",
+  "country": "Mekong",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -13.396896362304688,
+   -21.193510055541992
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.86871337890625,
+  "water_frac_of_valid": 0.33831149441438907
+ },
+ {
+  "chip": "Mekong_846007",
+  "country": "Mekong",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.631680488586426,
+   -15.913928985595703
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.6257247924804688,
+  "water_frac_of_valid": 0.04593671889288545
+ },
+ {
+  "chip": "Mekong_922373",
+  "country": "Mekong",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.781463623046875,
+   -18.947906494140625
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999771118164062,
+  "water_frac_of_valid": 0.4568776751176861
+ },
+ {
+  "chip": "Mekong_977338",
+  "country": "Mekong",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -13.715065002441406,
+   -20.715492248535156
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.6750411987304688,
+  "water_frac_of_valid": 0.37052294894833804
+ },
+ {
+  "chip": "Mekong_98310",
+  "country": "Mekong",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -15.019452095031738,
+   -22.05443572998047
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.6972160339355469,
+  "water_frac_of_valid": 0.4687122136443965
+ },
+ {
+  "chip": "Nigeria_1095404",
+  "country": "Nigeria",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.089338302612305,
+   -18.562122344970703
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9623832702636719,
+  "water_frac_of_valid": 0.18269562356559896
+ },
+ {
+  "chip": "Nigeria_143329",
+  "country": "Nigeria",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.052656173706055,
+   -16.169158935546875
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9517669677734375,
+  "water_frac_of_valid": 0.011130260521042084
+ },
+ {
+  "chip": "Nigeria_22088",
+  "country": "Nigeria",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.971217155456543,
+   -16.88214874267578
+  ],
+  "s1_nan_frac": 0.20081710815429688,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.8493270874023438,
+  "water_frac_of_valid": 0.002825112510442586
+ },
+ {
+  "chip": "Nigeria_225131",
+  "country": "Nigeria",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.482563018798828,
+   -15.717395782470703
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9203147888183594,
+  "water_frac_of_valid": 0.004687985741228161
+ },
+ {
+  "chip": "Nigeria_31096",
+  "country": "Nigeria",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.998143196105957,
+   -15.005537033081055
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.8296470642089844,
+  "water_frac_of_valid": 0.003751948392317702
+ },
+ {
+  "chip": "Nigeria_35845",
+  "country": "Nigeria",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.116528511047363,
+   -14.099969863891602
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.8126907348632812,
+  "water_frac_of_valid": 0.0013424582946085749
+ },
+ {
+  "chip": "Nigeria_417184",
+  "country": "Nigeria",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.702438354492188,
+   -19.888935089111328
+  ],
+  "s1_nan_frac": 0.4034576416015625,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.22533035278320312,
+  "water_frac_of_valid": 0.02343022566828624
+ },
+ {
+  "chip": "Nigeria_439488",
+  "country": "Nigeria",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.37100601196289,
+   -16.724836349487305
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.87432861328125,
+  "water_frac_of_valid": 0.006404886561954625
+ },
+ {
+  "chip": "Nigeria_529525",
+  "country": "Nigeria",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -15.794513702392578,
+   -23.064998626708984
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.8531608581542969
+ },
+ {
+  "chip": "Nigeria_598959",
+  "country": "Nigeria",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.066136360168457,
+   -17.849611282348633
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.805694580078125,
+  "water_frac_of_valid": 0.22029468580735578
+ },
+ {
+  "chip": "Nigeria_600295",
+  "country": "Nigeria",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -14.4869384765625,
+   -22.27431869506836
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.6930961608886719,
+  "water_frac_of_valid": 0.46045759008426396
+ },
+ {
+  "chip": "Nigeria_707067",
+  "country": "Nigeria",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.116549491882324,
+   -16.00354766845703
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9970054626464844,
+  "water_frac_of_valid": 0.014371037538405029
+ },
+ {
+  "chip": "Nigeria_78061",
+  "country": "Nigeria",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.965106010437012,
+   -15.928182601928711
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.8731307983398438,
+  "water_frac_of_valid": 0.024003215574565504
+ },
+ {
+  "chip": "Nigeria_812045",
+  "country": "Nigeria",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -15.356658935546875,
+   -23.088064193725586
+  ],
+  "s1_nan_frac": 0.002208709716796875,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9045944213867188,
+  "water_frac_of_valid": 0.5065406057334672
+ },
+ {
+  "chip": "Nigeria_81933",
+  "country": "Nigeria",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -14.882616996765137,
+   -21.606021881103516
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9394378662109375,
+  "water_frac_of_valid": 0.7225867753829162
+ },
+ {
+  "chip": "Nigeria_820924",
+  "country": "Nigeria",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.784159660339355,
+   -15.941831588745117
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9999961853027344,
+  "water_frac_of_valid": 0.00448610109749259
+ },
+ {
+  "chip": "Nigeria_952958",
+  "country": "Nigeria",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.140775680541992,
+   -16.03980255126953
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.8685073852539062,
+  "water_frac_of_valid": 0.04275850558254346
+ },
+ {
+  "chip": "Nigeria_984831",
+  "country": "Nigeria",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -17.42426300048828,
+   -24.788637161254883
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9161300659179688,
+  "water_frac_of_valid": 0.9230589861674398
+ },
+ {
+  "chip": "Pakistan_1027214",
+  "country": "Pakistan",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.192419052124023,
+   -20.959213256835938
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.6063766479492188,
+  "water_frac_of_valid": 0.15016545250946792
+ },
+ {
+  "chip": "Pakistan_1036366",
+  "country": "Pakistan",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.233540534973145,
+   -18.380170822143555
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.4210662841796875,
+  "water_frac_of_valid": 0.20540858851241167
+ },
+ {
+  "chip": "Pakistan_132143",
+  "country": "Pakistan",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.133713722229004,
+   -15.422054290771484
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Pakistan_167553",
+  "country": "Pakistan",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.727373123168945,
+   -19.264019012451172
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9426307678222656,
+  "water_frac_of_valid": 0.005900325772444912
+ },
+ {
+  "chip": "Pakistan_210595",
+  "country": "Pakistan",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.648972511291504,
+   -17.95323944091797
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Pakistan_211386",
+  "country": "Pakistan",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.072277069091797,
+   -18.66008758544922
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9742927551269531,
+  "water_frac_of_valid": 0.026855386542941603
+ },
+ {
+  "chip": "Pakistan_246510",
+  "country": "Pakistan",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.913132667541504,
+   -20.478160858154297
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9873085021972656,
+  "water_frac_of_valid": 0.04150036512284742
+ },
+ {
+  "chip": "Pakistan_246718",
+  "country": "Pakistan",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.784595489501953,
+   -17.154048919677734
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.8975143432617188,
+  "water_frac_of_valid": 0.05578932156852744
+ },
+ {
+  "chip": "Pakistan_336228",
+  "country": "Pakistan",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -6.4719743728637695,
+   -15.535663604736328
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.5053367614746094,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Pakistan_35915",
+  "country": "Pakistan",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -13.053171157836914,
+   -21.27227210998535
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.4929847717285156,
+  "water_frac_of_valid": 0.4047031331006786
+ },
+ {
+  "chip": "Pakistan_366265",
+  "country": "Pakistan",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.297735214233398,
+   -19.47815704345703
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.4855766296386719,
+  "water_frac_of_valid": 1.5712029915704958e-05
+ },
+ {
+  "chip": "Pakistan_401863",
+  "country": "Pakistan",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.857956886291504,
+   -19.448822021484375
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9874153137207031,
+  "water_frac_of_valid": 0.012841661998493306
+ },
+ {
+  "chip": "Pakistan_43105",
+  "country": "Pakistan",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.520549774169922,
+   -18.634273529052734
+  ],
+  "s1_nan_frac": 0.002796173095703125,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9982109069824219,
+  "water_frac_of_valid": 0.0010356358077768225
+ },
+ {
+  "chip": "Pakistan_474121",
+  "country": "Pakistan",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.874349594116211,
+   -19.848041534423828
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.6896553039550781,
+  "water_frac_of_valid": 0.049189939653408114
+ },
+ {
+  "chip": "Pakistan_528249",
+  "country": "Pakistan",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.661764144897461,
+   -18.216569900512695
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.29366302490234375,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Pakistan_548910",
+  "country": "Pakistan",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.608957290649414,
+   -17.087371826171875
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.89910888671875,
+  "water_frac_of_valid": 0.014590828864299776
+ },
+ {
+  "chip": "Pakistan_65724",
+  "country": "Pakistan",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.396553993225098,
+   -17.035106658935547
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999961853027344,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Pakistan_664885",
+  "country": "Pakistan",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.370824813842773,
+   -19.73181915283203
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.27851104736328125,
+  "water_frac_of_valid": 0.03263936447062046
+ },
+ {
+  "chip": "Pakistan_667363",
+  "country": "Pakistan",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.635112762451172,
+   -17.268760681152344
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.6198272705078125,
+  "water_frac_of_valid": 0.007502277147288348
+ },
+ {
+  "chip": "Pakistan_694942",
+  "country": "Pakistan",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -13.123828887939453,
+   -22.07377052307129
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.7303009033203125,
+  "water_frac_of_valid": 0.09653475690019013
+ },
+ {
+  "chip": "Pakistan_70625",
+  "country": "Pakistan",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.37983512878418,
+   -19.306930541992188
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.017803192138671875
+ },
+ {
+  "chip": "Pakistan_712873",
+  "country": "Pakistan",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.241174697875977,
+   -15.989541053771973
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.4560737609863281,
+  "water_frac_of_valid": 0.011007301956389003
+ },
+ {
+  "chip": "Pakistan_740461",
+  "country": "Pakistan",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.368392944335938,
+   -19.246610641479492
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.806640625,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Pakistan_760290",
+  "country": "Pakistan",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.781709671020508,
+   -20.44086456298828
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.8907241821289062,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Pakistan_849790",
+  "country": "Pakistan",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.866894721984863,
+   -18.545291900634766
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9812889099121094,
+  "water_frac_of_valid": 0.6682812481777647
+ },
+ {
+  "chip": "Pakistan_909806",
+  "country": "Pakistan",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -7.640549182891846,
+   -14.377265930175781
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.4435997009277344,
+  "water_frac_of_valid": 0.012159570717277081
+ },
+ {
+  "chip": "Pakistan_94095",
+  "country": "Pakistan",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -13.758085250854492,
+   -22.804346084594727
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.6888198852539062,
+  "water_frac_of_valid": 0.296649498809326
+ },
+ {
+  "chip": "Pakistan_9684",
+  "country": "Pakistan",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -7.755878448486328,
+   -16.983715057373047
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.43315887451171875,
+  "water_frac_of_valid": 0.010532804931748128
+ },
+ {
+  "chip": "Paraguay_1019808",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.39263916015625,
+   -16.93207359313965
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.01972198486328125
+ },
+ {
+  "chip": "Paraguay_1029042",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.458206176757812,
+   -18.890987396240234
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.8506927490234375,
+  "water_frac_of_valid": 0.27442108661728043
+ },
+ {
+  "chip": "Paraguay_1029191",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.559597969055176,
+   -17.60977554321289
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9686927795410156,
+  "water_frac_of_valid": 0.19822239374333003
+ },
+ {
+  "chip": "Paraguay_1056717",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.87042236328125,
+   -16.819156646728516
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.01924896240234375
+ },
+ {
+  "chip": "Paraguay_1076204",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.27059555053711,
+   -16.51392936706543
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.011554718017578125
+ },
+ {
+  "chip": "Paraguay_11869",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.809206008911133,
+   -17.407146453857422
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9839363098144531,
+  "water_frac_of_valid": 0.0008606886284422699
+ },
+ {
+  "chip": "Paraguay_126224",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.024848937988281,
+   -20.621746063232422
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.5507736206054688
+ },
+ {
+  "chip": "Paraguay_12870",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.19770622253418,
+   -17.82801055908203
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Paraguay_148318",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.751291275024414,
+   -16.10369110107422
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9158172607421875,
+  "water_frac_of_valid": 0.009284559889368367
+ },
+ {
+  "chip": "Paraguay_149787",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.977672576904297,
+   -17.242698669433594
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.15293502807617188
+ },
+ {
+  "chip": "Paraguay_149830",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.393622398376465,
+   -15.976990699768066
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.993499755859375,
+  "water_frac_of_valid": 0.007322223928735985
+ },
+ {
+  "chip": "Paraguay_153941",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.876886367797852,
+   -17.310693740844727
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.002445220947265625
+ },
+ {
+  "chip": "Paraguay_172476",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.73078727722168,
+   -15.976507186889648
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9999961853027344,
+  "water_frac_of_valid": 0.010738413766532007
+ },
+ {
+  "chip": "Paraguay_179624",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.137924194335938,
+   -15.52861213684082
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9998664855957031,
+  "water_frac_of_valid": 0.0001602386793280658
+ },
+ {
+  "chip": "Paraguay_191503",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.4833345413208,
+   -16.76140594482422
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.00034332275390625
+ },
+ {
+  "chip": "Paraguay_198534",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.229515075683594,
+   -16.91584014892578
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.7457237243652344,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Paraguay_205585",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.05256462097168,
+   -16.353042602539062
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Paraguay_212687",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.805877685546875,
+   -17.438331604003906
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.0583953857421875
+ },
+ {
+  "chip": "Paraguay_215904",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.262516975402832,
+   -16.92727279663086
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.8632965087890625,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Paraguay_224845",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.690464973449707,
+   -17.824968338012695
+  ],
+  "s1_nan_frac": 0.5834999084472656,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.39642333984375,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Paraguay_225187",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.343979835510254,
+   -20.008895874023438
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.000179290771484375
+ },
+ {
+  "chip": "Paraguay_232281",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.19295597076416,
+   -18.798053741455078
+  ],
+  "s1_nan_frac": 0.002872467041015625,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.11244583129882812
+ },
+ {
+  "chip": "Paraguay_24341",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.013607025146484,
+   -18.716745376586914
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.2607460021972656
+ },
+ {
+  "chip": "Paraguay_246154",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.47986888885498,
+   -16.26223373413086
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.0001373291015625
+ },
+ {
+  "chip": "Paraguay_247656",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.262990951538086,
+   -16.510608673095703
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.08001708984375
+ },
+ {
+  "chip": "Paraguay_252217",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.647933959960938,
+   -17.12580108642578
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9757156372070312,
+  "water_frac_of_valid": 0.0011728921173830432
+ },
+ {
+  "chip": "Paraguay_271769",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.0706148147583,
+   -19.0186710357666
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.009967803955078125
+ },
+ {
+  "chip": "Paraguay_280900",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.838407516479492,
+   -16.308551788330078
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9999923706054688,
+  "water_frac_of_valid": 0.025119973144326357
+ },
+ {
+  "chip": "Paraguay_284928",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.045026779174805,
+   -17.614206314086914
+  ],
+  "s1_nan_frac": 0.002960205078125,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Paraguay_305760",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -7.886242389678955,
+   -17.99831771850586
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.16704940795898438
+ },
+ {
+  "chip": "Paraguay_339807",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.91301155090332,
+   -18.272415161132812
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.8187065124511719,
+  "water_frac_of_valid": 0.27044669856816034
+ },
+ {
+  "chip": "Paraguay_34417",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   NaN,
+   NaN
+  ],
+  "s1_nan_frac": 1.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.19083404541015625,
+  "water_frac_of_valid": 1.0
+ },
+ {
+  "chip": "Paraguay_36015",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.868060111999512,
+   -18.519142150878906
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999809265136719,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Paraguay_36146",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.678945541381836,
+   -17.265657424926758
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Paraguay_403081",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.847723960876465,
+   -16.22938346862793
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9530487060546875,
+  "water_frac_of_valid": 0.0048111561184136795
+ },
+ {
+  "chip": "Paraguay_40936",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.746513366699219,
+   -18.103464126586914
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.8214225769042969,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Paraguay_44682",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.361291885375977,
+   -16.13882064819336
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.004993438720703125
+ },
+ {
+  "chip": "Paraguay_470303",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.986227035522461,
+   -17.348350524902344
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.03984832763671875
+ },
+ {
+  "chip": "Paraguay_482517",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.20073127746582,
+   -19.41917610168457
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.99029541015625,
+  "water_frac_of_valid": 0.182788906009245
+ },
+ {
+  "chip": "Paraguay_48673",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.777015686035156,
+   -17.324748992919922
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.000507354736328125
+ },
+ {
+  "chip": "Paraguay_511199",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.129026412963867,
+   -16.393531799316406
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.044036865234375
+ },
+ {
+  "chip": "Paraguay_54421",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.572254180908203,
+   -17.055295944213867
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.000152587890625
+ },
+ {
+  "chip": "Paraguay_581976",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.53234577178955,
+   -20.015338897705078
+  ],
+  "s1_nan_frac": 0.0015106201171875,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.567657470703125
+ },
+ {
+  "chip": "Paraguay_59731",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.2818603515625,
+   -15.539031028747559
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.975250244140625,
+  "water_frac_of_valid": 0.010834871859060612
+ },
+ {
+  "chip": "Paraguay_605682",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.177484512329102,
+   -20.813400268554688
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.28778076171875
+ },
+ {
+  "chip": "Paraguay_62897",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.902442932128906,
+   -18.538280487060547
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.15694427490234375
+ },
+ {
+  "chip": "Paraguay_648632",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.538177490234375,
+   -17.467355728149414
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.07016754150390625
+ },
+ {
+  "chip": "Paraguay_651904",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.817434310913086,
+   -17.37793731689453
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.1035919189453125
+ },
+ {
+  "chip": "Paraguay_657443",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.324624061584473,
+   -18.352659225463867
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.24785614013671875
+ },
+ {
+  "chip": "Paraguay_683296",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.250566482543945,
+   -16.530292510986328
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9902114868164062,
+  "water_frac_of_valid": 0.02854248048756058
+ },
+ {
+  "chip": "Paraguay_721886",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.296806335449219,
+   -16.626888275146484
+  ],
+  "s1_nan_frac": 0.00273895263671875,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.04170989990234375
+ },
+ {
+  "chip": "Paraguay_76868",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.967192649841309,
+   -17.846132278442383
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9999122619628906,
+  "water_frac_of_valid": 0.0674612106622514
+ },
+ {
+  "chip": "Paraguay_7894",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.61956787109375,
+   -16.029415130615234
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.7712821960449219,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Paraguay_790830",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.43081283569336,
+   -16.987918853759766
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9963951110839844,
+  "water_frac_of_valid": 0.12230904406219013
+ },
+ {
+  "chip": "Paraguay_791364",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.050165176391602,
+   -15.63074779510498
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9984397888183594,
+  "water_frac_of_valid": 0.0046077139091065394
+ },
+ {
+  "chip": "Paraguay_792268",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.531922340393066,
+   -16.895214080810547
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.999908447265625,
+  "water_frac_of_valid": 0.005135052647642301
+ },
+ {
+  "chip": "Paraguay_795075",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.785152435302734,
+   -16.216514587402344
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999771118164062,
+  "water_frac_of_valid": 0.01305037804515179
+ },
+ {
+  "chip": "Paraguay_80102",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.008054733276367,
+   -16.184593200683594
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9999961853027344,
+  "water_frac_of_valid": 8.392365998710627e-05
+ },
+ {
+  "chip": "Paraguay_822142",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -13.16077995300293,
+   -19.9935359954834
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.30590057373046875
+ },
+ {
+  "chip": "Paraguay_868895",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.6119384765625,
+   -16.92945671081543
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.6693458557128906,
+  "water_frac_of_valid": 0.08997235915994643
+ },
+ {
+  "chip": "Paraguay_892933",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.62137508392334,
+   -19.17569351196289
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.10135650634765625
+ },
+ {
+  "chip": "Paraguay_896458",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.136381149291992,
+   -18.151752471923828
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9181137084960938,
+  "water_frac_of_valid": 0.2048338443895994
+ },
+ {
+  "chip": "Paraguay_913449",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.352879524230957,
+   -16.51014518737793
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.021045684814453125
+ },
+ {
+  "chip": "Paraguay_921838",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.15742015838623,
+   -19.856422424316406
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.02803802490234375
+ },
+ {
+  "chip": "Paraguay_934240",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -7.928229808807373,
+   -17.941062927246094
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.07765960693359375
+ },
+ {
+  "chip": "Paraguay_989230",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.245938301086426,
+   -18.022567749023438
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.8389434814453125,
+  "water_frac_of_valid": 0.16638020407049708
+ },
+ {
+  "chip": "Paraguay_997480",
+  "country": "Paraguay",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.137574195861816,
+   -17.082536697387695
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.07609176635742188
+ },
+ {
+  "chip": "Somalia_1068756",
+  "country": "Somalia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -13.536615371704102,
+   -19.736337661743164
+  ],
+  "s1_nan_frac": 0.003482818603515625,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.6560249328613281,
+  "water_frac_of_valid": 0.03776755653503747
+ },
+ {
+  "chip": "Somalia_1087508",
+  "country": "Somalia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.754279136657715,
+   -20.828622817993164
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.8123130798339844,
+  "water_frac_of_valid": 0.04705954175530541
+ },
+ {
+  "chip": "Somalia_12849",
+  "country": "Somalia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -14.338459968566895,
+   -22.91187286376953
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.7297592163085938,
+  "water_frac_of_valid": 0.19441511327639022
+ },
+ {
+  "chip": "Somalia_166342",
+  "country": "Somalia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.857494354248047,
+   -17.73672103881836
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.8414344787597656,
+  "water_frac_of_valid": 5.4402770914465245e-05
+ },
+ {
+  "chip": "Somalia_167787",
+  "country": "Somalia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -14.016475677490234,
+   -20.91583824157715
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.8411598205566406,
+  "water_frac_of_valid": 0.0010203850252828734
+ },
+ {
+  "chip": "Somalia_195014",
+  "country": "Somalia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.133272171020508,
+   -16.543302536010742
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.8913040161132812,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Somalia_205466",
+  "country": "Somalia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.640176773071289,
+   -17.401321411132812
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9158439636230469,
+  "water_frac_of_valid": 0.00038736603591258025
+ },
+ {
+  "chip": "Somalia_230192",
+  "country": "Somalia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -13.715394973754883,
+   -19.78095245361328
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.8870010375976562,
+  "water_frac_of_valid": 0.0002494387627837366
+ },
+ {
+  "chip": "Somalia_256539",
+  "country": "Somalia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.942764282226562,
+   -18.599132537841797
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.8440361022949219,
+  "water_frac_of_valid": 0.00010395057376197126
+ },
+ {
+  "chip": "Somalia_295782",
+  "country": "Somalia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.751636505126953,
+   -19.920162200927734
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.774566650390625,
+  "water_frac_of_valid": 0.0799761632717387
+ },
+ {
+  "chip": "Somalia_322855",
+  "country": "Somalia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.28493881225586,
+   -16.104473114013672
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9729156494140625,
+  "water_frac_of_valid": 0.17540894904408652
+ },
+ {
+  "chip": "Somalia_32375",
+  "country": "Somalia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -13.535980224609375,
+   -19.82756996154785
+  ],
+  "s1_nan_frac": 0.00296783447265625,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.51153564453125,
+  "water_frac_of_valid": 7.45734399236368e-06
+ },
+ {
+  "chip": "Somalia_371421",
+  "country": "Somalia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.278141021728516,
+   -19.12347984313965
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.8810501098632812,
+  "water_frac_of_valid": 0.15014591144863657
+ },
+ {
+  "chip": "Somalia_60129",
+  "country": "Somalia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.117568969726562,
+   -18.125829696655273
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.8480682373046875,
+  "water_frac_of_valid": 0.0030452149193040535
+ },
+ {
+  "chip": "Somalia_61368",
+  "country": "Somalia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.326723098754883,
+   -16.916156768798828
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.8124122619628906,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Somalia_626316",
+  "country": "Somalia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -14.064903259277344,
+   -20.294483184814453
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.6450080871582031,
+  "water_frac_of_valid": 0.12849750125676435
+ },
+ {
+  "chip": "Somalia_649376",
+  "country": "Somalia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.172018051147461,
+   -19.234413146972656
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.8160743713378906,
+  "water_frac_of_valid": 0.024246362110793767
+ },
+ {
+  "chip": "Somalia_685158",
+  "country": "Somalia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.716020584106445,
+   -17.495471954345703
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.7025604248046875,
+  "water_frac_of_valid": 0.13712182090654387
+ },
+ {
+  "chip": "Somalia_699062",
+  "country": "Somalia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.336494445800781,
+   -16.71056365966797
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.7751808166503906,
+  "water_frac_of_valid": 0.016190227795028763
+ },
+ {
+  "chip": "Somalia_7931",
+  "country": "Somalia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.779054641723633,
+   -15.407248497009277
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.7704620361328125,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Somalia_886726",
+  "country": "Somalia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.999683380126953,
+   -18.255741119384766
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9995880126953125,
+  "water_frac_of_valid": 0.31673128883054236
+ },
+ {
+  "chip": "Somalia_93023",
+  "country": "Somalia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -13.408103942871094,
+   -19.569339752197266
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.7164955139160156,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Somalia_94102",
+  "country": "Somalia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.20810317993164,
+   -17.18026351928711
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.92071533203125,
+  "water_frac_of_valid": 0.052593636062313556
+ },
+ {
+  "chip": "Somalia_970508",
+  "country": "Somalia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -13.109237670898438,
+   -19.61737060546875
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.8282432556152344,
+  "water_frac_of_valid": 0.17553507523523967
+ },
+ {
+  "chip": "Somalia_989553",
+  "country": "Somalia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.584961891174316,
+   -19.54037094116211
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.4207725524902344,
+  "water_frac_of_valid": 0.02091511563602078
+ },
+ {
+  "chip": "Somalia_992457",
+  "country": "Somalia",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.746231079101562,
+   -19.34246063232422
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.6909942626953125,
+  "water_frac_of_valid": 0.04334768687203268
+ },
+ {
+  "chip": "Spain_1167260",
+  "country": "Spain",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.289141654968262,
+   -18.839160919189453
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999046325683594,
+  "water_frac_of_valid": 0.1622125828345141
+ },
+ {
+  "chip": "Spain_1199913",
+  "country": "Spain",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.750680923461914,
+   -18.08477020263672
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9999961853027344,
+  "water_frac_of_valid": 0.03849044223954101
+ },
+ {
+  "chip": "Spain_2472849",
+  "country": "Spain",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.150306701660156,
+   -16.831298828125
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9985313415527344,
+  "water_frac_of_valid": 7.640615986460829e-05
+ },
+ {
+  "chip": "Spain_2523247",
+  "country": "Spain",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.99553108215332,
+   -17.571022033691406
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9995994567871094,
+  "water_frac_of_valid": 0.009269612538591585
+ },
+ {
+  "chip": "Spain_2594119",
+  "country": "Spain",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.372282981872559,
+   -17.36812973022461
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9994850158691406,
+  "water_frac_of_valid": 0.010980538836452183
+ },
+ {
+  "chip": "Spain_2938657",
+  "country": "Spain",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.202540397644043,
+   -16.913610458374023
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9997329711914062,
+  "water_frac_of_valid": 0.037287178430519624
+ },
+ {
+  "chip": "Spain_3285448",
+  "country": "Spain",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.561073303222656,
+   -19.894973754882812
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.999969482421875,
+  "water_frac_of_valid": 0.2151135288552507
+ },
+ {
+  "chip": "Spain_337094",
+  "country": "Spain",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.276494979858398,
+   -17.528427124023438
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.999664306640625,
+  "water_frac_of_valid": 0.09950163323869707
+ },
+ {
+  "chip": "Spain_4282030",
+  "country": "Spain",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -13.661771774291992,
+   -21.935394287109375
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9999198913574219,
+  "water_frac_of_valid": 0.374370047649386
+ },
+ {
+  "chip": "Spain_4915752",
+  "country": "Spain",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.86152458190918,
+   -18.11032485961914
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.99993896484375,
+  "water_frac_of_valid": 0.0292376243667216
+ },
+ {
+  "chip": "Spain_5650136",
+  "country": "Spain",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -15.67903995513916,
+   -23.146888732910156
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.6545867919921875,
+  "water_frac_of_valid": 0.6072810555024593
+ },
+ {
+  "chip": "Spain_5678382",
+  "country": "Spain",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.540376663208008,
+   -16.73731231689453
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9998970031738281,
+  "water_frac_of_valid": 0.013619872041874431
+ },
+ {
+  "chip": "Spain_5816638",
+  "country": "Spain",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.87308120727539,
+   -16.858423233032227
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9996490478515625,
+  "water_frac_of_valid": 0.0014462778379863539
+ },
+ {
+  "chip": "Spain_5923267",
+  "country": "Spain",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -22.965011596679688,
+   -31.990375518798828
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.8344383239746094,
+  "water_frac_of_valid": 0.9221460801031347
+ },
+ {
+  "chip": "Spain_6095801",
+  "country": "Spain",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.202201843261719,
+   -17.18719482421875
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9996871948242188,
+  "water_frac_of_valid": 0.08675809541253597
+ },
+ {
+  "chip": "Spain_6199994",
+  "country": "Spain",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.09765911102295,
+   -16.843013763427734
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9990768432617188,
+  "water_frac_of_valid": 0.0029896678910432146
+ },
+ {
+  "chip": "Spain_6537196",
+  "country": "Spain",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.218334197998047,
+   -17.433074951171875
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9998550415039062,
+  "water_frac_of_valid": 0.011621252470374582
+ },
+ {
+  "chip": "Spain_6860600",
+  "country": "Spain",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.017607688903809,
+   -17.04454803466797
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9993324279785156,
+  "water_frac_of_valid": 0.0009390424057808366
+ },
+ {
+  "chip": "Spain_716716",
+  "country": "Spain",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.76785945892334,
+   -17.61324119567871
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9997062683105469,
+  "water_frac_of_valid": 0.010089023036093823
+ },
+ {
+  "chip": "Spain_7370579",
+  "country": "Spain",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.362844467163086,
+   -19.10896873474121
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9996223449707031,
+  "water_frac_of_valid": 0.26726325631093895
+ },
+ {
+  "chip": "Spain_7387658",
+  "country": "Spain",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -14.506246566772461,
+   -23.209999084472656
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9996681213378906,
+  "water_frac_of_valid": 0.5838653422728644
+ },
+ {
+  "chip": "Spain_7558720",
+  "country": "Spain",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.745214462280273,
+   -16.45052146911621
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9993896484375,
+  "water_frac_of_valid": 0.008156986686209846
+ },
+ {
+  "chip": "Spain_7604243",
+  "country": "Spain",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.332436561584473,
+   -17.397558212280273
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.999755859375,
+  "water_frac_of_valid": 0.07981913919413919
+ },
+ {
+  "chip": "Spain_7786924",
+  "country": "Spain",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.785388946533203,
+   -16.82036018371582
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9998741149902344,
+  "water_frac_of_valid": 0.014375588968032628
+ },
+ {
+  "chip": "Spain_7856615",
+  "country": "Spain",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.605304718017578,
+   -17.71625328063965
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9991836547851562,
+  "water_frac_of_valid": 0.036792272744626424
+ },
+ {
+  "chip": "Spain_8104659",
+  "country": "Spain",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.573293685913086,
+   -16.43637466430664
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.99993896484375,
+  "water_frac_of_valid": 0.01329121650491363
+ },
+ {
+  "chip": "Spain_8154154",
+  "country": "Spain",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.0825834274292,
+   -16.765243530273438
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999008178710938,
+  "water_frac_of_valid": 0.017480676641817808
+ },
+ {
+  "chip": "Spain_8199661",
+  "country": "Spain",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.462828636169434,
+   -17.152725219726562
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9995880126953125,
+  "water_frac_of_valid": 0.03122471721442855
+ },
+ {
+  "chip": "Spain_8372658",
+  "country": "Spain",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.601255416870117,
+   -20.90958595275879
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9995613098144531,
+  "water_frac_of_valid": 0.35531944937392423
+ },
+ {
+  "chip": "Spain_8565131",
+  "country": "Spain",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.922077178955078,
+   -20.19503402709961
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9997711181640625,
+  "water_frac_of_valid": 0.1997680133087102
+ },
+ {
+  "chip": "Sri-Lanka_101973",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.451571464538574,
+   -17.367477416992188
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9999961853027344,
+  "water_frac_of_valid": 0.011283917556448197
+ },
+ {
+  "chip": "Sri-Lanka_1038087",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.916239738464355,
+   -16.72374153137207
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999961853027344,
+  "water_frac_of_valid": 0.06909206044029403
+ },
+ {
+  "chip": "Sri-Lanka_1049830",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.85062026977539,
+   -15.037222862243652
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.7256813049316406,
+  "water_frac_of_valid": 0.01354654555203356
+ },
+ {
+  "chip": "Sri-Lanka_117737",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.343610763549805,
+   -16.34693145751953
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.025676727294921875
+ },
+ {
+  "chip": "Sri-Lanka_120804",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.87774658203125,
+   -17.513004302978516
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.02654266357421875
+ },
+ {
+  "chip": "Sri-Lanka_132922",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.808929443359375,
+   -17.18161964416504
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.06806564331054688
+ },
+ {
+  "chip": "Sri-Lanka_135713",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -7.237553596496582,
+   -13.399347305297852
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.5124282836914062,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Sri-Lanka_14484",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.43494987487793,
+   -14.97755241394043
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.8850669860839844,
+  "water_frac_of_valid": 0.16751503135573131
+ },
+ {
+  "chip": "Sri-Lanka_152185",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.231280326843262,
+   -15.44180679321289
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.00838470458984375
+ },
+ {
+  "chip": "Sri-Lanka_163406",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.040952682495117,
+   -15.992475509643555
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.01934051513671875
+ },
+ {
+  "chip": "Sri-Lanka_178753",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -7.311301231384277,
+   -13.297550201416016
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9684486389160156,
+  "water_frac_of_valid": 0.0025406403989396273
+ },
+ {
+  "chip": "Sri-Lanka_233609",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.1968355178833,
+   -17.024343490600586
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9808349609375,
+  "water_frac_of_valid": 0.026746266334785315
+ },
+ {
+  "chip": "Sri-Lanka_236030",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -7.42858362197876,
+   -14.000558853149414
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.786163330078125,
+  "water_frac_of_valid": 0.008311983230464656
+ },
+ {
+  "chip": "Sri-Lanka_236628",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.335322380065918,
+   -14.357362747192383
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9999923706054688,
+  "water_frac_of_valid": 0.011753171944976387
+ },
+ {
+  "chip": "Sri-Lanka_249079",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -7.787206649780273,
+   -13.959019660949707
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.6285667419433594,
+  "water_frac_of_valid": 6.675769989379457e-05
+ },
+ {
+  "chip": "Sri-Lanka_31559",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -7.141497611999512,
+   -13.558798789978027
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.8346366882324219,
+  "water_frac_of_valid": 0.0021207065974999427
+ },
+ {
+  "chip": "Sri-Lanka_321316",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.114831924438477,
+   -21.097293853759766
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9999580383300781,
+  "water_frac_of_valid": 0.36967875086311147
+ },
+ {
+  "chip": "Sri-Lanka_377277",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.226472854614258,
+   -14.897322654724121
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9894866943359375,
+  "water_frac_of_valid": 0.033166530448594383
+ },
+ {
+  "chip": "Sri-Lanka_400518",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.02991771697998,
+   -13.903999328613281
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.0090789794921875
+ },
+ {
+  "chip": "Sri-Lanka_450918",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -7.719968795776367,
+   -14.084833145141602
+  ],
+  "s1_nan_frac": 0.5299110412597656,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.37813568115234375,
+  "water_frac_of_valid": 0.04314710570385166
+ },
+ {
+  "chip": "Sri-Lanka_49764",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -7.511283874511719,
+   -13.948614120483398
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9282188415527344,
+  "water_frac_of_valid": 0.010216704270385119
+ },
+ {
+  "chip": "Sri-Lanka_52223",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.49088191986084,
+   -15.318553924560547
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.0
+ },
+ {
+  "chip": "Sri-Lanka_523539",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.963136672973633,
+   -15.657718658447266
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.8334388732910156,
+  "water_frac_of_valid": 0.11291142021503014
+ },
+ {
+  "chip": "Sri-Lanka_534068",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.215154647827148,
+   -26.38091278076172
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.9813995361328125
+ },
+ {
+  "chip": "Sri-Lanka_551926",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.189983367919922,
+   -18.046754837036133
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.07476806640625
+ },
+ {
+  "chip": "Sri-Lanka_55568",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.652586936950684,
+   -14.757686614990234
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.8119888305664062,
+  "water_frac_of_valid": 0.0717285702205226
+ },
+ {
+  "chip": "Sri-Lanka_579082",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.521783828735352,
+   -14.913578987121582
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.7944602966308594,
+  "water_frac_of_valid": 0.06946024978032583
+ },
+ {
+  "chip": "Sri-Lanka_612594",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.40457534790039,
+   -18.86709213256836
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.16450881958007812
+ },
+ {
+  "chip": "Sri-Lanka_63307",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.439509391784668,
+   -18.808246612548828
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.026721954345703125
+ },
+ {
+  "chip": "Sri-Lanka_649970",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.600245475769043,
+   -15.438783645629883
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9950828552246094,
+  "water_frac_of_valid": 0.06648521209100841
+ },
+ {
+  "chip": "Sri-Lanka_653336",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.644344329833984,
+   -17.38467788696289
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999885559082031,
+  "water_frac_of_valid": 0.06859667125707157
+ },
+ {
+  "chip": "Sri-Lanka_713926",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -13.82027816772461,
+   -20.25274658203125
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.999847412109375,
+  "water_frac_of_valid": 0.30715288587736167
+ },
+ {
+  "chip": "Sri-Lanka_748447",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -7.885008811950684,
+   -14.1114501953125
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9505729675292969,
+  "water_frac_of_valid": 0.004891908486397765
+ },
+ {
+  "chip": "Sri-Lanka_845821",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.225729942321777,
+   -26.374462127685547
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9184188842773438,
+  "water_frac_of_valid": 0.9741981574859402
+ },
+ {
+  "chip": "Sri-Lanka_847275",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.533324241638184,
+   -16.400938034057617
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.8825721740722656,
+  "water_frac_of_valid": 0.218118006059794
+ },
+ {
+  "chip": "Sri-Lanka_849649",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.070764541625977,
+   -13.786133766174316
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.8323936462402344,
+  "water_frac_of_valid": 0.008670665927307556
+ },
+ {
+  "chip": "Sri-Lanka_85652",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -7.222631454467773,
+   -13.882854461669922
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.752899169921875,
+  "water_frac_of_valid": 0.009834420980098091
+ },
+ {
+  "chip": "Sri-Lanka_883641",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.601452827453613,
+   -16.011241912841797
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 1.0,
+  "water_frac_of_valid": 0.0514984130859375
+ },
+ {
+  "chip": "Sri-Lanka_916628",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.82887077331543,
+   -16.521699905395508
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9916725158691406,
+  "water_frac_of_valid": 0.31360088628678917
+ },
+ {
+  "chip": "Sri-Lanka_922192",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.487630844116211,
+   -14.77361011505127
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9146995544433594,
+  "water_frac_of_valid": 0.00429555056029827
+ },
+ {
+  "chip": "Sri-Lanka_92824",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.465989112854004,
+   -15.473287582397461
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9403457641601562,
+  "water_frac_of_valid": 0.22470041297169238
+ },
+ {
+  "chip": "Sri-Lanka_956740",
+  "country": "Sri-Lanka",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -8.32131290435791,
+   -14.31579303741455
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.7708320617675781,
+  "water_frac_of_valid": 0.03918463495142748
+ },
+ {
+  "chip": "USA_1010394",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.49618911743164,
+   -17.84387969970703
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999504089355469,
+  "water_frac_of_valid": 0.005649846832309036
+ },
+ {
+  "chip": "USA_1039203",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.230396270751953,
+   -17.379310607910156
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9998779296875,
+  "water_frac_of_valid": 0.006146227566841656
+ },
+ {
+  "chip": "USA_1049586",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.545977592468262,
+   -16.35159683227539
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9996833801269531,
+  "water_frac_of_valid": 0.008097351380022209
+ },
+ {
+  "chip": "USA_1068362",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.032522201538086,
+   -18.06412124633789
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999237060546875,
+  "water_frac_of_valid": 0.11895896598556409
+ },
+ {
+  "chip": "USA_1082482",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.181550025939941,
+   -16.239538192749023
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9999465942382812,
+  "water_frac_of_valid": 0.008415671613321634
+ },
+ {
+  "chip": "USA_11422",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.783906936645508,
+   -18.764678955078125
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999923706054688,
+  "water_frac_of_valid": 0.13740644383578365
+ },
+ {
+  "chip": "USA_114964",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.464570999145508,
+   -16.893543243408203
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999275207519531,
+  "water_frac_of_valid": 0.0013505007153075822
+ },
+ {
+  "chip": "USA_115033",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.960016250610352,
+   -16.672597885131836
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9998664855957031,
+  "water_frac_of_valid": 0.009000072488926363
+ },
+ {
+  "chip": "USA_170264",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.491462707519531,
+   -18.834335327148438
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9993820190429688,
+  "water_frac_of_valid": 0.16617553877747326
+ },
+ {
+  "chip": "USA_179917",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.944021224975586,
+   -16.62009048461914
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9998092651367188,
+  "water_frac_of_valid": 0.0019496821750974841
+ },
+ {
+  "chip": "USA_181263",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.855584144592285,
+   -18.112396240234375
+  ],
+  "s1_nan_frac": 0.20844268798828125,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.7941093444824219,
+  "water_frac_of_valid": 0.0051159863765846345
+ },
+ {
+  "chip": "USA_181503",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.886428833007812,
+   -17.76885223388672
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9998893737792969,
+  "water_frac_of_valid": 0.004555252465520859
+ },
+ {
+  "chip": "USA_19225",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.14529037475586,
+   -17.16783905029297
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9999160766601562,
+  "water_frac_of_valid": 0.005306689251569879
+ },
+ {
+  "chip": "USA_198411",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.920117378234863,
+   -17.84178924560547
+  ],
+  "s1_nan_frac": 0.6656379699707031,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.32128143310546875,
+  "water_frac_of_valid": 0.10373774073282516
+ },
+ {
+  "chip": "USA_211406",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.643667221069336,
+   -17.030235290527344
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9998359680175781,
+  "water_frac_of_valid": 0.004311315103719559
+ },
+ {
+  "chip": "USA_217598",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.427175521850586,
+   -18.451601028442383
+  ],
+  "s1_nan_frac": 0.018444061279296875,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9827461242675781,
+  "water_frac_of_valid": 0.17566502730755645
+ },
+ {
+  "chip": "USA_224165",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.753890991210938,
+   -17.107582092285156
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999313354492188,
+  "water_frac_of_valid": 0.0006142084341118393
+ },
+ {
+  "chip": "USA_225017",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.01369857788086,
+   -17.12833595275879
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9999771118164062,
+  "water_frac_of_valid": 0.06401208523754663
+ },
+ {
+  "chip": "USA_231124",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.704554557800293,
+   -16.564367294311523
+  ],
+  "s1_nan_frac": 0.490997314453125,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.4936561584472656,
+  "water_frac_of_valid": 0.029665633765812268
+ },
+ {
+  "chip": "USA_232060",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.383008003234863,
+   -17.735015869140625
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999351501464844,
+  "water_frac_of_valid": 0.006535000209821957
+ },
+ {
+  "chip": "USA_251323",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.200636863708496,
+   -17.06050682067871
+  ],
+  "s1_nan_frac": 0.00197601318359375,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9957809448242188,
+  "water_frac_of_valid": 0.002662447612991212
+ },
+ {
+  "chip": "USA_260929",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.23581314086914,
+   -16.709701538085938
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999618530273438,
+  "water_frac_of_valid": 0.019150510807449624
+ },
+ {
+  "chip": "USA_275372",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.057538986206055,
+   -16.881690979003906
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9999771118164062,
+  "water_frac_of_valid": 0.010383843624350533
+ },
+ {
+  "chip": "USA_308150",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.529363632202148,
+   -17.24391746520996
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9995536804199219,
+  "water_frac_of_valid": 0.011094276544020273
+ },
+ {
+  "chip": "USA_347609",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.086236000061035,
+   -16.588058471679688
+  ],
+  "s1_nan_frac": 0.20086669921875,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.77978515625,
+  "water_frac_of_valid": 0.008032639323731997
+ },
+ {
+  "chip": "USA_348639",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.733699798583984,
+   -18.353382110595703
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999008178710938,
+  "water_frac_of_valid": 0.10359456428020968
+ },
+ {
+  "chip": "USA_350244",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.763008117675781,
+   -16.981365203857422
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.999908447265625,
+  "water_frac_of_valid": 0.004902334808484663
+ },
+ {
+  "chip": "USA_354981",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.332365036010742,
+   -17.08617401123047
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9994926452636719,
+  "water_frac_of_valid": 0.006579876417402323
+ },
+ {
+  "chip": "USA_366607",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.506627082824707,
+   -19.086856842041016
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9999809265136719,
+  "water_frac_of_valid": 0.1881635315614998
+ },
+ {
+  "chip": "USA_375183",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.359489440917969,
+   -17.252033233642578
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9996986389160156,
+  "water_frac_of_valid": 0.024871692137446815
+ },
+ {
+  "chip": "USA_387945",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.594776153564453,
+   -17.336458206176758
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999809265136719,
+  "water_frac_of_valid": 0.0513201011677011
+ },
+ {
+  "chip": "USA_430764",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.830131530761719,
+   -17.957727432250977
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9999732971191406,
+  "water_frac_of_valid": 0.05889668379511477
+ },
+ {
+  "chip": "USA_438959",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.261298179626465,
+   -17.689678192138672
+  ],
+  "s1_nan_frac": 0.0313568115234375,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9907341003417969,
+  "water_frac_of_valid": 0.024954276803419134
+ },
+ {
+  "chip": "USA_486103",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.710319519042969,
+   -17.47216033935547
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9996795654296875,
+  "water_frac_of_valid": 0.027634892772647485
+ },
+ {
+  "chip": "USA_504150",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.62116813659668,
+   -17.49094009399414
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9999313354492188,
+  "water_frac_of_valid": 0.012444396969396396
+ },
+ {
+  "chip": "USA_519181",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.72990894317627,
+   -17.031660079956055
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9999351501464844,
+  "water_frac_of_valid": 0.008209760917417893
+ },
+ {
+  "chip": "USA_527077",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.706366539001465,
+   -18.04767417907715
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9999351501464844,
+  "water_frac_of_valid": 0.006279398917318704
+ },
+ {
+  "chip": "USA_58086",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.629587173461914,
+   -18.722532272338867
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9998779296875,
+  "water_frac_of_valid": 0.06063820046392382
+ },
+ {
+  "chip": "USA_595451",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.958527565002441,
+   -18.35276985168457
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.999969482421875,
+  "water_frac_of_valid": 0.07832193975646229
+ },
+ {
+  "chip": "USA_604222",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.582043647766113,
+   -18.35491943359375
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999198913574219,
+  "water_frac_of_valid": 0.025335434128252766
+ },
+ {
+  "chip": "USA_605492",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.305963516235352,
+   -17.628381729125977
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999275207519531,
+  "water_frac_of_valid": 0.011563185503099666
+ },
+ {
+  "chip": "USA_638521",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.61931324005127,
+   -17.561996459960938
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999885559082031,
+  "water_frac_of_valid": 0.019699322120538185
+ },
+ {
+  "chip": "USA_646878",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.143048286437988,
+   -16.967435836791992
+  ],
+  "s1_nan_frac": 0.030914306640625,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9650192260742188,
+  "water_frac_of_valid": 0.009582012380718968
+ },
+ {
+  "chip": "USA_652955",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.504711151123047,
+   -17.547117233276367
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999885559082031,
+  "water_frac_of_valid": 0.03252829584078797
+ },
+ {
+  "chip": "USA_655230",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.7061767578125,
+   -16.601394653320312
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999427795410156,
+  "water_frac_of_valid": 0.004368078312586551
+ },
+ {
+  "chip": "USA_66026",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.585819244384766,
+   -17.116291046142578
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999885559082031,
+  "water_frac_of_valid": 0.0037651492898859774
+ },
+ {
+  "chip": "USA_664261",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.518655776977539,
+   -18.19407844543457
+  ],
+  "s1_nan_frac": 0.000186920166015625,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9998893737792969,
+  "water_frac_of_valid": 0.018369799515479845
+ },
+ {
+  "chip": "USA_66511",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -9.921688079833984,
+   -16.81156349182129
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.999969482421875,
+  "water_frac_of_valid": 0.010402996917630542
+ },
+ {
+  "chip": "USA_670826",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.148934364318848,
+   -16.667831420898438
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9999542236328125,
+  "water_frac_of_valid": 0.011482764408771154
+ },
+ {
+  "chip": "USA_67102",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.930156707763672,
+   -17.331022262573242
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9997978210449219,
+  "water_frac_of_valid": 0.03621261317633952
+ },
+ {
+  "chip": "USA_693819",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.173101425170898,
+   -16.764360427856445
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.999847412109375,
+  "water_frac_of_valid": 0.009362695723834814
+ },
+ {
+  "chip": "USA_741073",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.201704025268555,
+   -17.88209342956543
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9998893737792969,
+  "water_frac_of_valid": 0.012876027697766248
+ },
+ {
+  "chip": "USA_741178",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.823391914367676,
+   -17.16680908203125
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9998970031738281,
+  "water_frac_of_valid": 0.005516620440490315
+ },
+ {
+  "chip": "USA_758178",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.088046073913574,
+   -17.227474212646484
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9999580383300781,
+  "water_frac_of_valid": 0.006168624324293393
+ },
+ {
+  "chip": "USA_761032",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.807979583740234,
+   -16.83161735534668
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9999275207519531,
+  "water_frac_of_valid": 0.04622603719599428
+ },
+ {
+  "chip": "USA_770353",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.489969253540039,
+   -18.398956298828125
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999885559082031,
+  "water_frac_of_valid": 0.1313300857172285
+ },
+ {
+  "chip": "USA_778194",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.093994140625,
+   -18.186555862426758
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9997177124023438,
+  "water_frac_of_valid": 0.014644942191017666
+ },
+ {
+  "chip": "USA_788696",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -14.669291496276855,
+   -22.407878875732422
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999313354492188,
+  "water_frac_of_valid": 0.42516957493724394
+ },
+ {
+  "chip": "USA_806273",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.796849250793457,
+   -16.628929138183594
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999504089355469,
+  "water_frac_of_valid": 0.022076747885599185
+ },
+ {
+  "chip": "USA_826217",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.277390480041504,
+   -17.04728126525879
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9999313354492188,
+  "water_frac_of_valid": 0.01715968656295064
+ },
+ {
+  "chip": "USA_831672",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.400497436523438,
+   -17.357398986816406
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9998931884765625,
+  "water_frac_of_valid": 0.07995315051351311
+ },
+ {
+  "chip": "USA_84195",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.787057876586914,
+   -17.805313110351562
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999732971191406,
+  "water_frac_of_valid": 0.014538199491105797
+ },
+ {
+  "chip": "USA_86502",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.854424476623535,
+   -20.62895965576172
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999542236328125,
+  "water_frac_of_valid": 0.2531625288022828
+ },
+ {
+  "chip": "USA_905409",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.81258487701416,
+   -19.137954711914062
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9998283386230469,
+  "water_frac_of_valid": 0.16965726691059485
+ },
+ {
+  "chip": "USA_908474",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.97653579711914,
+   -18.82691764831543
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9997215270996094,
+  "water_frac_of_valid": 0.007043892685569941
+ },
+ {
+  "chip": "USA_933610",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.590996742248535,
+   -17.266155242919922
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "test",
+  "valid_frac": 0.9995536804199219,
+  "water_frac_of_valid": 0.01459009949356364
+ },
+ {
+  "chip": "USA_955053",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -12.747989654541016,
+   -19.798582077026367
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9999847412109375,
+  "water_frac_of_valid": 0.13671320668345158
+ },
+ {
+  "chip": "USA_986268",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -10.303499221801758,
+   -15.959036827087402
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "valid",
+  "valid_frac": 0.9999198913574219,
+  "water_frac_of_valid": 0.03468600618793467
+ },
+ {
+  "chip": "USA_994009",
+  "country": "USA",
+  "crs": "EPSG:4326",
+  "label_nodata": null,
+  "s1_mean_vv_vh": [
+   -11.457301139831543,
+   -17.100528717041016
+  ],
+  "s1_nan_frac": 0.0,
+  "s1_nodata": NaN,
+  "shape": [
+   512,
+   512
+  ],
+  "split": "train",
+  "valid_frac": 0.9995193481445312,
+  "water_frac_of_valid": 0.007239960613392973
+ }
+]
