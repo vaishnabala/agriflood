@@ -1,0 +1,20 @@
+# Flood events. AOIs/dates are PROVISIONAL (Phase 0); refine against district
+# boundaries and S1 revisit dates in Phase 1. bbox = [west, south, east, north], EPSG:4326.
+seed: 42
+events:
+  godavari_2022:
+    name: Godavari floods, July 2022
+    role: primary
+    bbox: [80.4, 16.6, 82.2, 18.0]
+    pre_flood: [2022-07-01, 2022-07-08]
+    flood: [2022-07-12, 2022-07-20]
+    kharif: [2022-06-01, 2022-10-31]
+    max_cloud_cover: 40
+  assam_2022:
+    name: Assam (Brahmaputra) floods, June 2022
+    role: domain_shift
+    bbox: [90.8, 25.6, 93.0, 26.8]
+    pre_flood: [2022-06-01, 2022-06-10]
+    flood: [2022-06-16, 2022-06-26]
+    kharif: [2022-06-01, 2022-10-31]
+    max_cloud_cover: 60
