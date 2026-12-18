@@ -24,5 +24,5 @@
 
 ## D006 MinIO image source
 - Problem: the official `minio/minio` images are no longer pullable from Docker Hub or quay.io.
-- Choice: `cgr.dev/chainguard/minio:latest` (same software, only `latest` is available).
-- Consequence: the image cannot be pinned by tag; revisit in Phase 10 (pin by digest or switch store).
+- Choice: Chainguard's MinIO build, pinned by digest (`@sha256:2ef0154c...`, RELEASE.2026-12-14) because only `latest` exists as a tag.
+- Consequence: reproducible; upgrading means deliberately bumping the digest.

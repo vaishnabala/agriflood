@@ -18,7 +18,8 @@ services:
 
   minio:
     # Official minio/minio images were withdrawn from Docker Hub/quay; Chainguard builds the same MinIO source.
-    image: cgr.dev/chainguard/minio:latest
+    # Pinned by digest (RELEASE.2026-12-14) for reproducibility.
+    image: cgr.dev/chainguard/minio@sha256:2ef0154c31a4a98c80a338a39776e8797c13068bcfd9313fa77b8de95584fae5
     command: ["server", "/data", "--console-address", ":9001"]
     environment:
       MINIO_ROOT_USER: ${MINIO_ROOT_USER}
