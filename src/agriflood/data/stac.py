@@ -65,6 +65,7 @@ def item_record(item: pystac.Item) -> dict[str, Any]:
         "sar:polarizations",
         "eo:cloud_cover",
         "s2:mgrs_tile",
+        "s2:processing_baseline",
         "proj:code",
     )
     when = item.datetime

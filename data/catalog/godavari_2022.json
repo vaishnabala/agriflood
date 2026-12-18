@@ -1609,6 +1609,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PPC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 76
         },
@@ -1620,6 +1621,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 76
         },
@@ -1631,6 +1633,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -1642,6 +1645,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLD",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -1653,6 +1657,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLE",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -1664,6 +1669,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLE",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -1675,6 +1681,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -1686,6 +1693,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLF",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -1697,6 +1705,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLG",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -1708,6 +1717,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLG",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -1719,6 +1729,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -1730,6 +1741,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMD",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -1741,6 +1753,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QME",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -1752,6 +1765,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QME",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -1763,6 +1777,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -1774,6 +1789,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMF",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -1785,6 +1801,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMG",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -1796,6 +1813,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMG",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -1807,6 +1825,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMG",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -1818,6 +1837,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PLC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -1829,6 +1849,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PMC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -1840,6 +1861,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -1851,6 +1873,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLE",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -1862,6 +1885,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -1873,6 +1897,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLG",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -1884,6 +1909,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -1895,6 +1921,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QME",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -1906,6 +1933,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMG",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -1917,6 +1945,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PLC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -1928,6 +1957,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -1939,6 +1969,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMF",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -1950,6 +1981,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -1961,6 +1993,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPF",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -1972,6 +2005,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPG",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -1983,6 +2017,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPG",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -1994,6 +2029,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PLC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -2005,6 +2041,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PMC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -2016,6 +2053,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -2027,6 +2065,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -2038,6 +2077,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLG",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -2049,6 +2089,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -2060,6 +2101,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QME",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -2071,6 +2113,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -2082,6 +2125,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMG",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -2093,6 +2137,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PLC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2104,6 +2149,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PMC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2115,6 +2161,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PNC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2126,6 +2173,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PPC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2137,6 +2185,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2148,6 +2197,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2159,6 +2209,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QME",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2170,6 +2221,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2181,6 +2233,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMG",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2192,6 +2245,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QND",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2203,6 +2257,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNE",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2214,6 +2269,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2225,6 +2281,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNG",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2236,6 +2293,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2247,6 +2305,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPE",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2258,6 +2317,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2269,6 +2329,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPG",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2280,6 +2341,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PPC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 76
         },
@@ -2291,6 +2353,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 76
         },
@@ -2302,6 +2365,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PLC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -2313,6 +2377,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PLC",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -2324,6 +2389,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PMC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -2335,6 +2401,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PMC",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -2346,6 +2413,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2357,6 +2425,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMG",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2368,6 +2437,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2379,6 +2449,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNG",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2390,6 +2461,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPE",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2401,6 +2473,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPG",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2412,6 +2485,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PNC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2423,6 +2497,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PNC",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2434,6 +2509,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2445,6 +2521,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QME",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2456,6 +2533,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QND",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2467,6 +2545,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 76
         },
@@ -2478,6 +2557,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PLC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2489,6 +2569,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PMC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2500,6 +2581,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PNC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2511,6 +2593,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2522,6 +2605,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2533,6 +2617,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QME",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2544,6 +2629,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPE",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2555,6 +2641,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PLC",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -2566,6 +2653,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PMC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -2577,6 +2665,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PMC",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -2588,6 +2677,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PLC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2599,6 +2689,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PLC",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2610,6 +2701,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PMC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2621,6 +2713,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PMC",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2632,6 +2725,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PNC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2643,6 +2737,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PNC",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2654,6 +2749,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PPC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 76
         },
@@ -2665,6 +2761,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PPC",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 76
         },
@@ -2676,6 +2773,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 76
         },
@@ -2687,6 +2785,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPD",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 76
         },
@@ -2698,6 +2797,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -2709,6 +2809,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLD",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -2720,6 +2821,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLE",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -2731,6 +2833,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLE",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -2742,6 +2845,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -2753,6 +2857,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLF",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -2764,6 +2869,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLG",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -2775,6 +2881,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLG",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -2786,6 +2893,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QME",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -2797,6 +2905,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QME",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -2808,6 +2917,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -2819,6 +2929,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMF",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -2830,6 +2941,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMF",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2841,6 +2953,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPF",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2852,6 +2965,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PPC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 76
         },
@@ -2863,6 +2977,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PPC",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 76
         },
@@ -2874,6 +2989,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLE",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -2885,6 +3001,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLE",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -2896,6 +3013,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PNC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2907,6 +3025,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PNC",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2918,6 +3037,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QME",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2929,6 +3049,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QME",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2940,6 +3061,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2951,6 +3073,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMF",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2962,6 +3085,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMG",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2973,6 +3097,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMG",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2984,6 +3109,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNE",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -2995,6 +3121,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNE",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3006,6 +3133,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3017,6 +3145,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNF",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3028,6 +3157,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNG",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3039,6 +3169,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNG",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3050,6 +3181,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3061,6 +3193,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPF",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3072,6 +3205,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPG",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3083,6 +3217,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPG",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3094,6 +3229,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PPC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 76
         },
@@ -3105,6 +3241,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PPC",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 76
         },
@@ -3116,6 +3253,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 76
         },
@@ -3127,6 +3265,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPD",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 76
         },
@@ -3138,6 +3277,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PLC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -3149,6 +3289,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PMC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -3160,6 +3301,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -3171,6 +3313,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLE",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -3182,6 +3325,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -3193,6 +3337,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QME",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -3204,6 +3349,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -3215,6 +3361,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QME",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -3226,6 +3373,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QME",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -3237,6 +3385,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PLC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3248,6 +3397,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PLC",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3259,6 +3409,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PMC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3270,6 +3421,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PMC",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3281,6 +3433,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PNC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3292,6 +3445,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PNC",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3303,6 +3457,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PPC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3314,6 +3469,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PPC",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3325,6 +3481,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3336,6 +3493,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLD",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3347,6 +3505,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -3358,6 +3517,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLD",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -3369,6 +3529,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLE",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -3380,6 +3541,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLE",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -3391,6 +3553,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -3402,6 +3565,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLF",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -3413,6 +3577,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QME",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -3424,6 +3589,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QME",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -3435,6 +3601,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -3446,6 +3613,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMF",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -3457,6 +3625,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PPC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3468,6 +3637,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PPC",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3479,6 +3649,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QND",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3490,6 +3661,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QND",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3501,6 +3673,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPE",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3512,6 +3685,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPE",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3523,6 +3697,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLG",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -3534,6 +3709,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLG",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -3545,6 +3721,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3556,6 +3733,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PNC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3567,6 +3745,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PPC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3578,6 +3757,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3589,6 +3769,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3600,6 +3781,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPE",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3611,6 +3793,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3622,6 +3805,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PMC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3633,6 +3817,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QME",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3644,6 +3829,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QND",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3655,6 +3841,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNE",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3666,6 +3853,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3677,6 +3865,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNG",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3688,6 +3877,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPE",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3699,6 +3889,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3710,6 +3901,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPG",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3721,6 +3913,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PPC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 76
         },
@@ -3732,6 +3925,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 76
         },
@@ -3743,6 +3937,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PLC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3754,6 +3949,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PLC",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3765,6 +3961,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PMC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3776,6 +3973,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PMC",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3787,6 +3985,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3798,6 +3997,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLD",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3809,6 +4009,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3820,6 +4021,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMD",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3831,6 +4033,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QME",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3842,6 +4045,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QME",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3853,6 +4057,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QME",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3864,6 +4069,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3875,6 +4081,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMF",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3886,6 +4093,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMF",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3897,6 +4105,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMG",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3908,6 +4117,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMG",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3919,6 +4129,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QND",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3930,6 +4141,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QND",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3941,6 +4153,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNE",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3952,6 +4165,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNE",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3963,6 +4177,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNE",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3974,6 +4189,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3985,6 +4201,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNF",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -3996,6 +4213,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNF",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4007,6 +4225,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNG",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4018,6 +4237,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNG",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4029,6 +4249,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4040,6 +4261,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPD",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4051,6 +4273,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPE",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4062,6 +4285,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPE",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4073,6 +4297,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPE",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4084,6 +4309,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPE",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4095,6 +4321,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4106,6 +4333,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPF",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4117,6 +4345,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPG",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4128,6 +4357,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPG",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4139,6 +4369,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PPC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 76
         },
@@ -4150,6 +4381,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 76
         },
@@ -4161,6 +4393,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PLC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -4172,6 +4405,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PMC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -4183,6 +4417,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PMC",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -4194,6 +4429,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -4205,6 +4441,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLE",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -4216,6 +4453,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -4227,6 +4465,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLF",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -4238,6 +4477,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLG",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -4249,6 +4489,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -4260,6 +4501,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QME",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -4271,6 +4513,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -4282,6 +4525,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMG",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -4293,6 +4537,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PLC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4304,6 +4549,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PLC",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4315,6 +4561,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PMC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4326,6 +4573,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PMC",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4337,6 +4585,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PNC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4348,6 +4597,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PNC",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4359,6 +4609,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PPC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4370,6 +4621,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PPC",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4381,6 +4633,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4392,6 +4645,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLD",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4403,6 +4657,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4414,6 +4669,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMD",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4425,6 +4681,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QME",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4436,6 +4693,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QME",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4447,6 +4705,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4458,6 +4717,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4469,6 +4729,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMF",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4480,6 +4741,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMF",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4491,6 +4753,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMG",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4502,6 +4765,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMG",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4513,6 +4777,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QND",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4524,6 +4789,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QND",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4535,6 +4801,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNE",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4546,6 +4813,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNE",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4557,6 +4825,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNE",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4568,6 +4837,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNE",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4579,6 +4849,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4590,6 +4861,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4601,6 +4873,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNF",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4612,6 +4885,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNF",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4623,6 +4897,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNG",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4634,6 +4909,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QNG",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4645,6 +4921,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4656,6 +4933,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPD",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4667,6 +4945,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPE",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4678,6 +4957,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPE",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4689,6 +4969,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPE",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4700,6 +4981,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPE",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4711,6 +4993,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4722,6 +5005,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4733,6 +5017,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPF",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4744,6 +5029,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPF",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4755,6 +5041,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPG",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4766,6 +5053,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPG",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 119
         },
@@ -4777,6 +5065,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PPC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 76
         },
@@ -4788,6 +5077,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PPC",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 76
         },
@@ -4799,6 +5089,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 76
         },
@@ -4810,6 +5101,7 @@
           "platform": "Sentinel-2A",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QPD",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 76
         },
@@ -4821,6 +5113,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PLC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -4832,6 +5125,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PLC",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -4843,6 +5137,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PMC",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -4854,6 +5149,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44PMC",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -4865,6 +5161,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -4876,6 +5173,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLD",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -4887,6 +5185,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLE",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -4898,6 +5197,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLE",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -4909,6 +5209,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -4920,6 +5221,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLF",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -4931,6 +5233,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLG",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -4942,6 +5245,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QLG",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -4953,6 +5257,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMD",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -4964,6 +5269,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMD",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -4975,6 +5281,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QME",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -4986,6 +5293,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QME",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -4997,6 +5305,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMF",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -5008,6 +5317,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMF",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -5019,6 +5329,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMG",
+          "s2:processing_baseline": "04.00",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         },
@@ -5030,6 +5341,7 @@
           "platform": "Sentinel-2B",
           "proj:code": "EPSG:32644",
           "s2:mgrs_tile": "44QMG",
+          "s2:processing_baseline": "05.10",
           "sat:orbit_state": "descending",
           "sat:relative_orbit": 19
         }

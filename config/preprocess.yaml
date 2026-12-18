@@ -1,0 +1,45 @@
+# Phase 2 preprocessing configuration (all knobs live here, not in code).
+grid:
+  resolution_m: 10
+  # One UTM zone per event (each AOI sits inside a single zone; checked in Phase 2 planning).
+  crs:
+    godavari_2022: EPSG:32644
+    assam_2022: EPSG:32646
+
+s1:
+  bands: [vv, vh]
+  # RTC gamma0 is linear power; dB = 10*log10(x). Stored as int16 with 0.01 dB scale.
+  store_dtype: int16
+  db_scale: 0.01
+  nodata_int16: -32768
+  min_linear: 1.0e-6          # clamp before log10 (avoid -inf on zeros)
+  speckle:
+    method: lee               # lee | refined_lee | none  (applied at use time, linear domain)
+    size: 5
+  # Scenes are grouped into one mosaic per (date, relative orbit, orbit state).
+
+s2:
+  bands: [B02, B03, B04, B08, B11, B12]
+  # SCL classes to mask: 0 no data, 1 saturated/defective, 3 cloud shadow, 8 cloud medium,
+  # 9 cloud high, 10 thin cirrus. Class 6 (water) is KEPT.
+  scl_mask_classes: [0, 1, 3, 8, 9, 10]
+  mask_dilate_px: 2           # at 10 m, after nearest-upsampling SCL from 20 m
+  # Processing baseline >= 04.00 (from 25 Jan 2022) adds a +1000 DN offset to L2A bands.
+  boa_offset_baseline: "04.00"
+  boa_offset: -1000
+  scale: 0.0001
+
+jrc:
+  permanent_occurrence_pct: 80   # occurrence >= 80% on source grid -> permanent water
+
+dem:
+  collection: cop-dem-glo-30
+  slope_flag_deg: 5.0           # slope above this: flood-implausible (terrain/shadow proxy)
+
+chips:
+  size: 256
+  min_valid_frac: 0.5
+
+compute:
+  dask_workers: 4
+  chunk_px: 2048

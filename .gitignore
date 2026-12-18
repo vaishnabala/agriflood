@@ -4,6 +4,7 @@
 data/raw/
 data/interim/
 data/processed/
+data/tmp/
 mlruns/
 mlartifacts/
 *.tif
