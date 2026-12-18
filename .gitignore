@@ -1,0 +1,25 @@
+# secrets / env
+.env
+# data and artifacts
+data/raw/
+data/interim/
+data/processed/
+mlruns/
+mlartifacts/
+*.tif
+!tests/fixtures/**/*.tif
+# private notes (NEVER commit)
+interview_notes/
+# python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+# editors / OS
+.idea/
+Thumbs.db
