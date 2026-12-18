@@ -1,0 +1,13 @@
+[
+  {
+    "iso": "IND",
+    "level": "ADM2",
+    "license": "Open Data Commons Open Database License 1.0",
+    "loaded_rows": 735,
+    "sha256": "1aee76dd861fb9e04102c0a6f05ff221e0aaf141c9a0fc5f0ebed9e9d96c3700",
+    "simplified": true,
+    "unit_count_full": "736",
+    "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IND/ADM2/geoBoundaries-IND-ADM2_simplified.geojson",
+    "year": "2021"
+  }
+]

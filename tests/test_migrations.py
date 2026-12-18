@@ -10,10 +10,10 @@ from sqlalchemy import create_engine, text
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def test_single_migration_head_is_baseline() -> None:
+def test_single_migration_head() -> None:
     cfg = Config(str(ROOT / "alembic.ini"))
     cfg.set_main_option("script_location", str(ROOT / "migrations"))
-    assert ScriptDirectory.from_config(cfg).get_heads() == ["0001"]
+    assert ScriptDirectory.from_config(cfg).get_heads() == ["0002"]
 
 
 @pytest.mark.docker

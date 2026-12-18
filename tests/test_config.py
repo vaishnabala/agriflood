@@ -13,6 +13,8 @@ def test_default_events_load() -> None:
     assert set(cfg.events) == {"godavari_2022", "assam_2022"}
     assert cfg.events["godavari_2022"].role == "primary"
     assert cfg.events["godavari_2022"].flood[0] == dt.date(2022, 7, 12)
+    assert "Mulugu" in cfg.events["godavari_2022"].districts
+    assert cfg.events["assam_2022"].bbox is None  # derived from districts at run time
     assert cfg.seed == 42
 
 
@@ -43,8 +45,15 @@ def test_valid_custom_file(tmp_path: Path) -> None:
         {"flood": ["2022-07-12", "2022-07-10"]},
         {"flood": ["2022-07-03", "2022-07-12"]},
         {"role": "other"},
+        {"bbox": None, "districts": []},
+        {"aoi_buffer_deg": -1},
     ],
 )
 def test_invalid_rejected(tmp_path: Path, bad: dict[str, object]) -> None:
     with pytest.raises(ValidationError):
         load_events(_write(tmp_path, **bad))
+
+
+def test_districts_without_bbox_ok(tmp_path: Path) -> None:
+    ev = _write(tmp_path, bbox=None, districts=["A", "B"])
+    assert load_events(ev).events["t"].districts == ("A", "B")

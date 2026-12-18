@@ -12,6 +12,7 @@ from pydantic import BaseModel, ConfigDict, field_validator, model_validator
 DEFAULT_EVENTS_PATH = Path(__file__).resolve().parents[3] / "config" / "events.yaml"
 
 DateRange = tuple[dt.date, dt.date]
+BBox = tuple[float, float, float, float]
 
 
 class Event(BaseModel):
@@ -19,7 +20,11 @@ class Event(BaseModel):
 
     name: str
     role: Literal["primary", "domain_shift"]
-    bbox: tuple[float, float, float, float]
+    # AOI: either named districts (geoBoundaries ADM2 `shapeName`, bbox derived + buffered)
+    # or an explicit bbox (west, south, east, north) in EPSG:4326.
+    districts: tuple[str, ...] = ()
+    aoi_buffer_deg: float = 0.05
+    bbox: BBox | None = None
     pre_flood: DateRange
     flood: DateRange
     kharif: DateRange
@@ -27,7 +32,9 @@ class Event(BaseModel):
 
     @field_validator("bbox")
     @classmethod
-    def _valid_bbox(cls, v: tuple[float, float, float, float]) -> tuple[float, float, float, float]:
+    def _valid_bbox(cls, v: BBox | None) -> BBox | None:
+        if v is None:
+            return v
         w, s, e, n = v
         if not (-180 <= w < e <= 180 and -90 <= s < n <= 90):
             raise ValueError(f"invalid bbox (west, south, east, north): {v}")
@@ -41,9 +48,13 @@ class Event(BaseModel):
         return v
 
     @model_validator(mode="after")
-    def _pre_before_flood(self) -> Event:
+    def _checks(self) -> Event:
         if self.pre_flood[1] >= self.flood[0]:
             raise ValueError("pre_flood window must end before flood window starts")
+        if not self.districts and self.bbox is None:
+            raise ValueError("an event needs `districts` or an explicit `bbox`")
+        if self.aoi_buffer_deg < 0:
+            raise ValueError("aoi_buffer_deg must be >= 0")
         return self
 
 

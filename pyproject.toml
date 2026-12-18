@@ -13,6 +13,16 @@ dependencies = [
     "psycopg[binary]>=3.2",
     "torch>=2.14",
     "numpy>=2.5.5",
+    "geopandas>=1.2.1",
+    "shapely>=2.2.0",
+    "pyproj>=3.8.0",
+    "rasterio>=1.5.2",
+    "rio-cogeo>=7.0.4",
+    "pystac-client>=0.9.1",
+    "planetary-computer>=1.0.0",
+    "boto3>=1.45.3",
+    "geoalchemy2>=0.21.0",
+    "requests>=2.34.2",
 ]
 
 [dependency-groups]
@@ -23,6 +33,9 @@ dev = [
     "mypy>=1.10",
     "pre-commit>=3.7",
     "types-PyYAML",
+    "types-requests>=2.33.0.20261030",
+    "types-boto3>=1.45.3",
+    "pandas-stubs>=3.1.2.261202",
 ]
 
 [build-system]

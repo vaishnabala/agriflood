@@ -1,11 +1,18 @@
-# Flood events. AOIs/dates are PROVISIONAL (Phase 0); refine against district
-# boundaries and S1 revisit dates in Phase 1. bbox = [west, south, east, north], EPSG:4326.
+# Flood events. AOI = union of the named districts (geoBoundaries ADM2 `shapeName`, 2021 snapshot)
+# plus `aoi_buffer_deg`; the bbox is DERIVED at run time (see agriflood.data.boundaries).
+# Dates are windows used for STAC searches; refine to actual S1 revisits in Phase 1 step 2.
 seed: 42
 events:
   godavari_2022:
     name: Godavari floods, July 2022
     role: primary
-    bbox: [80.4, 16.6, 82.2, 18.0]
+    # geoBoundaries names -> official names:
+    #   Bhadradri = Bhadradri Kothagudem, Jayashankar = Jayashankar Bhupalpally (both Telangana).
+    # 2021 boundaries predate the 3 Apr 2022 Andhra Pradesh split: Konaseema and Alluri Sitharama Raju
+    # are carved from East Godavari / Visakhapatnam region; Eluru from West Godavari. The 2021
+    # East/West Godavari polygons therefore contain them.
+    districts: [East Godavari, West Godavari, Bhadradri, Mulugu, Jayashankar]
+    aoi_buffer_deg: 0.05
     pre_flood: [2022-07-01, 2022-07-08]
     flood: [2022-07-12, 2022-07-20]
     kharif: [2022-06-01, 2022-10-31]
@@ -13,7 +20,9 @@ events:
   assam_2022:
     name: Assam (Brahmaputra) floods, June 2022
     role: domain_shift
-    bbox: [90.8, 25.6, 93.0, 26.8]
+    # "Kamrup" is rural Kamrup; Guwahati is the separate "Kamrup Metropolitan" (not included).
+    districts: [Barpeta, Nalbari, Nagaon, Morigaon, Kamrup, Darrang]
+    aoi_buffer_deg: 0.05
     pre_flood: [2022-06-01, 2022-06-10]
     flood: [2022-06-16, 2022-06-26]
     kharif: [2022-06-01, 2022-10-31]
