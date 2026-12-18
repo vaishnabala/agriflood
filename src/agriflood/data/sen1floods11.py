@@ -77,7 +77,7 @@ def country_of(chip: str) -> str:
 
 
 def download_handlabeled(
-    dest: Path, products: Iterable[str] = PRODUCTS, workers: int = 8
+    dest: Path, products: Iterable[str] = PRODUCTS, workers: int = 4
 ) -> dict[str, Any]:
     """Download + MD5-verify chips and split CSVs. Idempotent. Returns a provenance record."""
     products = tuple(products)

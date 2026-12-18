@@ -64,6 +64,25 @@ def write_cog(
     return path
 
 
+def translate_to_cog(
+    src_path: Path, dst_path: Path, *, kind: Kind, nodata: float | None = None, blocksize: int = 512
+) -> Path:
+    """Convert an on-disk raster to a COG without loading it whole (block-wise)."""
+    dst_path.parent.mkdir(parents=True, exist_ok=True)
+    profile = cog_profiles.get("deflate").copy()  # type: ignore[no-untyped-call]
+    profile.update(blockxsize=blocksize, blockysize=blocksize)
+    cog_translate(
+        str(src_path),
+        str(dst_path),
+        profile,
+        nodata=nodata,
+        overview_resampling="nearest" if kind == "categorical" else "average",
+        quiet=True,
+        in_memory=False,
+    )
+    return dst_path
+
+
 def validate_cog(path: Path) -> tuple[bool, list[str], list[str]]:
     """(is_valid, errors, warnings) from rio-cogeo's validator."""
     return cog_validate(str(path))

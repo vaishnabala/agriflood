@@ -1,0 +1,81 @@
+{
+ "bbox": [
+  90.6046,
+  25.673,
+  93.3711,
+  26.7485
+ ],
+ "event": "assam_2022",
+ "layers": {
+  "jrc_gsw_occurrence": {
+   "cog": {
+    "blocks": [
+     512,
+     512
+    ],
+    "bounds": [
+     90.60463,
+     25.67304,
+     93.37113,
+     26.74854
+    ],
+    "bytes": 6608535,
+    "compression": "DEFLATE",
+    "crs": "EPSG:4326",
+    "dtype": "uint8",
+    "nodata": 255.0,
+    "overviews": [
+     2,
+     4,
+     8,
+     16
+    ],
+    "path": "jrc_gsw_occurrence.tif",
+    "shape": [
+     1,
+     4302,
+     11066
+    ]
+   },
+   "items": [
+    "90E_30Nv1_3_2020"
+   ]
+  },
+  "worldcover_2021": {
+   "cog": {
+    "blocks": [
+     512,
+     512
+    ],
+    "bounds": [
+     90.60463,
+     25.672957,
+     93.371047,
+     26.74854
+    ],
+    "bytes": 35433932,
+    "compression": "DEFLATE",
+    "crs": "EPSG:4326",
+    "dtype": "uint8",
+    "nodata": 0.0,
+    "overviews": [
+     2,
+     4,
+     8,
+     16,
+     32
+    ],
+    "path": "worldcover_2021.tif",
+    "shape": [
+     1,
+     12907,
+     33197
+    ]
+   },
+   "items": [
+    "ESA_WorldCover_10m_2021_v200_N24E090",
+    "ESA_WorldCover_10m_2021_v200_N24E093"
+   ]
+  }
+ }
+}
