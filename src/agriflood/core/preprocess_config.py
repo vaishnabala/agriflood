@@ -41,6 +41,8 @@ class S2Config(_Frozen):
     bands: tuple[str, ...]
     scl_mask_classes: tuple[int, ...]
     mask_dilate_px: int = Field(ge=0)
+    resolution_m: int = Field(default=20, gt=0)
+    composites: dict[str, dict[str, list[str]]] = Field(default_factory=dict)
     boa_offset_baseline: str
     boa_offset: int
     scale: float = Field(gt=0)

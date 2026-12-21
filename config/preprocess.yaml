@@ -37,6 +37,17 @@ s2:
   boa_offset_baseline: "04.00"
   boa_offset: -1000
   scale: 0.0001
+  # S2 layers live on a 20 m grid (SWIR and SCL are 20 m native; 4x fewer network reads).
+  resolution_m: 20
+  # Per event: named composites = per-pixel median of cloud-free observations on these dates.
+  # Godavari has NO S2 in its pre-flood window, so June clear dates are the optical baseline.
+  # Assam has NO S2 under 60% cloud in June at all: only a post-flood date exists.
+  composites:
+    godavari_2022:
+      baseline: ["2022-06-02", "2022-06-14"]
+      flood: ["2022-07-14", "2022-07-19"]
+    assam_2022:
+      post: ["2022-08-11"]
 
 jrc:
   permanent_occurrence_pct: 80   # occurrence >= 80% on source grid -> permanent water
