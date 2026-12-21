@@ -1,4 +1,4 @@
-"""Upload built COGs (data/interim/cogs/<event>/*.tif) to MinIO, validating each first.
+"""Upload built COGs (data/interim/{cogs,aligned,results}) to MinIO, validating each first.
 
 Usage: uv run python scripts/upload_cogs.py [event_key ...]
 Idempotent: unchanged objects (same key and size) are skipped.
@@ -21,14 +21,16 @@ def main(keys: list[str]) -> None:
     load_dotenv(ROOT / ".env")
     client = make_client()
     ensure_bucket(client)
-    cogs_dir = ROOT / "data" / "interim" / "cogs"
+    interim = ROOT / "data" / "interim"
     objects = []
-    for event_dir in sorted(p for p in cogs_dir.iterdir() if p.is_dir()):
-        if keys and event_dir.name not in keys:
-            continue
-        for tif in sorted(event_dir.glob("*.tif")):
+    # (local root, key prefix): static clips, aligned scenes/layers, flood results
+    for base, prefix in (("cogs", "cogs"), ("aligned", "aligned"), ("results", "results")):
+        for tif in sorted((interim / base).rglob("*.tif")):
+            rel = tif.relative_to(interim / base)
+            if keys and rel.parts[0] not in keys:
+                continue
             assert_cog(tif)
-            key = f"cogs/{event_dir.name}/{tif.name}"
+            key = f"{prefix}/{rel.as_posix()}"
             uploaded = upload_file(client, tif, key)
             objects.append(
                 {"key": key, "bytes": tif.stat().st_size, "uri": s3_uri(key), "uploaded": uploaded}

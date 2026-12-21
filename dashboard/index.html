@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AgriFlood: flooded cropland</title>
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<style>
+ html,body{margin:0;height:100%;font:14px system-ui,sans-serif}
+ #map{position:absolute;inset:0}
+ #panel{position:absolute;top:10px;left:10px;width:290px;max-height:calc(100% - 40px);overflow:auto;
+   background:#fff;border-radius:8px;box-shadow:0 2px 10px #0003;padding:12px;z-index:1}
+ h1{font-size:15px;margin:0 0 8px} label{display:block;margin:6px 0}
+ select,input[type=range]{width:100%} table{border-collapse:collapse;width:100%}
+ td{padding:2px 0} td+td{text-align:right}
+ .key{display:flex;height:10px;border-radius:3px;overflow:hidden;margin-top:6px}
+ .key i{flex:1} .note{color:#666;font-size:12px}
+</style>
+</head>
+<body>
+<div id="map"></div>
+<div id="panel">
+  <h1>AgriFlood</h1>
+  <label>Event <select id="event">
+    <option value="godavari_2022">Godavari, July 2022</option>
+    <option value="assam_2022">Assam, June 2022</option></select></label>
+  <label><input type="checkbox" id="districts" checked> Districts by % cropland flooded</label>
+  <div class="key"><i style="background:#ffffcc"></i><i style="background:#fed976"></i>
+    <i style="background:#fd8d3c"></i><i style="background:#e31a1c"></i><i style="background:#800026"></i></div>
+  <div class="note">0 &middot; 2 &middot; 5 &middot; 10 &middot; 20 %</div>
+  <label><input type="checkbox" id="polys" checked> Flood polygons (largest first)</label>
+  <label>Before (raster) <select id="before"></select></label>
+  <label>After (raster) <select id="after"></select></label>
+  <label>Before &larr; swipe &rarr; after <input type="range" id="mix" min="0" max="100" value="100"></label>
+  <div id="stats" class="note">Click a district for its numbers.</div>
+  <p class="note">SAR-threshold estimate, not field-verified. Unobserved areas are not counted.</p>
+</div>
+<script>
+const $ = id => document.getElementById(id);
+const map = new maplibregl.Map({container: "map", center: [81.2, 17.4], zoom: 7, style: {
+  version: 8, sources: {osm: {type: "raster", tileSize: 256,
+    tiles: ["https://tile.openstreetmap.org/{z}/{x}/{y}.png"], attribution: "&copy; OpenStreetMap"}},
+  layers: [{id: "osm", type: "raster", source: "osm", paint: {"raster-saturation": -0.7}}]}});
+const json = async url => { const r = await fetch(url); if (!r.ok) throw new Error(url + " " + r.status); return r.json(); };
+const drop = id => { if (map.getLayer(id)) map.removeLayer(id); if (map.getSource(id)) map.removeSource(id); };
+let layers = [];
+
+function setRaster(slot, name) {
+  drop(slot);
+  const layer = layers.find(l => l.name === name);
+  if (!layer) return;
+  map.addSource(slot, {type: "raster", tiles: [layer.url], tileSize: 256});
+  map.addLayer({id: slot, type: "raster", source: slot}, map.getLayer("fill") ? "fill" : undefined);
+  mix();
+}
+function mix() {
+  if (map.getLayer("after")) map.setPaintProperty("after", "raster-opacity", $("mix").value / 100);
+}
+async function load() {
+  const event = $("event").value;
+  ["before", "after", "fill", "line", "polys"].forEach(id => { if (map.getLayer(id)) map.removeLayer(id); });
+  ["before", "after", "districts", "polys"].forEach(id => { if (map.getSource(id)) map.removeSource(id); });
+  $("stats").textContent = "Loading…";
+  try {
+    const [districts, polys, list] = await Promise.all([
+      json(`/events/${event}/districts.geojson`), json(`/events/${event}/flood.geojson?limit=5000`),
+      json(`/events/${event}/layers`)]);
+    layers = list;
+    for (const slot of ["before", "after"]) {
+      $(slot).replaceChildren(new Option("none", ""), ...list.map(l => new Option(l.label, l.name)));
+    }
+    const sar = list.filter(l => l.name.startsWith("s1_"));
+    if (sar.length) { $("before").value = sar[0].name; $("after").value = sar[sar.length - 1].name; }
+    setRaster("before", $("before").value); setRaster("after", $("after").value);
+    map.addSource("districts", {type: "geojson", data: districts});
+    map.addLayer({id: "fill", type: "fill", source: "districts", paint: {"fill-opacity": 0.55,
+      "fill-color": ["step", ["coalesce", ["get", "pct_cropland_flooded"], 0],
+        "#ffffcc", 2, "#fed976", 5, "#fd8d3c", 10, "#e31a1c", 20, "#800026"]}});
+    map.addLayer({id: "line", type: "line", source: "districts", paint: {"line-width": 1.2}});
+    map.addSource("polys", {type: "geojson", data: polys});
+    map.addLayer({id: "polys", type: "fill", source: "polys", paint: {"fill-color": "#1d4ed8", "fill-opacity": 0.7}});
+    toggles();
+    if (districts.features.length) {
+      const b = new maplibregl.LngLatBounds();
+      districts.features.forEach(f => JSON.stringify(f.geometry.coordinates)
+        .match(/-?[\d.]+,-?[\d.]+/g).forEach(p => b.extend(p.split(",").map(Number))));
+      map.fitBounds(b, {padding: 40});
+      $("stats").textContent = "Click a district for its numbers.";
+    } else $("stats").textContent = "No results loaded for this event.";
+  } catch (e) { $("stats").textContent = "Could not load: " + e.message; }
+}
+function toggles() {
+  const vis = (id, on) => map.getLayer(id) && map.setLayoutProperty(id, "visibility", on ? "visible" : "none");
+  vis("fill", $("districts").checked); vis("line", $("districts").checked); vis("polys", $("polys").checked);
+}
+map.on("click", "fill", e => {
+  const p = e.features[0].properties;
+  const fmt = v => v == null ? "n/a" : Math.round(Number(v)).toLocaleString("en-IN");
+  const table = document.createElement("table");
+  for (const [k, v] of [["District", p.name], ["Flooded (ha)", fmt(p.flooded_ha)],
+      ["Flooded cropland (ha)", fmt(p.flooded_cropland_ha)],
+      ["Cropland flooded", p.pct_cropland_flooded == null ? "n/a" : p.pct_cropland_flooded + " %"],
+      ["Area observed", Math.round(100 * p.observed_frac) + " %"]]) {
+    const row = table.insertRow();
+    row.insertCell().textContent = k; row.insertCell().textContent = v;
+  }
+  $("stats").replaceChildren(table);
+});
+$("event").onchange = load;
+$("before").onchange = () => { setRaster("before", $("before").value); setRaster("after", $("after").value); };
+$("after").onchange = () => setRaster("after", $("after").value);
+$("mix").oninput = mix;
+$("districts").onchange = $("polys").onchange = toggles;
+map.on("load", load);
+</script>
+</body>
+</html>
