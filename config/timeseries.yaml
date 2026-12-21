@@ -1,0 +1,17 @@
+# Phase 6 crop time series (kharif). 100 m reads COG overviews: feasible over whole AOIs here,
+# at the cost of mixed pixels in small fields.
+resolution_m: 100
+start: "2022-06-01"
+end: "2022-10-31"
+period_days: 10
+max_gap_periods: 4          # longer gaps stay empty (no invented phenology)
+savgol:
+  window: 5
+  polyorder: 2
+phenology:
+  threshold: 0.5            # season = above this fraction of the (peak - base) amplitude
+  min_amplitude: 0.2        # flatter curves are not a crop cycle
+change:
+  # damage flag: cropland that was mapped as flooded AND lost this much NDVI
+  ndvi_drop: 0.15
+  window_periods: 2         # composites before / after the flood used for the comparison
