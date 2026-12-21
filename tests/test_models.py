@@ -12,6 +12,7 @@ from agriflood.models.data import (
     split_chips,
     take_fraction,
 )
+from agriflood.models.export import export_onnx, quantise, session
 from agriflood.models.losses import LOSSES
 from agriflood.models.unet import FloodNet, drop_s2
 
@@ -72,3 +73,16 @@ def test_configured_split_has_no_country_overlap_and_covers_data() -> None:
 def test_fractions_are_nested() -> None:
     chips = [f"a_{i}" for i in range(100)]
     assert set(take_fraction(chips, 0.1, 1)) <= set(take_fraction(chips, 0.25, 1))
+
+
+def test_onnx_export_matches_pytorch_and_quantises(tmp_path: Path) -> None:
+    torch.manual_seed(0)
+    model = FloodNet("s1", n_s2=6, pretrained=False).eval()
+    fp32 = export_onnx(model, 8, tmp_path / "m.onnx", size=64)
+    x = np.random.default_rng(0).random((2, 8, 64, 64)).astype(np.float32)
+    with torch.no_grad():
+        want = model(torch.from_numpy(x)).numpy()
+    assert np.allclose(session(fp32)(x), want, atol=1e-3)
+    int8 = quantise(fp32, tmp_path / "m.int8.onnx")
+    assert session(int8)(x).shape == want.shape
+    assert int8.stat().st_size < 0.5 * fp32.stat().st_size
