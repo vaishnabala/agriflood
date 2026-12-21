@@ -13,10 +13,10 @@ import time
 from pathlib import Path
 from typing import Any
 
-import odc.stac
 import planetary_computer as pc
 from dotenv import load_dotenv
 from pystac_client import Client
+from rasterio.windows import Window
 from shapely.geometry import shape
 from shapely.ops import unary_union
 
@@ -26,7 +26,8 @@ from agriflood.core.scratch import configure_scratch
 from agriflood.data.boundaries import event_aoi, load_boundaries
 from agriflood.data.cog import assert_cog, cog_summary
 from agriflood.data.stac import STAC_API
-from agriflood.preprocess.align import event_geobox, to_crs, write_masked_cog
+from agriflood.preprocess.align import event_geobox, slices, to_crs, write_cog_windows
+from agriflood.preprocess.remote import configure_http, with_retries
 from agriflood.preprocess.s1 import (
     footprint_coverage,
     group_scenes,
@@ -41,7 +42,7 @@ ROOT = Path(__file__).resolve().parents[1]
 def main(event_key: str, limit: int | None) -> None:
     load_dotenv(ROOT / ".env")
     configure_scratch()
-    odc.stac.configure_rio(cloud_defaults=True)
+    configure_http()
     pre = load_preprocess()
     ev = load_events().events[event_key]
     gdf = load_boundaries(ROOT / "data" / "raw" / "boundaries" / "IND-ADM2_simplified.geojson")
@@ -87,17 +88,24 @@ def main(event_key: str, limit: int | None) -> None:
         out = out_dir / f"s1_{date}_o{orbit}_{state}.tif"
         t0 = time.time()
         if not out.exists():
-            signed = [pc.sign(i) for i in items]
-            lin = load_s1_group(signed, geobox, chunk=512)
-            q = s1_int16_lazy(
-                lin, min_linear=pre.s1.min_linear, scale=pre.s1.db_scale,
-                nodata_out=pre.s1.nodata_int16,
-            )  # fmt: skip
-            valid = mask.intersection(unary_union(feet))
-            write_masked_cog(
-                q, geobox, out, nodata=pre.s1.nodata_int16, kind="continuous", mask_geom=mask,
-                valid_geom=valid, window=pre.compute.chunk_px, workers=pre.compute.io_workers,
-                descriptions=("vv_db", "vh_db"),
+
+            def read(w: Window, items: list[Any] = items) -> Any:
+                rs, cs = slices(w)
+
+                def once() -> Any:  # sign inside: tokens expire during long runs
+                    lin = load_s1_group([pc.sign(i) for i in items], geobox[rs, cs], chunk=512)
+                    q = s1_int16_lazy(
+                        lin, min_linear=pre.s1.min_linear, scale=pre.s1.db_scale,
+                        nodata_out=pre.s1.nodata_int16,
+                    )  # fmt: skip
+                    return q.compute(scheduler="threads", num_workers=pre.compute.io_workers)
+
+                return with_retries(once)
+
+            write_cog_windows(
+                read, geobox, out, bands=2, dtype="int16", nodata=pre.s1.nodata_int16,
+                kind="continuous", mask_geom=mask, valid_geom=mask.intersection(unary_union(feet)),
+                window=pre.compute.chunk_px, descriptions=("vv_db", "vh_db"),
                 progress=lambda n, tot, done, t0=t0: print(
                     f"    window {n}/{tot} (computed {done}) t={time.time() - t0:.0f}s", flush=True
                 ),

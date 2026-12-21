@@ -38,6 +38,7 @@ from agriflood.preprocess.layers import (
     slope_degrees,
     warped_reader,
 )
+from agriflood.preprocess.remote import configure_http, with_retries
 from agriflood.preprocess.s2 import baseline_offset
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -163,19 +164,15 @@ def s2(event: str, pre: PreprocessConfig) -> None:
         def read(w: Window, items: list[Any] = items, offset_of: dict[str, int] = offset_of) -> Any:
             rs, cs = slices(w)
             sub = geobox[rs, cs]
-            for attempt in range(4):
-                try:
-                    ds = odc.stac.load(
-                        [pc.sign(i) for i in items], bands=["B03", "B04", "B08", "B11", "SCL"],
-                        geobox=sub, chunks={"x": 512, "y": 512}, groupby="solar_day",
-                        resampling={"SCL": "nearest", "*": "bilinear"},
-                    ).compute(scheduler="threads", num_workers=pre.compute.io_workers)  # fmt: skip
-                    break
-                except (OSError, rasterio.errors.RasterioError) as exc:
-                    if attempt == 3:
-                        raise
-                    print(f"    retry after {type(exc).__name__}: {exc}", flush=True)
-                    time.sleep(10 * (attempt + 1))
+
+            def once() -> Any:
+                return odc.stac.load(
+                    [pc.sign(i) for i in items], bands=["B03", "B04", "B08", "B11", "SCL"],
+                    geobox=sub, chunks={"x": 512, "y": 512}, groupby="solar_day",
+                    resampling={"SCL": "nearest", "*": "bilinear"},
+                ).compute(scheduler="threads", num_workers=pre.compute.io_workers)  # fmt: skip
+
+            ds = with_retries(once)
             days = [str(t)[:10] for t in ds.time.values]
             stack = {b: np.asarray(ds[b].values) for b in ds.data_vars}
             return index_composite(
@@ -220,7 +217,7 @@ def chips(event: str, pre: PreprocessConfig) -> None:
 if __name__ == "__main__":
     load_dotenv(ROOT / ".env")
     configure_scratch()
-    odc.stac.configure_rio(cloud_defaults=True)
+    configure_http()
     event, steps = sys.argv[1], sys.argv[2:]
     for step in steps:
         {"static": static, "s2": s2, "chips": chips}[step](event, load_preprocess())
