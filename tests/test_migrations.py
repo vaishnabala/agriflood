@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 def test_single_migration_head() -> None:
     cfg = Config(str(ROOT / "alembic.ini"))
     cfg.set_main_option("script_location", str(ROOT / "migrations"))
-    assert ScriptDirectory.from_config(cfg).get_heads() == ["0002"]
+    assert ScriptDirectory.from_config(cfg).get_heads() == ["0003"]
 
 
 @pytest.mark.docker
