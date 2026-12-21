@@ -94,6 +94,8 @@ def write_cog_windows(
             tmp, "w", driver="GTiff", width=geobox.width, height=geobox.height, count=bands,
             dtype=dtype, crs=str(geobox.crs), transform=geobox.affine, nodata=nodata,
             tiled=True, blockxsize=512, blockysize=512, compress="deflate", BIGTIFF="IF_SAFER",
+            # data bands, never RGB(A): a 4-band uint8 file would otherwise mask on band 4
+            photometric="MINISBLACK",
         ) as dst:  # fmt: skip
             if descriptions:
                 for i, d in enumerate(descriptions, start=1):
