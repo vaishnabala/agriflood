@@ -1,0 +1,23 @@
+# Phase 4/5 training (GTX 1650, 4 GB: small encoder, AMP, batch 8 of 256 px crops).
+seed: 42
+split:
+  # Leakage-safe: whole countries (= flood events) are held out; no chip-level mixing.
+  train: [USA, Paraguay, Mekong, Pakistan, Somalia, Nigeria, Spain]
+  valid: [Ghana]
+  test: [India, Sri-Lanka, Bolivia]
+data:
+  # Same six optical bands Prithvi-EO expects (blue, green, red, narrow NIR, SWIR1, SWIR2).
+  s2_bands: [B2, B3, B4, B8A, B11, B12]
+  crop: 256
+model:
+  encoder: resnet18
+  pretrained: true
+train:
+  epochs: 40
+  batch_size: 8
+  accumulate: 1
+  lr: 3.0e-4
+  weight_decay: 1.0e-2
+  num_workers: 0            # Windows: chips are preloaded in RAM, workers add only overhead
+  loss: dice_bce            # dice_bce | focal
+  s2_dropout: 0.3           # probability of hiding S2 (clouds) for fusion models
