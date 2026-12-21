@@ -7,6 +7,7 @@ import pytest
 import rasterio
 from shapely.geometry import box
 
+from agriflood.data import cog
 from agriflood.data.cog import assert_cog
 from agriflood.preprocess.align import event_geobox, to_crs, windows, write_masked_cog
 
@@ -114,3 +115,17 @@ def test_windows_outside_valid_geom_are_skipped_without_computing(tmp_path: Path
         len({(r, c) for r, c in computed}) < n_all * 4
     )  # ... but far fewer chunks than a full pass
     assert all(c < w * 0.6 for _, c in computed)  # no chunk computed in the far-right windows
+
+
+def test_translate_to_cog_leaves_no_partial_file_on_failure(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    def boom(src: str, dst: str, *args: object, **kwargs: object) -> None:
+        Path(dst).write_bytes(b"half")
+        raise RuntimeError("killed")
+
+    monkeypatch.setattr(cog, "cog_translate", boom)
+    out = tmp_path / "out.tif"
+    with pytest.raises(RuntimeError):
+        cog.translate_to_cog(tmp_path / "src.tif", out, kind="continuous")
+    assert not out.exists()

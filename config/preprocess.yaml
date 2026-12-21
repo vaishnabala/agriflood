@@ -21,6 +21,11 @@ s1:
   # Groups covering less than this share of the district area are skipped (bbox search returns
   # scenes that only touch the buffered box).
   min_district_coverage: 0.05
+  # Groups actually aligned ("<date>_o<orbit>"), chosen from the coverage table: same-orbit
+  # pre/flood pairs, plus single flood passes with high coverage. Empty/absent = all groups.
+  selected_groups:
+    godavari_2022: ["2022-07-02_o92", "2022-07-14_o92", "2022-07-16_o129"]
+    assam_2022: ["2022-06-04_o41", "2022-06-16_o41", "2022-06-06_o77", "2022-06-18_o77"]
 
 s2:
   bands: [B02, B03, B04, B08, B11, B12]

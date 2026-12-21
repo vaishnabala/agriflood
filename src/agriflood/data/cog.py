@@ -71,15 +71,20 @@ def translate_to_cog(
     dst_path.parent.mkdir(parents=True, exist_ok=True)
     profile = cog_profiles.get("deflate").copy()  # type: ignore[no-untyped-call]
     profile.update(blockxsize=blocksize, blockysize=blocksize)
+    # Write next to the target, then rename: a killed run must never leave a half-written
+    # file under the final name (idempotent jobs trust files that exist).
+    part = dst_path.with_name(dst_path.name + ".part")
+    part.unlink(missing_ok=True)
     cog_translate(
         str(src_path),
-        str(dst_path),
+        str(part),
         profile,
         nodata=nodata,
         overview_resampling="nearest" if kind == "categorical" else "average",
         quiet=True,
         in_memory=False,
     )
+    part.replace(dst_path)
     return dst_path
 
 

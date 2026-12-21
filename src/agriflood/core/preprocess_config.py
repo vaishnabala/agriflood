@@ -33,6 +33,7 @@ class S1Config(_Frozen):
     nodata_int16: int
     min_linear: float = Field(gt=0)
     speckle: Speckle
+    selected_groups: dict[str, list[str]] = Field(default_factory=dict)
     min_district_coverage: float = Field(ge=0, le=1)
 
 

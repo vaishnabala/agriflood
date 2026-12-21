@@ -60,11 +60,16 @@ def main(event_key: str, limit: int | None) -> None:
     groups = group_scenes(records)
     client = Client.open(STAC_API)
     out_dir = ROOT / "data" / "interim" / "aligned" / event_key
+    wanted = set(pre.s1.selected_groups.get(event_key, []))
+    seen = {f"{d}_o{o}" for d, o, _ in groups}
+    assert wanted <= seen, f"selected_groups not found in the catalog: {sorted(wanted - seen)}"
     results: list[dict[str, Any]] = []
     usable: dict[str, list[tuple[str, int, str]]] = {"pre": [], "flood": []}
     for n, ((date, orbit, state), ids) in enumerate(groups.items()):
         if limit is not None and n >= limit:
             break
+        if wanted and f"{date}_o{orbit}" not in wanted:
+            continue
         phase = "pre" if ids[0] in pre_ids else "flood"
         items = list(client.search(collections=["sentinel-1-rtc"], ids=ids).items())
         assert len(items) == len(ids), f"STAC returned {len(items)} of {len(ids)} items"
