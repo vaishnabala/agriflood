@@ -1,0 +1,14 @@
+# Phase 3 baselines on Sen1Floods11 hand-labelled chips.
+seed: 42
+otsu:
+  lee_size: 5                 # speckle filter before thresholding (0 = off)
+  # Per-chip Otsu assumes two modes; outside this dB range the chip is treated as unimodal and the
+  # train-learned global threshold is used instead.
+  vv_bounds_db: [-22.0, -10.0]
+  vh_bounds_db: [-28.0, -16.0]
+rf:
+  pixels_per_chip: 2000       # balanced-ish random sample of labelled pixels per training chip
+  n_estimators: 100
+  min_samples_leaf: 20
+  max_depth: 20
+jrc_permanent_value: 1        # JRCWaterHand: 1 = permanent water
