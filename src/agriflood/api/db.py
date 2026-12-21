@@ -45,7 +45,8 @@ async def events(engine: AsyncEngine) -> list[dict[str, Any]]:
 
 async def impact(
     engine: AsyncEngine, event: str, method: str, level: str, *, order: str = "flooded_cropland_ha",
-    min_pct: float | None = None, name_like: str | None = None, limit: int = 50, offset: int = 0,
+    min_pct: float | None = None, name_like: str | None = None, district: str | None = None,
+    limit: int = 50, offset: int = 0,
 ) -> list[dict[str, Any]]:  # fmt: skip
     where = ["r.event = :event", "r.method = :method", "b.level = :level"]
     params: dict[str, Any] = {
@@ -57,6 +58,13 @@ async def impact(
     if name_like is not None:
         where.append("b.name ILIKE :name")
         params["name"] = f"%{name_like}%"
+    if district is not None:
+        # sub-districts whose representative point lies inside the named district
+        where.append(
+            "EXISTS (SELECT 1 FROM admin_boundaries d WHERE d.level = 'ADM2' "
+            "AND d.name ILIKE :district AND ST_Contains(d.geom, ST_PointOnSurface(b.geom)))"
+        )
+        params["district"] = district
     sql = (
         f"SELECT {_COLUMNS} {_FROM} WHERE {' AND '.join(where)} "
         f"ORDER BY {ORDER[order]}, b.shape_id LIMIT :limit OFFSET :offset"
