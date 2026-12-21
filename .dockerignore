@@ -1,0 +1,14 @@
+# Keep images small and never ship private or local files.
+*
+!pyproject.toml
+!uv.lock
+!README.md
+!src/
+!config/
+!dashboard/
+!migrations/
+!alembic.ini
+!scripts/
+!data/catalog/
+!data/catalog/**
+**/__pycache__/
