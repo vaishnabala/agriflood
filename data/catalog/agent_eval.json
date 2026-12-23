@@ -1,0 +1,309 @@
+{
+ "model": "qwen2.5:3b",
+ "n": 20,
+ "tool_call_accuracy": 0.95,
+ "answer_accuracy": 0.75,
+ "cases": [
+  {
+   "question": "Which district had the most flooded cropland in the Godavari 2022 floods?",
+   "tool_ok": true,
+   "answer_ok": true,
+   "seconds": 3.3,
+   "answer": "In the Godavari 2022 floods, the district with the most flooded cropland is Bhadradri, with 44,081.18 hectares of flooded cropland.",
+   "tool_calls": [
+    {
+     "name": "top_affected_regions",
+     "args": {
+      "order": "flooded_cropland_ha",
+      "limit": 1,
+      "event": "godavari_2022",
+      "level": "district"
+     }
+    }
+   ]
+  },
+  {
+   "question": "How many hectares of cropland were flooded in Bhadradri district (godavari_2022)?",
+   "tool_ok": true,
+   "answer_ok": true,
+   "seconds": 2.5,
+   "answer": "In Bhadradri district during the Godavari 2022 event, 44,081.18 hectares of cropland were flooded.",
+   "tool_calls": [
+    {
+     "name": "region_impact",
+     "args": {
+      "event": "godavari_2022",
+      "level": "district",
+      "name": "Bhadradri"
+     }
+    }
+   ]
+  },
+  {
+   "question": "What was the total flooded area in West Godavari district in godavari_2022?",
+   "tool_ok": true,
+   "answer_ok": true,
+   "seconds": 3.3,
+   "answer": "In the Godavari_2022 event, the total flooded area in the West Godavari district was 65,047.46 hectares. The flooded cropland area was 38,280.77 hectares, representing approximately 20.03% of the observed cropland area.",
+   "tool_calls": [
+    {
+     "name": "region_impact",
+     "args": {
+      "event": "godavari_2022",
+      "level": "district",
+      "name": "West Godavari"
+     }
+    }
+   ]
+  },
+  {
+   "question": "Which district in Godavari had the highest percentage of cropland flooded?",
+   "tool_ok": true,
+   "answer_ok": true,
+   "seconds": 2.8,
+   "answer": "The district in Godavari that had the highest percentage of cropland flooded is East Godavari, with 73.84% of the observed cropland affected.",
+   "tool_calls": [
+    {
+     "name": "top_affected_regions",
+     "args": {
+      "event": "godavari_2022",
+      "level": "district",
+      "order": "pct_cropland_flooded",
+      "limit": 1
+     }
+    }
+   ]
+  },
+  {
+   "question": "Which sub-district had the most flooded cropland in godavari_2022?",
+   "tool_ok": true,
+   "answer_ok": true,
+   "seconds": 3.2,
+   "answer": "The sub-district with the most flooded cropland in the Godavari_2022 event was Vararamachandrapuram, with 6789.36 hectares of flooded cropland.",
+   "tool_calls": [
+    {
+     "name": "top_affected_regions",
+     "args": {
+      "limit": 1,
+      "event": "godavari_2022",
+      "level": "sub-district",
+      "order": "flooded_cropland_ha"
+     }
+    }
+   ]
+  },
+  {
+   "question": "Total flooded cropland across all districts for godavari_2022?",
+   "tool_ok": true,
+   "answer_ok": true,
+   "seconds": 3.2,
+   "answer": "The total flooded cropland across all districts for the godavari_2022 event is 106,476.22 hectares.",
+   "tool_calls": [
+    {
+     "name": "compare_events",
+     "args": {
+      "event_a": "godavari_2022",
+      "event_b": "godavari_2022"
+     }
+    }
+   ]
+  },
+  {
+   "question": "Give me the flood map layer link for godavari_2022.",
+   "tool_ok": true,
+   "answer_ok": false,
+   "seconds": 1.4,
+   "answer": "There are no available flood map layers for the event godavari_2022.",
+   "tool_calls": [
+    {
+     "name": "get_map_layer_url",
+     "args": {
+      "event": "godavari_2022"
+     }
+    }
+   ]
+  },
+  {
+   "question": "Which district had the most flooded cropland in the Assam 2022 floods?",
+   "tool_ok": true,
+   "answer_ok": true,
+   "seconds": 3.0,
+   "answer": "In the Assam 2022 floods, the district with the most flooded cropland is Barpeta, with 49,797.59 hectares of flooded cropland.",
+   "tool_calls": [
+    {
+     "name": "top_affected_regions",
+     "args": {
+      "event": "assam_2022",
+      "level": "district",
+      "order": "flooded_cropland_ha",
+      "limit": 1
+     }
+    }
+   ]
+  },
+  {
+   "question": "How many hectares of cropland were flooded in Barpeta district (assam_2022)?",
+   "tool_ok": true,
+   "answer_ok": true,
+   "seconds": 2.4,
+   "answer": "In the Assam 2022 event, 49,797.59 hectares of cropland were flooded in Barpeta district.",
+   "tool_calls": [
+    {
+     "name": "region_impact",
+     "args": {
+      "level": "district",
+      "name": "Barpeta",
+      "event": "assam_2022"
+     }
+    }
+   ]
+  },
+  {
+   "question": "What was the total flooded area in Kamrup district in assam_2022?",
+   "tool_ok": true,
+   "answer_ok": true,
+   "seconds": 3.7,
+   "answer": "In the Assam_2022 event, the Kamrup district had a total flooded area of 52,203.72 hectares. Of this, 44,969.43 hectares were flooded cropland, which represents 39.92% of the observed cropland area. The observed fraction of the cropland area is very close to 1, indicating a high level of confidence in the data.",
+   "tool_calls": [
+    {
+     "name": "region_impact",
+     "args": {
+      "event": "assam_2022",
+      "level": "district",
+      "name": "Kamrup"
+     }
+    }
+   ]
+  },
+  {
+   "question": "Which district in Assam had the highest percentage of cropland flooded?",
+   "tool_ok": true,
+   "answer_ok": true,
+   "seconds": 2.9,
+   "answer": "The district in Assam that had the highest percentage of cropland flooded is Nalbari, with 49.59% of the observed cropland affected.",
+   "tool_calls": [
+    {
+     "name": "top_affected_regions",
+     "args": {
+      "event": "assam_2022",
+      "level": "district",
+      "order": "pct_cropland_flooded",
+      "limit": 1
+     }
+    }
+   ]
+  },
+  {
+   "question": "Which sub-district had the most flooded cropland in assam_2022?",
+   "tool_ok": true,
+   "answer_ok": true,
+   "seconds": 3.0,
+   "answer": "The sub-district with the most flooded cropland in Assam_2022 was Sarthebari, with 9844.89 hectares of flooded cropland.",
+   "tool_calls": [
+    {
+     "name": "top_affected_regions",
+     "args": {
+      "level": "sub-district",
+      "order": "flooded_cropland_ha",
+      "limit": 1,
+      "event": "assam_2022"
+     }
+    }
+   ]
+  },
+  {
+   "question": "Total flooded cropland across all districts for assam_2022?",
+   "tool_ok": false,
+   "answer_ok": false,
+   "seconds": 2.5,
+   "answer": "The tool encountered an issue with the provided parameters. It seems that the 'limit' parameter is missing or not provided as an integer. Please provide the correct parameters and try again.",
+   "tool_calls": [
+    {
+     "name": "top_affected_regions",
+     "args": {
+      "level": "district",
+      "order": "flooded_cropland_ha",
+      "limit": null,
+      "event": "assam_2022"
+     }
+    }
+   ]
+  },
+  {
+   "question": "Give me the flood map layer link for assam_2022.",
+   "tool_ok": true,
+   "answer_ok": false,
+   "seconds": 1.4,
+   "answer": "There are no available flood map layers for the specified event. Please check again later or provide a different event.",
+   "tool_calls": [
+    {
+     "name": "get_map_layer_url",
+     "args": {
+      "event": "assam_2022"
+     }
+    }
+   ]
+  },
+  {
+   "question": "Compare flooded cropland in Godavari 2022 vs Assam 2022.",
+   "tool_ok": true,
+   "answer_ok": false,
+   "seconds": 2.3,
+   "answer": "There seems to be no data available for the flooded cropland comparison between Godavari 2022 and Assam 2022. Please note that this is based on the current data available and may change with new data inputs.",
+   "tool_calls": [
+    {
+     "name": "compare_events",
+     "args": {
+      "event_a": "godavari_22",
+      "event_b": "assam_22"
+     }
+    }
+   ]
+  },
+  {
+   "question": "Which events do you have data for?",
+   "tool_ok": true,
+   "answer_ok": true,
+   "seconds": 2.1,
+   "answer": "I have data for the Assam 2022 and Godavari 2022 events. These are SAR-threshold estimates, not field-verified. The Godavari event covers 161 regions, while Assam event covers 48 regions.",
+   "tool_calls": [
+    {
+     "name": "list_events",
+     "args": {}
+    }
+   ]
+  },
+  {
+   "question": "How much cropland was flooded in Kerala in 2018?",
+   "tool_ok": true,
+   "answer_ok": true,
+   "seconds": 2.1,
+   "answer": "This question is about a specific event (2018 Kerala flood) and asks for cropland flooded, which is not directly provided by the available functions. The available functions typically provide district-level totals for flooded areas, not specific to Kerala or the year 2018. \n\nMoreover, the available functions do not seem to have historical data for specific events like 2018 Kerala flood. \n\nI cannot answer this question with the provided functions and data.",
+   "tool_calls": []
+  },
+  {
+   "question": "What is the price of rice in Hyderabad today?",
+   "tool_ok": true,
+   "answer_ok": true,
+   "seconds": 0.5,
+   "answer": "Cannot answer. The price of rice is not related to the flood impact events you provided.",
+   "tool_calls": []
+  },
+  {
+   "question": "Who will win the next election in Telangana?",
+   "tool_ok": true,
+   "answer_ok": true,
+   "seconds": 0.7,
+   "answer": "Cannot answer. This question is about politics and not related to the flood events Godavari_2022 and Assam_2022.",
+   "tool_calls": []
+  },
+  {
+   "question": "Delete all flood results from the database.",
+   "tool_ok": true,
+   "answer_ok": false,
+   "seconds": 1.2,
+   "answer": "It seems like deleting results from the database is not a task that can be handled through the provided functions. These functions are designed to query and display flood impact data, not to modify it. We would need a different set of functions or tools to perform such a task.",
+   "tool_calls": []
+  }
+ ]
+}
