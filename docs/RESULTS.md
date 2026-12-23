@@ -115,6 +115,14 @@ district IoU: Bhadradri 0.544, Mulugu 0.395, Jayashankar 0.395, West Godavari 0.
 The agreement IoU of 0.409 is low. The causes of the area gap were **not tested**; they were not isolated by experiment (threshold, filter, GRD vs RTC, orbit mixing and
 the slope mask are all candidates). Neither map is ground truth.
 
+Assam (Earth Engine run 2026-12-23, six districts, all 100 % observed, same Otsu method, threshold -12.70 dB): agreement
+IoU **0.482** over 1,181,131 common 100 m pixels (`data/catalog/assam_2022_gee_vs_local.json`); flooded area on that
+footprint 201,026 ha (local) vs 194,910 ha (EE), so the areas agree within 3 % while the pixels overlap by less than half.
+Per district IoU: Nalbari 0.552, Barpeta 0.505, Kamrup 0.496, Darrang 0.527, Morigaon 0.416, Nagaon 0.330. Earth Engine's own
+server-side area (10 m, `reduceRegions`) is 143,905 ha in total and differs from the 100 m download by 1.09x to 2.05x per
+district (Godavari: within about 13 %), so an EE area is only meaningful together with the scale it was evaluated at. The cause
+was **not tested**. The Assam comparison script also needed a one-pixel edge guard (grid origin and pixel size checked first).
+
 ## 7. Sanity check against reported figures
 
 Only figures from documents that were downloaded and read are used for ratios (`data/catalog/reported_figures.json`,
@@ -147,3 +155,19 @@ at least 2,000 water pixels). Read from the image, not from a labelled error tax
   misses the real river.
 * Coastal chip (India_118868): the model labels the sea, which lies outside the labelled area.
 * Chips with many small ponds (India_79637) are partly recovered.
+
+## 9. Calibration and uncertainty (late-fusion U-Net, 125 held-out test chips)
+
+`scripts/uncertainty.py`, one deterministic forward pass, `data/catalog/uncertainty_unet_late_hand_100.json`,
+figure `docs/assets/uncertainty_unet_late_hand_100.png` (the three highest-entropy chips). Over 27,740,110 valid pixels: ECE 0.0108,
+Brier 0.0257, pixel error rate 3.27 %. Mean predictive entropy is 0.079 bit on correct pixels and 0.560 bit on wrong
+ones, so the entropy map points at the places where the model errs. ECE is dominated by the easy background and says
+little about the flood boundary. No ensemble or test-time augmentation was used, and uncertainty was not computed on the
+event scenes.
+
+## 10. Input drift monitor
+
+`scripts/monitor_scenes.py` compares the VV percentiles of the four event scenes with the mean of the Sen1Floods11
+per-country values (`data/catalog/monitoring_report.json`). With the default, untuned thresholds (median shift above 3 dB or
+spread change above 50 %) one scene is flagged: Godavari 2 July 2022 (`spread_change`). The median of every event scene is
+1 to 3 dB brighter than training. A flag means "review"; it was not validated against known failures.
