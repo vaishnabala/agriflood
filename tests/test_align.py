@@ -130,7 +130,7 @@ def test_translate_to_cog_leaves_no_partial_file_on_failure(
         Path(dst).write_bytes(b"half")
         raise RuntimeError("killed")
 
-    monkeypatch.setattr(cog, "cog_translate", boom)
+    monkeypatch.setattr(cog, "rio_copy", boom)
     out = tmp_path / "out.tif"
     with pytest.raises(RuntimeError):
         cog.translate_to_cog(tmp_path / "src.tif", out, kind="continuous")

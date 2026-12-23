@@ -15,6 +15,7 @@ import rasterio
 from rasterio.crs import CRS
 from rasterio.enums import Resampling
 from rasterio.io import MemoryFile
+from rasterio.shutil import copy as rio_copy
 from rasterio.transform import Affine
 from rio_cogeo.cogeo import cog_translate, cog_validate
 from rio_cogeo.profiles import cog_profiles
@@ -69,21 +70,17 @@ def translate_to_cog(
 ) -> Path:
     """Convert an on-disk raster to a COG without loading it whole (block-wise)."""
     dst_path.parent.mkdir(parents=True, exist_ok=True)
-    profile = cog_profiles.get("deflate").copy()  # type: ignore[no-untyped-call]
-    profile.update(blockxsize=blocksize, blockysize=blocksize)
     # Write next to the target, then rename: a killed run must never leave a half-written
     # file under the final name (idempotent jobs trust files that exist).
     part = dst_path.with_name(dst_path.name + ".part")
     part.unlink(missing_ok=True)
-    cog_translate(
-        str(src_path),
-        str(part),
-        profile,
-        nodata=nodata,
+    # GDAL's COG driver streams in C. rio-cogeo's cog_translate stalled for 2.5+ h at 100% CPU on a
+    # 4-band 32119 x 28507 raster where this takes 10 s (failures_log 2026-12-23, Phase 7).
+    rio_copy(
+        str(src_path), str(part), driver="COG", compress="deflate", blocksize=blocksize,
         overview_resampling="nearest" if kind == "categorical" else "average",
-        quiet=True,
-        in_memory=False,
-    )
+        num_threads="ALL_CPUS",
+    )  # fmt: skip
     part.replace(dst_path)
     return dst_path
 
