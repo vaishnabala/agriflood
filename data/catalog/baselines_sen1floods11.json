@@ -1,0 +1,1884 @@
+{
+ "config": {
+  "jrc_permanent_value": 1,
+  "otsu": {
+   "lee_size": 5,
+   "vh_bounds_db": [
+    -28.0,
+    -16.0
+   ],
+   "vv_bounds_db": [
+    -22.0,
+    -10.0
+   ]
+  },
+  "rf": {
+   "max_depth": 20,
+   "min_samples_leaf": 20,
+   "n_estimators": 100,
+   "pixels_per_chip": 2000
+  },
+  "seed": 42
+ },
+ "global_thresholds_db": {
+  "vh_db": -23.0,
+  "vv_db": -15.799999999999997
+ },
+ "otsu_per_chip_used": {
+  "vh_db": 82,
+  "vv_db": 64
+ },
+ "results": {
+  "global_vh": {
+   "bolivia": {
+    "all_water": {
+     "f1": 0.7591,
+     "iou": 0.6117,
+     "n_pixels": 2824370,
+     "precision": 0.9089,
+     "recall": 0.6517
+    },
+    "flood": {
+     "f1": 0.7512,
+     "iou": 0.6016,
+     "n_pixels": 2785534,
+     "precision": 0.9049,
+     "recall": 0.6422
+    }
+   },
+   "test": {
+    "all_water": {
+     "f1": 0.7378,
+     "iou": 0.5846,
+     "n_pixels": 20443959,
+     "precision": 0.8094,
+     "recall": 0.6778
+    },
+    "flood": {
+     "f1": 0.5893,
+     "iou": 0.4178,
+     "n_pixels": 19500894,
+     "precision": 0.6892,
+     "recall": 0.5147
+    }
+   },
+   "test/Ghana": {
+    "all_water": {
+     "f1": 0.6371,
+     "iou": 0.4675,
+     "n_pixels": 2133857,
+     "precision": 0.8797,
+     "recall": 0.4994
+    },
+    "flood": {
+     "f1": 0.3928,
+     "iou": 0.2444,
+     "n_pixels": 2064398,
+     "precision": 0.9575,
+     "recall": 0.2471
+    }
+   },
+   "test/India": {
+    "all_water": {
+     "f1": 0.7842,
+     "iou": 0.645,
+     "n_pixels": 3224168,
+     "precision": 0.8954,
+     "recall": 0.6975
+    },
+    "flood": {
+     "f1": 0.6894,
+     "iou": 0.526,
+     "n_pixels": 3005497,
+     "precision": 0.844,
+     "recall": 0.5826
+    }
+   },
+   "test/Mekong": {
+    "all_water": {
+     "f1": 0.8381,
+     "iou": 0.7213,
+     "n_pixels": 1453220,
+     "precision": 0.9714,
+     "recall": 0.737
+    },
+    "flood": {
+     "f1": 0.8168,
+     "iou": 0.6904,
+     "n_pixels": 1431116,
+     "precision": 0.9668,
+     "recall": 0.7071
+    }
+   },
+   "test/Nigeria": {
+    "all_water": {
+     "f1": 0.8643,
+     "iou": 0.7611,
+     "n_pixels": 737475,
+     "precision": 0.9498,
+     "recall": 0.7929
+    },
+    "flood": {
+     "f1": 0.8414,
+     "iou": 0.7263,
+     "n_pixels": 721170,
+     "precision": 0.9403,
+     "recall": 0.7614
+    }
+   },
+   "test/Pakistan": {
+    "all_water": {
+     "f1": 0.2605,
+     "iou": 0.1498,
+     "n_pixels": 1107924,
+     "precision": 0.2922,
+     "recall": 0.2351
+    },
+    "flood": {
+     "f1": 0.2513,
+     "iou": 0.1437,
+     "n_pixels": 1096747,
+     "precision": 0.287,
+     "recall": 0.2235
+    }
+   },
+   "test/Paraguay": {
+    "all_water": {
+     "f1": 0.6503,
+     "iou": 0.4818,
+     "n_pixels": 3255418,
+     "precision": 0.6132,
+     "recall": 0.6921
+    },
+    "flood": {
+     "f1": 0.4053,
+     "iou": 0.2542,
+     "n_pixels": 3162104,
+     "precision": 0.3654,
+     "recall": 0.4551
+    }
+   },
+   "test/Somalia": {
+    "all_water": {
+     "f1": 0.4319,
+     "iou": 0.2755,
+     "n_pixels": 1326678,
+     "precision": 0.6103,
+     "recall": 0.3343
+    },
+    "flood": {
+     "f1": 0.4319,
+     "iou": 0.2755,
+     "n_pixels": 1326678,
+     "precision": 0.6103,
+     "recall": 0.3343
+    }
+   },
+   "test/Spain": {
+    "all_water": {
+     "f1": 0.7963,
+     "iou": 0.6615,
+     "n_pixels": 1481713,
+     "precision": 0.8859,
+     "recall": 0.7231
+    },
+    "flood": {
+     "f1": 0.7123,
+     "iou": 0.5531,
+     "n_pixels": 1372052,
+     "precision": 0.8281,
+     "recall": 0.6249
+    }
+   },
+   "test/Sri-Lanka": {
+    "all_water": {
+     "f1": 0.9227,
+     "iou": 0.8565,
+     "n_pixels": 2053984,
+     "precision": 0.9522,
+     "recall": 0.895
+    },
+    "flood": {
+     "f1": 0.1898,
+     "iou": 0.1048,
+     "n_pixels": 1704641,
+     "precision": 0.2913,
+     "recall": 0.1407
+    }
+   },
+   "test/USA": {
+    "all_water": {
+     "f1": 0.6573,
+     "iou": 0.4896,
+     "n_pixels": 3669522,
+     "precision": 0.5914,
+     "recall": 0.7399
+    },
+    "flood": {
+     "f1": 0.4382,
+     "iou": 0.2806,
+     "n_pixels": 3616491,
+     "precision": 0.3675,
+     "recall": 0.5428
+    }
+   }
+  },
+  "global_vv": {
+   "bolivia": {
+    "all_water": {
+     "f1": 0.6803,
+     "iou": 0.5155,
+     "n_pixels": 2824370,
+     "precision": 0.9072,
+     "recall": 0.5442
+    },
+    "flood": {
+     "f1": 0.6634,
+     "iou": 0.4963,
+     "n_pixels": 2785534,
+     "precision": 0.904,
+     "recall": 0.5239
+    }
+   },
+   "test": {
+    "all_water": {
+     "f1": 0.6543,
+     "iou": 0.4862,
+     "n_pixels": 20443959,
+     "precision": 0.8041,
+     "recall": 0.5515
+    },
+    "flood": {
+     "f1": 0.5702,
+     "iou": 0.3988,
+     "n_pixels": 19500894,
+     "precision": 0.7095,
+     "recall": 0.4766
+    }
+   },
+   "test/Ghana": {
+    "all_water": {
+     "f1": 0.594,
+     "iou": 0.4225,
+     "n_pixels": 2133857,
+     "precision": 0.8725,
+     "recall": 0.4503
+    },
+    "flood": {
+     "f1": 0.312,
+     "iou": 0.1849,
+     "n_pixels": 2064398,
+     "precision": 0.9629,
+     "recall": 0.1862
+    }
+   },
+   "test/India": {
+    "all_water": {
+     "f1": 0.7972,
+     "iou": 0.6628,
+     "n_pixels": 3224168,
+     "precision": 0.9371,
+     "recall": 0.6936
+    },
+    "flood": {
+     "f1": 0.7036,
+     "iou": 0.5428,
+     "n_pixels": 3005497,
+     "precision": 0.9038,
+     "recall": 0.576
+    }
+   },
+   "test/Mekong": {
+    "all_water": {
+     "f1": 0.8591,
+     "iou": 0.753,
+     "n_pixels": 1453220,
+     "precision": 0.9722,
+     "recall": 0.7696
+    },
+    "flood": {
+     "f1": 0.8413,
+     "iou": 0.726,
+     "n_pixels": 1431116,
+     "precision": 0.968,
+     "recall": 0.7439
+    }
+   },
+   "test/Nigeria": {
+    "all_water": {
+     "f1": 0.86,
+     "iou": 0.7543,
+     "n_pixels": 737475,
+     "precision": 0.9622,
+     "recall": 0.7774
+    },
+    "flood": {
+     "f1": 0.8361,
+     "iou": 0.7183,
+     "n_pixels": 721170,
+     "precision": 0.9547,
+     "recall": 0.7436
+    }
+   },
+   "test/Pakistan": {
+    "all_water": {
+     "f1": 0.2264,
+     "iou": 0.1277,
+     "n_pixels": 1107924,
+     "precision": 0.3303,
+     "recall": 0.1722
+    },
+    "flood": {
+     "f1": 0.2144,
+     "iou": 0.1201,
+     "n_pixels": 1096747,
+     "precision": 0.3244,
+     "recall": 0.1602
+    }
+   },
+   "test/Paraguay": {
+    "all_water": {
+     "f1": 0.6569,
+     "iou": 0.4891,
+     "n_pixels": 3255418,
+     "precision": 0.7471,
+     "recall": 0.5862
+    },
+    "flood": {
+     "f1": 0.3162,
+     "iou": 0.1878,
+     "n_pixels": 3162104,
+     "precision": 0.4204,
+     "recall": 0.2534
+    }
+   },
+   "test/Somalia": {
+    "all_water": {
+     "f1": 0.3291,
+     "iou": 0.1969,
+     "n_pixels": 1326678,
+     "precision": 0.4483,
+     "recall": 0.2599
+    },
+    "flood": {
+     "f1": 0.3291,
+     "iou": 0.1969,
+     "n_pixels": 1326678,
+     "precision": 0.4483,
+     "recall": 0.2599
+    }
+   },
+   "test/Spain": {
+    "all_water": {
+     "f1": 0.7786,
+     "iou": 0.6375,
+     "n_pixels": 1481713,
+     "precision": 0.9174,
+     "recall": 0.6763
+    },
+    "flood": {
+     "f1": 0.6832,
+     "iou": 0.5188,
+     "n_pixels": 1372052,
+     "precision": 0.8706,
+     "recall": 0.5622
+    }
+   },
+   "test/Sri-Lanka": {
+    "all_water": {
+     "f1": 0.3566,
+     "iou": 0.217,
+     "n_pixels": 2053984,
+     "precision": 0.9238,
+     "recall": 0.2209
+    },
+    "flood": {
+     "f1": 0.1677,
+     "iou": 0.0915,
+     "n_pixels": 1704641,
+     "precision": 0.4581,
+     "recall": 0.1027
+    }
+   },
+   "test/USA": {
+    "all_water": {
+     "f1": 0.5293,
+     "iou": 0.3599,
+     "n_pixels": 3669522,
+     "precision": 0.411,
+     "recall": 0.7434
+    },
+    "flood": {
+     "f1": 0.3104,
+     "iou": 0.1837,
+     "n_pixels": 3616491,
+     "precision": 0.2175,
+     "recall": 0.5419
+    }
+   }
+  },
+  "mndwi>0": {
+   "bolivia": {
+    "all_water": {
+     "f1": 0.7169,
+     "iou": 0.5587,
+     "n_pixels": 2824370,
+     "precision": 0.5685,
+     "recall": 0.9702
+    },
+    "flood": {
+     "f1": 0.7048,
+     "iou": 0.5442,
+     "n_pixels": 2785534,
+     "precision": 0.5537,
+     "recall": 0.9694
+    }
+   },
+   "test": {
+    "all_water": {
+     "f1": 0.7946,
+     "iou": 0.6592,
+     "n_pixels": 20443959,
+     "precision": 0.6754,
+     "recall": 0.9649
+    },
+    "flood": {
+     "f1": 0.7143,
+     "iou": 0.5555,
+     "n_pixels": 19500894,
+     "precision": 0.5734,
+     "recall": 0.9469
+    }
+   },
+   "test/Ghana": {
+    "all_water": {
+     "f1": 0.8031,
+     "iou": 0.6709,
+     "n_pixels": 2133857,
+     "precision": 0.8157,
+     "recall": 0.7908
+    },
+    "flood": {
+     "f1": 0.7414,
+     "iou": 0.5891,
+     "n_pixels": 2064398,
+     "precision": 0.7949,
+     "recall": 0.6947
+    }
+   },
+   "test/India": {
+    "all_water": {
+     "f1": 0.8333,
+     "iou": 0.7142,
+     "n_pixels": 3224168,
+     "precision": 0.726,
+     "recall": 0.9778
+    },
+    "flood": {
+     "f1": 0.7754,
+     "iou": 0.6332,
+     "n_pixels": 3005497,
+     "precision": 0.6465,
+     "recall": 0.9686
+    }
+   },
+   "test/Mekong": {
+    "all_water": {
+     "f1": 0.9022,
+     "iou": 0.8218,
+     "n_pixels": 1453220,
+     "precision": 0.8317,
+     "recall": 0.9857
+    },
+    "flood": {
+     "f1": 0.8918,
+     "iou": 0.8048,
+     "n_pixels": 1431116,
+     "precision": 0.8154,
+     "recall": 0.984
+    }
+   },
+   "test/Nigeria": {
+    "all_water": {
+     "f1": 0.9512,
+     "iou": 0.907,
+     "n_pixels": 737475,
+     "precision": 0.9197,
+     "recall": 0.985
+    },
+    "flood": {
+     "f1": 0.944,
+     "iou": 0.894,
+     "n_pixels": 721170,
+     "precision": 0.9083,
+     "recall": 0.9827
+    }
+   },
+   "test/Pakistan": {
+    "all_water": {
+     "f1": 0.8346,
+     "iou": 0.7162,
+     "n_pixels": 1107924,
+     "precision": 0.7264,
+     "recall": 0.9807
+    },
+    "flood": {
+     "f1": 0.8394,
+     "iou": 0.7232,
+     "n_pixels": 1096747,
+     "precision": 0.7337,
+     "recall": 0.9807
+    }
+   },
+   "test/Paraguay": {
+    "all_water": {
+     "f1": 0.5888,
+     "iou": 0.4173,
+     "n_pixels": 3255418,
+     "precision": 0.4255,
+     "recall": 0.9556
+    },
+    "flood": {
+     "f1": 0.4287,
+     "iou": 0.2729,
+     "n_pixels": 3162104,
+     "precision": 0.2796,
+     "recall": 0.9193
+    }
+   },
+   "test/Somalia": {
+    "all_water": {
+     "f1": 0.7263,
+     "iou": 0.5702,
+     "n_pixels": 1326678,
+     "precision": 0.5772,
+     "recall": 0.9792
+    },
+    "flood": {
+     "f1": 0.7263,
+     "iou": 0.5702,
+     "n_pixels": 1326678,
+     "precision": 0.5772,
+     "recall": 0.9792
+    }
+   },
+   "test/Spain": {
+    "all_water": {
+     "f1": 0.8569,
+     "iou": 0.7496,
+     "n_pixels": 1481713,
+     "precision": 0.754,
+     "recall": 0.9922
+    },
+    "flood": {
+     "f1": 0.8104,
+     "iou": 0.6813,
+     "n_pixels": 1372052,
+     "precision": 0.6864,
+     "recall": 0.989
+    }
+   },
+   "test/Sri-Lanka": {
+    "all_water": {
+     "f1": 0.7031,
+     "iou": 0.5421,
+     "n_pixels": 2053984,
+     "precision": 0.5456,
+     "recall": 0.9885
+    },
+    "flood": {
+     "f1": 0.1857,
+     "iou": 0.1023,
+     "n_pixels": 1704641,
+     "precision": 0.1036,
+     "recall": 0.8948
+    }
+   },
+   "test/USA": {
+    "all_water": {
+     "f1": 0.8691,
+     "iou": 0.7685,
+     "n_pixels": 3669522,
+     "precision": 0.837,
+     "recall": 0.9038
+    },
+    "flood": {
+     "f1": 0.7693,
+     "iou": 0.6251,
+     "n_pixels": 3616491,
+     "precision": 0.7211,
+     "recall": 0.8245
+    }
+   }
+  },
+  "ndwi>0": {
+   "bolivia": {
+    "all_water": {
+     "f1": 0.9109,
+     "iou": 0.8364,
+     "n_pixels": 2824370,
+     "precision": 0.93,
+     "recall": 0.8925
+    },
+    "flood": {
+     "f1": 0.9083,
+     "iou": 0.832,
+     "n_pixels": 2785534,
+     "precision": 0.9273,
+     "recall": 0.8901
+    }
+   },
+   "test": {
+    "all_water": {
+     "f1": 0.8713,
+     "iou": 0.772,
+     "n_pixels": 20443959,
+     "precision": 0.9225,
+     "recall": 0.8255
+    },
+    "flood": {
+     "f1": 0.8045,
+     "iou": 0.6729,
+     "n_pixels": 19500894,
+     "precision": 0.8857,
+     "recall": 0.737
+    }
+   },
+   "test/Ghana": {
+    "all_water": {
+     "f1": 0.6759,
+     "iou": 0.5104,
+     "n_pixels": 2133857,
+     "precision": 0.8931,
+     "recall": 0.5437
+    },
+    "flood": {
+     "f1": 0.5017,
+     "iou": 0.3349,
+     "n_pixels": 2064398,
+     "precision": 0.9823,
+     "recall": 0.3369
+    }
+   },
+   "test/India": {
+    "all_water": {
+     "f1": 0.8932,
+     "iou": 0.8071,
+     "n_pixels": 3224168,
+     "precision": 0.8712,
+     "recall": 0.9164
+    },
+    "flood": {
+     "f1": 0.853,
+     "iou": 0.7437,
+     "n_pixels": 3005497,
+     "precision": 0.8272,
+     "recall": 0.8805
+    }
+   },
+   "test/Mekong": {
+    "all_water": {
+     "f1": 0.9619,
+     "iou": 0.9265,
+     "n_pixels": 1453220,
+     "precision": 0.9943,
+     "recall": 0.9315
+    },
+    "flood": {
+     "f1": 0.9582,
+     "iou": 0.9198,
+     "n_pixels": 1431116,
+     "precision": 0.9936,
+     "recall": 0.9253
+    }
+   },
+   "test/Nigeria": {
+    "all_water": {
+     "f1": 0.9415,
+     "iou": 0.8895,
+     "n_pixels": 737475,
+     "precision": 0.9905,
+     "recall": 0.8972
+    },
+    "flood": {
+     "f1": 0.932,
+     "iou": 0.8727,
+     "n_pixels": 721170,
+     "precision": 0.9889,
+     "recall": 0.8814
+    }
+   },
+   "test/Pakistan": {
+    "all_water": {
+     "f1": 0.7295,
+     "iou": 0.5742,
+     "n_pixels": 1107924,
+     "precision": 0.7872,
+     "recall": 0.6796
+    },
+    "flood": {
+     "f1": 0.7333,
+     "iou": 0.5789,
+     "n_pixels": 1096747,
+     "precision": 0.7975,
+     "recall": 0.6787
+    }
+   },
+   "test/Paraguay": {
+    "all_water": {
+     "f1": 0.7991,
+     "iou": 0.6655,
+     "n_pixels": 3255418,
+     "precision": 0.9628,
+     "recall": 0.683
+    },
+    "flood": {
+     "f1": 0.5754,
+     "iou": 0.4039,
+     "n_pixels": 3162104,
+     "precision": 0.8986,
+     "recall": 0.4232
+    }
+   },
+   "test/Somalia": {
+    "all_water": {
+     "f1": 0.8273,
+     "iou": 0.7054,
+     "n_pixels": 1326678,
+     "precision": 0.961,
+     "recall": 0.7262
+    },
+    "flood": {
+     "f1": 0.8273,
+     "iou": 0.7054,
+     "n_pixels": 1326678,
+     "precision": 0.961,
+     "recall": 0.7262
+    }
+   },
+   "test/Spain": {
+    "all_water": {
+     "f1": 0.8813,
+     "iou": 0.7878,
+     "n_pixels": 1481713,
+     "precision": 0.9349,
+     "recall": 0.8335
+    },
+    "flood": {
+     "f1": 0.8305,
+     "iou": 0.7101,
+     "n_pixels": 1372052,
+     "precision": 0.9065,
+     "recall": 0.7661
+    }
+   },
+   "test/Sri-Lanka": {
+    "all_water": {
+     "f1": 0.9472,
+     "iou": 0.8997,
+     "n_pixels": 2053984,
+     "precision": 0.9953,
+     "recall": 0.9035
+    },
+    "flood": {
+     "f1": 0.3389,
+     "iou": 0.204,
+     "n_pixels": 1704641,
+     "precision": 0.8781,
+     "recall": 0.2099
+    }
+   },
+   "test/USA": {
+    "all_water": {
+     "f1": 0.8261,
+     "iou": 0.7037,
+     "n_pixels": 3669522,
+     "precision": 0.9776,
+     "recall": 0.7152
+    },
+    "flood": {
+     "f1": 0.644,
+     "iou": 0.4749,
+     "n_pixels": 3616491,
+     "precision": 0.9462,
+     "recall": 0.4881
+    }
+   }
+  },
+  "otsu_vh": {
+   "bolivia": {
+    "all_water": {
+     "f1": 0.8155,
+     "iou": 0.6885,
+     "n_pixels": 2824370,
+     "precision": 0.7562,
+     "recall": 0.8849
+    },
+    "flood": {
+     "f1": 0.8072,
+     "iou": 0.6767,
+     "n_pixels": 2785534,
+     "precision": 0.746,
+     "recall": 0.8793
+    }
+   },
+   "test": {
+    "all_water": {
+     "f1": 0.4887,
+     "iou": 0.3234,
+     "n_pixels": 20443959,
+     "precision": 0.3606,
+     "recall": 0.7577
+    },
+    "flood": {
+     "f1": 0.3765,
+     "iou": 0.2319,
+     "n_pixels": 19500894,
+     "precision": 0.2559,
+     "recall": 0.7122
+    }
+   },
+   "test/Ghana": {
+    "all_water": {
+     "f1": 0.3238,
+     "iou": 0.1932,
+     "n_pixels": 2133857,
+     "precision": 0.2192,
+     "recall": 0.6195
+    },
+    "flood": {
+     "f1": 0.1836,
+     "iou": 0.1011,
+     "n_pixels": 2064398,
+     "precision": 0.1166,
+     "recall": 0.432
+    }
+   },
+   "test/India": {
+    "all_water": {
+     "f1": 0.8027,
+     "iou": 0.6704,
+     "n_pixels": 3224168,
+     "precision": 0.7536,
+     "recall": 0.8586
+    },
+    "flood": {
+     "f1": 0.7286,
+     "iou": 0.5731,
+     "n_pixels": 3005497,
+     "precision": 0.6698,
+     "recall": 0.7988
+    }
+   },
+   "test/Mekong": {
+    "all_water": {
+     "f1": 0.8101,
+     "iou": 0.6808,
+     "n_pixels": 1453220,
+     "precision": 0.8773,
+     "recall": 0.7525
+    },
+    "flood": {
+     "f1": 0.7866,
+     "iou": 0.6482,
+     "n_pixels": 1431116,
+     "precision": 0.8603,
+     "recall": 0.7244
+    }
+   },
+   "test/Nigeria": {
+    "all_water": {
+     "f1": 0.6173,
+     "iou": 0.4464,
+     "n_pixels": 737475,
+     "precision": 0.4997,
+     "recall": 0.8072
+    },
+    "flood": {
+     "f1": 0.5739,
+     "iou": 0.4025,
+     "n_pixels": 721170,
+     "precision": 0.4548,
+     "recall": 0.7778
+    }
+   },
+   "test/Pakistan": {
+    "all_water": {
+     "f1": 0.3419,
+     "iou": 0.2062,
+     "n_pixels": 1107924,
+     "precision": 0.2602,
+     "recall": 0.4984
+    },
+    "flood": {
+     "f1": 0.3377,
+     "iou": 0.2031,
+     "n_pixels": 1096747,
+     "precision": 0.2576,
+     "recall": 0.49
+    }
+   },
+   "test/Paraguay": {
+    "all_water": {
+     "f1": 0.4213,
+     "iou": 0.2669,
+     "n_pixels": 3255418,
+     "precision": 0.2777,
+     "recall": 0.8723
+    },
+    "flood": {
+     "f1": 0.2616,
+     "iou": 0.1505,
+     "n_pixels": 3162104,
+     "precision": 0.1572,
+     "recall": 0.7791
+    }
+   },
+   "test/Somalia": {
+    "all_water": {
+     "f1": 0.2979,
+     "iou": 0.175,
+     "n_pixels": 1326678,
+     "precision": 0.1778,
+     "recall": 0.9187
+    },
+    "flood": {
+     "f1": 0.2979,
+     "iou": 0.175,
+     "n_pixels": 1326678,
+     "precision": 0.1778,
+     "recall": 0.9187
+    }
+   },
+   "test/Spain": {
+    "all_water": {
+     "f1": 0.609,
+     "iou": 0.4378,
+     "n_pixels": 1481713,
+     "precision": 0.5082,
+     "recall": 0.7597
+    },
+    "flood": {
+     "f1": 0.5049,
+     "iou": 0.3377,
+     "n_pixels": 1372052,
+     "precision": 0.3974,
+     "recall": 0.6919
+    }
+   },
+   "test/Sri-Lanka": {
+    "all_water": {
+     "f1": 0.5903,
+     "iou": 0.4187,
+     "n_pixels": 2053984,
+     "precision": 0.5568,
+     "recall": 0.628
+    },
+    "flood": {
+     "f1": 0.2262,
+     "iou": 0.1275,
+     "n_pixels": 1704641,
+     "precision": 0.1343,
+     "recall": 0.7147
+    }
+   },
+   "test/USA": {
+    "all_water": {
+     "f1": 0.1478,
+     "iou": 0.0798,
+     "n_pixels": 3669522,
+     "precision": 0.0807,
+     "recall": 0.8782
+    },
+    "flood": {
+     "f1": 0.078,
+     "iou": 0.0406,
+     "n_pixels": 3616491,
+     "precision": 0.0411,
+     "recall": 0.7851
+    }
+   }
+  },
+  "otsu_vv": {
+   "bolivia": {
+    "all_water": {
+     "f1": 0.8045,
+     "iou": 0.6729,
+     "n_pixels": 2824370,
+     "precision": 0.7754,
+     "recall": 0.8359
+    },
+    "flood": {
+     "f1": 0.795,
+     "iou": 0.6598,
+     "n_pixels": 2785534,
+     "precision": 0.7659,
+     "recall": 0.8264
+    }
+   },
+   "test": {
+    "all_water": {
+     "f1": 0.5336,
+     "iou": 0.3639,
+     "n_pixels": 20443959,
+     "precision": 0.4387,
+     "recall": 0.6809
+    },
+    "flood": {
+     "f1": 0.4115,
+     "iou": 0.259,
+     "n_pixels": 19500894,
+     "precision": 0.3114,
+     "recall": 0.6063
+    }
+   },
+   "test/Ghana": {
+    "all_water": {
+     "f1": 0.6619,
+     "iou": 0.4946,
+     "n_pixels": 2133857,
+     "precision": 0.8806,
+     "recall": 0.5302
+    },
+    "flood": {
+     "f1": 0.45,
+     "iou": 0.2903,
+     "n_pixels": 2064398,
+     "precision": 0.9472,
+     "recall": 0.2951
+    }
+   },
+   "test/India": {
+    "all_water": {
+     "f1": 0.8446,
+     "iou": 0.731,
+     "n_pixels": 3224168,
+     "precision": 0.9127,
+     "recall": 0.786
+    },
+    "flood": {
+     "f1": 0.7766,
+     "iou": 0.6348,
+     "n_pixels": 3005497,
+     "precision": 0.8748,
+     "recall": 0.6982
+    }
+   },
+   "test/Mekong": {
+    "all_water": {
+     "f1": 0.8566,
+     "iou": 0.7492,
+     "n_pixels": 1453220,
+     "precision": 0.9379,
+     "recall": 0.7882
+    },
+    "flood": {
+     "f1": 0.8389,
+     "iou": 0.7225,
+     "n_pixels": 1431116,
+     "precision": 0.9292,
+     "recall": 0.7645
+    }
+   },
+   "test/Nigeria": {
+    "all_water": {
+     "f1": 0.6036,
+     "iou": 0.4322,
+     "n_pixels": 737475,
+     "precision": 0.4824,
+     "recall": 0.806
+    },
+    "flood": {
+     "f1": 0.5598,
+     "iou": 0.3887,
+     "n_pixels": 721170,
+     "precision": 0.4377,
+     "recall": 0.7766
+    }
+   },
+   "test/Pakistan": {
+    "all_water": {
+     "f1": 0.3757,
+     "iou": 0.2313,
+     "n_pixels": 1107924,
+     "precision": 0.3448,
+     "recall": 0.4127
+    },
+    "flood": {
+     "f1": 0.3707,
+     "iou": 0.2275,
+     "n_pixels": 1096747,
+     "precision": 0.3431,
+     "recall": 0.403
+    }
+   },
+   "test/Paraguay": {
+    "all_water": {
+     "f1": 0.3318,
+     "iou": 0.1989,
+     "n_pixels": 3255418,
+     "precision": 0.2243,
+     "recall": 0.6375
+    },
+    "flood": {
+     "f1": 0.128,
+     "iou": 0.0684,
+     "n_pixels": 3162104,
+     "precision": 0.0785,
+     "recall": 0.346
+    }
+   },
+   "test/Somalia": {
+    "all_water": {
+     "f1": 0.2146,
+     "iou": 0.1202,
+     "n_pixels": 1326678,
+     "precision": 0.1281,
+     "recall": 0.662
+    },
+    "flood": {
+     "f1": 0.2146,
+     "iou": 0.1202,
+     "n_pixels": 1326678,
+     "precision": 0.1281,
+     "recall": 0.662
+    }
+   },
+   "test/Spain": {
+    "all_water": {
+     "f1": 0.7535,
+     "iou": 0.6045,
+     "n_pixels": 1481713,
+     "precision": 0.7749,
+     "recall": 0.7334
+    },
+    "flood": {
+     "f1": 0.6742,
+     "iou": 0.5085,
+     "n_pixels": 1372052,
+     "precision": 0.6864,
+     "recall": 0.6625
+    }
+   },
+   "test/Sri-Lanka": {
+    "all_water": {
+     "f1": 0.6692,
+     "iou": 0.5029,
+     "n_pixels": 2053984,
+     "precision": 0.9412,
+     "recall": 0.5192
+    },
+    "flood": {
+     "f1": 0.1824,
+     "iou": 0.1004,
+     "n_pixels": 1704641,
+     "precision": 0.3324,
+     "recall": 0.1257
+    }
+   },
+   "test/USA": {
+    "all_water": {
+     "f1": 0.1721,
+     "iou": 0.0941,
+     "n_pixels": 3669522,
+     "precision": 0.0954,
+     "recall": 0.8732
+    },
+    "flood": {
+     "f1": 0.0911,
+     "iou": 0.0477,
+     "n_pixels": 3616491,
+     "precision": 0.0484,
+     "recall": 0.772
+    }
+   }
+  },
+  "rf_s1": {
+   "bolivia": {
+    "all_water": {
+     "f1": 0.8188,
+     "iou": 0.6932,
+     "n_pixels": 2824370,
+     "precision": 0.7479,
+     "recall": 0.9046
+    },
+    "flood": {
+     "f1": 0.8108,
+     "iou": 0.6818,
+     "n_pixels": 2785534,
+     "precision": 0.7372,
+     "recall": 0.9006
+    }
+   },
+   "test": {
+    "all_water": {
+     "f1": 0.6337,
+     "iou": 0.4638,
+     "n_pixels": 20443959,
+     "precision": 0.5067,
+     "recall": 0.8455
+    },
+    "flood": {
+     "f1": 0.5041,
+     "iou": 0.337,
+     "n_pixels": 19500894,
+     "precision": 0.3768,
+     "recall": 0.7614
+    }
+   },
+   "test/Ghana": {
+    "all_water": {
+     "f1": 0.6901,
+     "iou": 0.5268,
+     "n_pixels": 2133857,
+     "precision": 0.7234,
+     "recall": 0.6598
+    },
+    "flood": {
+     "f1": 0.5439,
+     "iou": 0.3735,
+     "n_pixels": 2064398,
+     "precision": 0.6233,
+     "recall": 0.4824
+    }
+   },
+   "test/India": {
+    "all_water": {
+     "f1": 0.8212,
+     "iou": 0.6966,
+     "n_pixels": 3224168,
+     "precision": 0.7882,
+     "recall": 0.857
+    },
+    "flood": {
+     "f1": 0.7519,
+     "iou": 0.6024,
+     "n_pixels": 3005497,
+     "precision": 0.7127,
+     "recall": 0.7956
+    }
+   },
+   "test/Mekong": {
+    "all_water": {
+     "f1": 0.8886,
+     "iou": 0.7996,
+     "n_pixels": 1453220,
+     "precision": 0.8977,
+     "recall": 0.8797
+    },
+    "flood": {
+     "f1": 0.8756,
+     "iou": 0.7787,
+     "n_pixels": 1431116,
+     "precision": 0.8855,
+     "recall": 0.8659
+    }
+   },
+   "test/Nigeria": {
+    "all_water": {
+     "f1": 0.8445,
+     "iou": 0.7309,
+     "n_pixels": 737475,
+     "precision": 0.769,
+     "recall": 0.9364
+    },
+    "flood": {
+     "f1": 0.8233,
+     "iou": 0.6996,
+     "n_pixels": 721170,
+     "precision": 0.7406,
+     "recall": 0.9267
+    }
+   },
+   "test/Pakistan": {
+    "all_water": {
+     "f1": 0.3022,
+     "iou": 0.178,
+     "n_pixels": 1107924,
+     "precision": 0.2153,
+     "recall": 0.5066
+    },
+    "flood": {
+     "f1": 0.2978,
+     "iou": 0.175,
+     "n_pixels": 1096747,
+     "precision": 0.2124,
+     "recall": 0.4982
+    }
+   },
+   "test/Paraguay": {
+    "all_water": {
+     "f1": 0.5028,
+     "iou": 0.3358,
+     "n_pixels": 3255418,
+     "precision": 0.349,
+     "recall": 0.899
+    },
+    "flood": {
+     "f1": 0.335,
+     "iou": 0.2012,
+     "n_pixels": 3162104,
+     "precision": 0.2104,
+     "recall": 0.821
+    }
+   },
+   "test/Somalia": {
+    "all_water": {
+     "f1": 0.3831,
+     "iou": 0.237,
+     "n_pixels": 1326678,
+     "precision": 0.2485,
+     "recall": 0.8357
+    },
+    "flood": {
+     "f1": 0.3831,
+     "iou": 0.237,
+     "n_pixels": 1326678,
+     "precision": 0.2485,
+     "recall": 0.8357
+    }
+   },
+   "test/Spain": {
+    "all_water": {
+     "f1": 0.7488,
+     "iou": 0.5985,
+     "n_pixels": 1481713,
+     "precision": 0.6424,
+     "recall": 0.8976
+    },
+    "flood": {
+     "f1": 0.6686,
+     "iou": 0.5022,
+     "n_pixels": 1372052,
+     "precision": 0.5486,
+     "recall": 0.8558
+    }
+   },
+   "test/Sri-Lanka": {
+    "all_water": {
+     "f1": 0.8315,
+     "iou": 0.7116,
+     "n_pixels": 2053984,
+     "precision": 0.7378,
+     "recall": 0.9524
+    },
+    "flood": {
+     "f1": 0.2372,
+     "iou": 0.1345,
+     "n_pixels": 1704641,
+     "precision": 0.1513,
+     "recall": 0.5485
+    }
+   },
+   "test/USA": {
+    "all_water": {
+     "f1": 0.2495,
+     "iou": 0.1425,
+     "n_pixels": 3669522,
+     "precision": 0.1452,
+     "recall": 0.8859
+    },
+    "flood": {
+     "f1": 0.1396,
+     "iou": 0.075,
+     "n_pixels": 3616491,
+     "precision": 0.0765,
+     "recall": 0.7923
+    }
+   }
+  },
+  "rf_s1_loco": {
+   "loco": {
+    "all_water": {
+     "f1": 0.7012,
+     "iou": 0.5398,
+     "n_pixels": 9188240,
+     "precision": 0.6977,
+     "recall": 0.7047
+    },
+    "flood": {
+     "f1": 0.666,
+     "iou": 0.4993,
+     "n_pixels": 9104500,
+     "precision": 0.6694,
+     "recall": 0.6626
+    }
+   },
+   "loco/Ghana": {
+    "all_water": {
+     "f1": 0.7012,
+     "iou": 0.5398,
+     "n_pixels": 9188240,
+     "precision": 0.6977,
+     "recall": 0.7047
+    },
+    "flood": {
+     "f1": 0.666,
+     "iou": 0.4993,
+     "n_pixels": 9104500,
+     "precision": 0.6694,
+     "recall": 0.6626
+    }
+   }
+  },
+  "rf_s1s2": {
+   "bolivia": {
+    "all_water": {
+     "f1": 0.7895,
+     "iou": 0.6522,
+     "n_pixels": 2824370,
+     "precision": 0.6679,
+     "recall": 0.9654
+    },
+    "flood": {
+     "f1": 0.7803,
+     "iou": 0.6398,
+     "n_pixels": 2785534,
+     "precision": 0.6556,
+     "recall": 0.9636
+    }
+   },
+   "test": {
+    "all_water": {
+     "f1": 0.891,
+     "iou": 0.8035,
+     "n_pixels": 20443959,
+     "precision": 0.8303,
+     "recall": 0.9613
+    },
+    "flood": {
+     "f1": 0.8436,
+     "iou": 0.7295,
+     "n_pixels": 19500894,
+     "precision": 0.7648,
+     "recall": 0.9405
+    }
+   },
+   "test/Ghana": {
+    "all_water": {
+     "f1": 0.7838,
+     "iou": 0.6444,
+     "n_pixels": 2133857,
+     "precision": 0.895,
+     "recall": 0.6971
+    },
+    "flood": {
+     "f1": 0.6913,
+     "iou": 0.5282,
+     "n_pixels": 2064398,
+     "precision": 0.9454,
+     "recall": 0.5448
+    }
+   },
+   "test/India": {
+    "all_water": {
+     "f1": 0.932,
+     "iou": 0.8726,
+     "n_pixels": 3224168,
+     "precision": 0.8852,
+     "recall": 0.984
+    },
+    "flood": {
+     "f1": 0.9064,
+     "iou": 0.8288,
+     "n_pixels": 3005497,
+     "precision": 0.8452,
+     "recall": 0.9771
+    }
+   },
+   "test/Mekong": {
+    "all_water": {
+     "f1": 0.9595,
+     "iou": 0.9222,
+     "n_pixels": 1453220,
+     "precision": 0.934,
+     "recall": 0.9865
+    },
+    "flood": {
+     "f1": 0.9549,
+     "iou": 0.9138,
+     "n_pixels": 1431116,
+     "precision": 0.9267,
+     "recall": 0.9849
+    }
+   },
+   "test/Nigeria": {
+    "all_water": {
+     "f1": 0.9714,
+     "iou": 0.9443,
+     "n_pixels": 737475,
+     "precision": 0.9537,
+     "recall": 0.9897
+    },
+    "flood": {
+     "f1": 0.967,
+     "iou": 0.9362,
+     "n_pixels": 721170,
+     "precision": 0.9469,
+     "recall": 0.9881
+    }
+   },
+   "test/Pakistan": {
+    "all_water": {
+     "f1": 0.8719,
+     "iou": 0.773,
+     "n_pixels": 1107924,
+     "precision": 0.7865,
+     "recall": 0.9781
+    },
+    "flood": {
+     "f1": 0.8799,
+     "iou": 0.7856,
+     "n_pixels": 1096747,
+     "precision": 0.7997,
+     "recall": 0.978
+    }
+   },
+   "test/Paraguay": {
+    "all_water": {
+     "f1": 0.8041,
+     "iou": 0.6724,
+     "n_pixels": 3255418,
+     "precision": 0.7031,
+     "recall": 0.9389
+    },
+    "flood": {
+     "f1": 0.6816,
+     "iou": 0.5169,
+     "n_pixels": 3162104,
+     "precision": 0.5533,
+     "recall": 0.8872
+    }
+   },
+   "test/Somalia": {
+    "all_water": {
+     "f1": 0.7202,
+     "iou": 0.5627,
+     "n_pixels": 1326678,
+     "precision": 0.5688,
+     "recall": 0.9812
+    },
+    "flood": {
+     "f1": 0.7202,
+     "iou": 0.5627,
+     "n_pixels": 1326678,
+     "precision": 0.5688,
+     "recall": 0.9812
+    }
+   },
+   "test/Spain": {
+    "all_water": {
+     "f1": 0.8922,
+     "iou": 0.8054,
+     "n_pixels": 1481713,
+     "precision": 0.8083,
+     "recall": 0.9955
+    },
+    "flood": {
+     "f1": 0.8561,
+     "iou": 0.7484,
+     "n_pixels": 1372052,
+     "precision": 0.752,
+     "recall": 0.9937
+    }
+   },
+   "test/Sri-Lanka": {
+    "all_water": {
+     "f1": 0.9396,
+     "iou": 0.886,
+     "n_pixels": 2053984,
+     "precision": 0.8943,
+     "recall": 0.9896
+    },
+    "flood": {
+     "f1": 0.6185,
+     "iou": 0.4477,
+     "n_pixels": 1704641,
+     "precision": 0.4699,
+     "recall": 0.9045
+    }
+   },
+   "test/USA": {
+    "all_water": {
+     "f1": 0.7872,
+     "iou": 0.6491,
+     "n_pixels": 3669522,
+     "precision": 0.6787,
+     "recall": 0.937
+    },
+    "flood": {
+     "f1": 0.6576,
+     "iou": 0.4899,
+     "n_pixels": 3616491,
+     "precision": 0.5232,
+     "recall": 0.8849
+    }
+   }
+  },
+  "rf_s1s2_loco": {
+   "loco": {
+    "all_water": {
+     "f1": 0.8473,
+     "iou": 0.735,
+     "n_pixels": 9188240,
+     "precision": 0.8207,
+     "recall": 0.8756
+    },
+    "flood": {
+     "f1": 0.8375,
+     "iou": 0.7204,
+     "n_pixels": 9104500,
+     "precision": 0.8141,
+     "recall": 0.8622
+    }
+   },
+   "loco/Ghana": {
+    "all_water": {
+     "f1": 0.8473,
+     "iou": 0.735,
+     "n_pixels": 9188240,
+     "precision": 0.8207,
+     "recall": 0.8756
+    },
+    "flood": {
+     "f1": 0.8375,
+     "iou": 0.7204,
+     "n_pixels": 9104500,
+     "precision": 0.8141,
+     "recall": 0.8622
+    }
+   }
+  },
+  "rf_s2": {
+   "bolivia": {
+    "all_water": {
+     "f1": 0.7772,
+     "iou": 0.6356,
+     "n_pixels": 2824370,
+     "precision": 0.6571,
+     "recall": 0.9509
+    },
+    "flood": {
+     "f1": 0.7667,
+     "iou": 0.6217,
+     "n_pixels": 2785534,
+     "precision": 0.6432,
+     "recall": 0.9489
+    }
+   },
+   "test": {
+    "all_water": {
+     "f1": 0.8704,
+     "iou": 0.7706,
+     "n_pixels": 20443959,
+     "precision": 0.7973,
+     "recall": 0.9584
+    },
+    "flood": {
+     "f1": 0.8143,
+     "iou": 0.6867,
+     "n_pixels": 19500894,
+     "precision": 0.7201,
+     "recall": 0.9369
+    }
+   },
+   "test/Ghana": {
+    "all_water": {
+     "f1": 0.7822,
+     "iou": 0.6424,
+     "n_pixels": 2133857,
+     "precision": 0.8937,
+     "recall": 0.6955
+    },
+    "flood": {
+     "f1": 0.6907,
+     "iou": 0.5275,
+     "n_pixels": 2064398,
+     "precision": 0.943,
+     "recall": 0.5449
+    }
+   },
+   "test/India": {
+    "all_water": {
+     "f1": 0.9137,
+     "iou": 0.8411,
+     "n_pixels": 3224168,
+     "precision": 0.8525,
+     "recall": 0.9844
+    },
+    "flood": {
+     "f1": 0.8815,
+     "iou": 0.7881,
+     "n_pixels": 3005497,
+     "precision": 0.8024,
+     "recall": 0.978
+    }
+   },
+   "test/Mekong": {
+    "all_water": {
+     "f1": 0.9436,
+     "iou": 0.8932,
+     "n_pixels": 1453220,
+     "precision": 0.9043,
+     "recall": 0.9865
+    },
+    "flood": {
+     "f1": 0.9373,
+     "iou": 0.8821,
+     "n_pixels": 1431116,
+     "precision": 0.8942,
+     "recall": 0.9849
+    }
+   },
+   "test/Nigeria": {
+    "all_water": {
+     "f1": 0.968,
+     "iou": 0.938,
+     "n_pixels": 737475,
+     "precision": 0.9517,
+     "recall": 0.9849
+    },
+    "flood": {
+     "f1": 0.9632,
+     "iou": 0.929,
+     "n_pixels": 721170,
+     "precision": 0.9446,
+     "recall": 0.9826
+    }
+   },
+   "test/Pakistan": {
+    "all_water": {
+     "f1": 0.8455,
+     "iou": 0.7323,
+     "n_pixels": 1107924,
+     "precision": 0.7435,
+     "recall": 0.9798
+    },
+    "flood": {
+     "f1": 0.8517,
+     "iou": 0.7416,
+     "n_pixels": 1096747,
+     "precision": 0.7532,
+     "recall": 0.9797
+    }
+   },
+   "test/Paraguay": {
+    "all_water": {
+     "f1": 0.7455,
+     "iou": 0.5942,
+     "n_pixels": 3255418,
+     "precision": 0.6301,
+     "recall": 0.9126
+    },
+    "flood": {
+     "f1": 0.5946,
+     "iou": 0.4231,
+     "n_pixels": 3162104,
+     "precision": 0.4605,
+     "recall": 0.8388
+    }
+   },
+   "test/Somalia": {
+    "all_water": {
+     "f1": 0.6803,
+     "iou": 0.5155,
+     "n_pixels": 1326678,
+     "precision": 0.5212,
+     "recall": 0.9794
+    },
+    "flood": {
+     "f1": 0.6803,
+     "iou": 0.5155,
+     "n_pixels": 1326678,
+     "precision": 0.5212,
+     "recall": 0.9794
+    }
+   },
+   "test/Spain": {
+    "all_water": {
+     "f1": 0.8848,
+     "iou": 0.7933,
+     "n_pixels": 1481713,
+     "precision": 0.796,
+     "recall": 0.9958
+    },
+    "flood": {
+     "f1": 0.8459,
+     "iou": 0.733,
+     "n_pixels": 1372052,
+     "precision": 0.7361,
+     "recall": 0.9942
+    }
+   },
+   "test/Sri-Lanka": {
+    "all_water": {
+     "f1": 0.905,
+     "iou": 0.8266,
+     "n_pixels": 2053984,
+     "precision": 0.8368,
+     "recall": 0.9854
+    },
+    "flood": {
+     "f1": 0.4872,
+     "iou": 0.3221,
+     "n_pixels": 1704641,
+     "precision": 0.3357,
+     "recall": 0.8879
+    }
+   },
+   "test/USA": {
+    "all_water": {
+     "f1": 0.8098,
+     "iou": 0.6804,
+     "n_pixels": 3669522,
+     "precision": 0.7144,
+     "recall": 0.9346
+    },
+    "flood": {
+     "f1": 0.6877,
+     "iou": 0.524,
+     "n_pixels": 3616491,
+     "precision": 0.564,
+     "recall": 0.8809
+    }
+   }
+  },
+  "rf_s2_loco": {
+   "loco": {
+    "all_water": {
+     "f1": 0.8404,
+     "iou": 0.7247,
+     "n_pixels": 9188240,
+     "precision": 0.8109,
+     "recall": 0.8721
+    },
+    "flood": {
+     "f1": 0.8295,
+     "iou": 0.7087,
+     "n_pixels": 9104500,
+     "precision": 0.8028,
+     "recall": 0.8581
+    }
+   },
+   "loco/Ghana": {
+    "all_water": {
+     "f1": 0.8404,
+     "iou": 0.7247,
+     "n_pixels": 9188240,
+     "precision": 0.8109,
+     "recall": 0.8721
+    },
+    "flood": {
+     "f1": 0.8295,
+     "iou": 0.7087,
+     "n_pixels": 9104500,
+     "precision": 0.8028,
+     "recall": 0.8581
+    }
+   }
+  }
+ },
+ "rf_training_rows": 447587,
+ "runtime_s": 937,
+ "stage": "loco_through_Ghana"
+}

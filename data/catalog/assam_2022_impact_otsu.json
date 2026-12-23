@@ -1,0 +1,558 @@
+{
+ "event": "assam_2022",
+ "impact": {
+  "ADM2": [
+   {
+    "cropland_observed_ha": 119101.85,
+    "flooded_cropland_ha": 49797.59,
+    "flooded_ha": 63302.85,
+    "name": "Barpeta",
+    "observed_frac": 0.9999,
+    "observed_ha": 234870.99,
+    "pct_cropland_flooded": 41.81,
+    "region_ha": 234900.57,
+    "shape_id": "76128533B47772746709007"
+   },
+   {
+    "cropland_observed_ha": 57193.6,
+    "flooded_cropland_ha": 28360.67,
+    "flooded_ha": 31940.99,
+    "name": "Nalbari",
+    "observed_frac": 0.9999,
+    "observed_ha": 105241.66,
+    "pct_cropland_flooded": 49.59,
+    "region_ha": 105247.52,
+    "shape_id": "76128533B40995085026980"
+   },
+   {
+    "cropland_observed_ha": 123568.95,
+    "flooded_cropland_ha": 20104.6,
+    "flooded_ha": 22744.35,
+    "name": "Nagaon",
+    "observed_frac": 0.9299,
+    "observed_ha": 232937.24,
+    "pct_cropland_flooded": 16.27,
+    "region_ha": 250488.12,
+    "shape_id": "76128533B13437137070957"
+   },
+   {
+    "cropland_observed_ha": 87593.53,
+    "flooded_cropland_ha": 15283.97,
+    "flooded_ha": 18438.13,
+    "name": "Morigaon",
+    "observed_frac": 0.9999,
+    "observed_ha": 150456.23,
+    "pct_cropland_flooded": 17.45,
+    "region_ha": 150465.13,
+    "shape_id": "76128533B17968019348564"
+   },
+   {
+    "cropland_observed_ha": 112635.9,
+    "flooded_cropland_ha": 44969.43,
+    "flooded_ha": 52203.72,
+    "name": "Kamrup",
+    "observed_frac": 0.9999,
+    "observed_ha": 293531.11,
+    "pct_cropland_flooded": 39.92,
+    "region_ha": 293564.32,
+    "shape_id": "76128533B66682530790248"
+   },
+   {
+    "cropland_observed_ha": 78747.13,
+    "flooded_cropland_ha": 25974.71,
+    "flooded_ha": 34907.72,
+    "name": "Darrang",
+    "observed_frac": 0.9999,
+    "observed_ha": 164010.8,
+    "pct_cropland_flooded": 32.98,
+    "region_ha": 164031.43,
+    "shape_id": "76128533B96719327593873"
+   }
+  ],
+  "ADM3": [
+   {
+    "cropland_observed_ha": 8418.01,
+    "flooded_cropland_ha": 5310.61,
+    "flooded_ha": 5780.85,
+    "name": "Ghograpar (Pt)",
+    "observed_frac": 0.9316,
+    "observed_ha": 14069.86,
+    "pct_cropland_flooded": 63.09,
+    "region_ha": 15103.64,
+    "shape_id": "7132399B28259355418462"
+   },
+   {
+    "cropland_observed_ha": 8116.41,
+    "flooded_cropland_ha": 3299.74,
+    "flooded_ha": 3964.66,
+    "name": "Barnagar (Pt)",
+    "observed_frac": 0.9622,
+    "observed_ha": 17218.06,
+    "pct_cropland_flooded": 40.66,
+    "region_ha": 17895.22,
+    "shape_id": "7132399B97438747517906"
+   },
+   {
+    "cropland_observed_ha": 31560.13,
+    "flooded_cropland_ha": 7911.36,
+    "flooded_ha": 10181.4,
+    "name": "Dalgaon (Pt)",
+    "observed_frac": 0.8246,
+    "observed_ha": 56590.33,
+    "pct_cropland_flooded": 25.07,
+    "region_ha": 68631.05,
+    "shape_id": "7132399B65177822076498"
+   },
+   {
+    "cropland_observed_ha": 18700.82,
+    "flooded_cropland_ha": 5490.57,
+    "flooded_ha": 9403.02,
+    "name": "Mangaldoi (Pt)",
+    "observed_frac": 0.9967,
+    "observed_ha": 46667.46,
+    "pct_cropland_flooded": 29.36,
+    "region_ha": 46819.64,
+    "shape_id": "7132399B45969100060774"
+   },
+   {
+    "cropland_observed_ha": 5787.83,
+    "flooded_cropland_ha": 4093.37,
+    "flooded_ha": 4422.31,
+    "name": "Tihu (Pt)",
+    "observed_frac": 0.7762,
+    "observed_ha": 10385.04,
+    "pct_cropland_flooded": 70.72,
+    "region_ha": 13378.6,
+    "shape_id": "7132399B23050873153099"
+   },
+   {
+    "cropland_observed_ha": 11812.2,
+    "flooded_cropland_ha": 6161.27,
+    "flooded_ha": 6660.52,
+    "name": "Pathorighat (Pt)",
+    "observed_frac": 0.9315,
+    "observed_ha": 20558.82,
+    "pct_cropland_flooded": 52.16,
+    "region_ha": 22069.5,
+    "shape_id": "7132399B49190869297754"
+   },
+   {
+    "cropland_observed_ha": 6899.96,
+    "flooded_cropland_ha": 4013.94,
+    "flooded_ha": 4398.75,
+    "name": "Rangia Pt",
+    "observed_frac": 0.9821,
+    "observed_ha": 14430.31,
+    "pct_cropland_flooded": 58.17,
+    "region_ha": 14692.89,
+    "shape_id": "7132399B14152515316945"
+   },
+   {
+    "cropland_observed_ha": 8105.06,
+    "flooded_cropland_ha": 5620.09,
+    "flooded_ha": 5987.93,
+    "name": "Sarupeta (Pt)",
+    "observed_frac": 0.8721,
+    "observed_ha": 12911.56,
+    "pct_cropland_flooded": 69.34,
+    "region_ha": 14805.85,
+    "shape_id": "7132399B2968917161988"
+   },
+   {
+    "cropland_observed_ha": 10770.3,
+    "flooded_cropland_ha": 7376.54,
+    "flooded_ha": 7719.35,
+    "name": "Bajali (Pt)",
+    "observed_frac": 0.9986,
+    "observed_ha": 18036.41,
+    "pct_cropland_flooded": 68.49,
+    "region_ha": 18061.45,
+    "shape_id": "7132399B72247076379641"
+   },
+   {
+    "cropland_observed_ha": 3489.46,
+    "flooded_cropland_ha": 968.46,
+    "flooded_ha": 1128.63,
+    "name": "North Guwahati (Pt)",
+    "observed_frac": 0.9192,
+    "observed_ha": 11213.99,
+    "pct_cropland_flooded": 27.75,
+    "region_ha": 12200.26,
+    "shape_id": "7132399B6560500493828"
+   },
+   {
+    "cropland_observed_ha": 6885.49,
+    "flooded_cropland_ha": 2390.51,
+    "flooded_ha": 2974.81,
+    "name": "Nagarbera",
+    "observed_frac": 0.9912,
+    "observed_ha": 12436.47,
+    "pct_cropland_flooded": 34.72,
+    "region_ha": 12546.33,
+    "shape_id": "7132399B70821151410579"
+   },
+   {
+    "cropland_observed_ha": 13786.4,
+    "flooded_cropland_ha": 2160.74,
+    "flooded_ha": 2530.47,
+    "name": "Kaliabor",
+    "observed_frac": 0.6365,
+    "observed_ha": 39446.53,
+    "pct_cropland_flooded": 15.67,
+    "region_ha": 61969.55,
+    "shape_id": "7132399B54324127163564"
+   },
+   {
+    "cropland_observed_ha": 7888.01,
+    "flooded_cropland_ha": 848.51,
+    "flooded_ha": 3249.15,
+    "name": "Chenga",
+    "observed_frac": 1.0,
+    "observed_ha": 26668.48,
+    "pct_cropland_flooded": 10.76,
+    "region_ha": 26668.48,
+    "shape_id": "7132399B31384493997782"
+   },
+   {
+    "cropland_observed_ha": 14465.63,
+    "flooded_cropland_ha": 2073.56,
+    "flooded_ha": 2722.01,
+    "name": "Dhing",
+    "observed_frac": 0.9598,
+    "observed_ha": 25243.26,
+    "pct_cropland_flooded": 14.33,
+    "region_ha": 26301.59,
+    "shape_id": "7132399B11543313511678"
+   },
+   {
+    "cropland_observed_ha": 6183.27,
+    "flooded_cropland_ha": 3605.34,
+    "flooded_ha": 4029.86,
+    "name": "Koya",
+    "observed_frac": 0.8478,
+    "observed_ha": 11651.85,
+    "pct_cropland_flooded": 58.31,
+    "region_ha": 13744.16,
+    "shape_id": "7132399B85978326063796"
+   },
+   {
+    "cropland_observed_ha": 12822.85,
+    "flooded_cropland_ha": 1396.97,
+    "flooded_ha": 2308.01,
+    "name": "Laharighat",
+    "observed_frac": 1.0,
+    "observed_ha": 24941.83,
+    "pct_cropland_flooded": 10.89,
+    "region_ha": 24941.83,
+    "shape_id": "7132399B11975544504523"
+   },
+   {
+    "cropland_observed_ha": 9673.09,
+    "flooded_cropland_ha": 4267.54,
+    "flooded_ha": 5050.12,
+    "name": "Chamaria",
+    "observed_frac": 0.9993,
+    "observed_ha": 16851.89,
+    "pct_cropland_flooded": 44.12,
+    "region_ha": 16863.61,
+    "shape_id": "7132399B30699048785113"
+   },
+   {
+    "cropland_observed_ha": 13518.73,
+    "flooded_cropland_ha": 2922.28,
+    "flooded_ha": 3131.19,
+    "name": "Mikirbheta",
+    "observed_frac": 1.0,
+    "observed_ha": 21732.49,
+    "pct_cropland_flooded": 21.62,
+    "region_ha": 21732.49,
+    "shape_id": "7132399B6415742558613"
+   },
+   {
+    "cropland_observed_ha": 26750.75,
+    "flooded_cropland_ha": 6372.64,
+    "flooded_ha": 6917.05,
+    "name": "Mayong",
+    "observed_frac": 0.9976,
+    "observed_ha": 45034.41,
+    "pct_cropland_flooded": 23.82,
+    "region_ha": 45142.54,
+    "shape_id": "7132399B69655740235424"
+   },
+   {
+    "cropland_observed_ha": 9988.64,
+    "flooded_cropland_ha": 833.62,
+    "flooded_ha": 2078.25,
+    "name": "Bhuragaon",
+    "observed_frac": 1.0,
+    "observed_ha": 20167.66,
+    "pct_cropland_flooded": 8.35,
+    "region_ha": 20167.66,
+    "shape_id": "7132399B31092998485231"
+   },
+   {
+    "cropland_observed_ha": 19335.68,
+    "flooded_cropland_ha": 2961.97,
+    "flooded_ha": 3185.86,
+    "name": "Marigaon",
+    "observed_frac": 0.996,
+    "observed_ha": 31790.6,
+    "pct_cropland_flooded": 15.32,
+    "region_ha": 31918.18,
+    "shape_id": "7132399B56142808704224"
+   },
+   {
+    "cropland_observed_ha": 16834.59,
+    "flooded_cropland_ha": 2057.98,
+    "flooded_ha": 2225.33,
+    "name": "Samaguri",
+    "observed_frac": 0.992,
+    "observed_ha": 35137.24,
+    "pct_cropland_flooded": 12.22,
+    "region_ha": 35421.12,
+    "shape_id": "7132399B5638275716477"
+   },
+   {
+    "cropland_observed_ha": 16453.6,
+    "flooded_cropland_ha": 1221.07,
+    "flooded_ha": 1720.52,
+    "name": "Rupahi",
+    "observed_frac": 0.9076,
+    "observed_ha": 31066.24,
+    "pct_cropland_flooded": 7.42,
+    "region_ha": 34227.83,
+    "shape_id": "7132399B47096778473109"
+   },
+   {
+    "cropland_observed_ha": 20865.6,
+    "flooded_cropland_ha": 2743.68,
+    "flooded_ha": 2949.94,
+    "name": "Nagaon",
+    "observed_frac": 0.9994,
+    "observed_ha": 37201.0,
+    "pct_cropland_flooded": 13.15,
+    "region_ha": 37224.67,
+    "shape_id": "7132399B97115279605682"
+   },
+   {
+    "cropland_observed_ha": 24003.0,
+    "flooded_cropland_ha": 4249.3,
+    "flooded_ha": 4785.59,
+    "name": "Raha",
+    "observed_frac": 0.9957,
+    "observed_ha": 36897.36,
+    "pct_cropland_flooded": 17.7,
+    "region_ha": 37057.0,
+    "shape_id": "7132399B9363351263940"
+   },
+   {
+    "cropland_observed_ha": 22542.88,
+    "flooded_cropland_ha": 6425.96,
+    "flooded_ha": 6895.68,
+    "name": "Kampur",
+    "observed_frac": 0.9904,
+    "observed_ha": 36510.62,
+    "pct_cropland_flooded": 28.51,
+    "region_ha": 36863.27,
+    "shape_id": "7132399B18005767096156"
+   },
+   {
+    "cropland_observed_ha": 10876.34,
+    "flooded_cropland_ha": 5934.97,
+    "flooded_ha": 6504.07,
+    "name": "Kamalpur",
+    "observed_frac": 1.0,
+    "observed_ha": 25938.8,
+    "pct_cropland_flooded": 54.57,
+    "region_ha": 25938.8,
+    "shape_id": "7132399B6442301282625"
+   },
+   {
+    "cropland_observed_ha": 21923.23,
+    "flooded_cropland_ha": 7618.03,
+    "flooded_ha": 9222.34,
+    "name": "Hajo",
+    "observed_frac": 0.991,
+    "observed_ha": 44801.18,
+    "pct_cropland_flooded": 34.75,
+    "region_ha": 45210.31,
+    "shape_id": "7132399B7755458322149"
+   },
+   {
+    "cropland_observed_ha": 9695.58,
+    "flooded_cropland_ha": 3224.2,
+    "flooded_ha": 3608.61,
+    "name": "Chhaygaon",
+    "observed_frac": 0.997,
+    "observed_ha": 45599.37,
+    "pct_cropland_flooded": 33.25,
+    "region_ha": 45737.31,
+    "shape_id": "7132399B81576641252115"
+   },
+   {
+    "cropland_observed_ha": 10300.88,
+    "flooded_cropland_ha": 2130.13,
+    "flooded_ha": 2573.01,
+    "name": "Goroimari",
+    "observed_frac": 1.0,
+    "observed_ha": 19630.25,
+    "pct_cropland_flooded": 20.68,
+    "region_ha": 19630.25,
+    "shape_id": "7132399B4970603768910"
+   },
+   {
+    "cropland_observed_ha": 11467.14,
+    "flooded_cropland_ha": 4144.65,
+    "flooded_ha": 4419.8,
+    "name": "Boko",
+    "observed_frac": 0.9921,
+    "observed_ha": 49736.44,
+    "pct_cropland_flooded": 36.14,
+    "region_ha": 50133.81,
+    "shape_id": "7132399B51790463745172"
+   },
+   {
+    "cropland_observed_ha": 14397.78,
+    "flooded_cropland_ha": 5162.43,
+    "flooded_ha": 6742.6,
+    "name": "Palasbari",
+    "observed_frac": 0.538,
+    "observed_ha": 36374.63,
+    "pct_cropland_flooded": 35.86,
+    "region_ha": 67615.69,
+    "shape_id": "7132399B37485113636107"
+   },
+   {
+    "cropland_observed_ha": 8286.56,
+    "flooded_cropland_ha": 4666.18,
+    "flooded_ha": 4957.65,
+    "name": "Pachim Nalbari",
+    "observed_frac": 1.0,
+    "observed_ha": 14920.12,
+    "pct_cropland_flooded": 56.31,
+    "region_ha": 14920.12,
+    "shape_id": "7132399B7785844046984"
+   },
+   {
+    "cropland_observed_ha": 18615.94,
+    "flooded_cropland_ha": 5423.18,
+    "flooded_ha": 6879.7,
+    "name": "Barkhetri",
+    "observed_frac": 1.0,
+    "observed_ha": 36240.66,
+    "pct_cropland_flooded": 29.13,
+    "region_ha": 36240.66,
+    "shape_id": "7132399B59103030460863"
+   },
+   {
+    "cropland_observed_ha": 3368.71,
+    "flooded_cropland_ha": 2055.28,
+    "flooded_ha": 2295.41,
+    "name": "Barbhag",
+    "observed_frac": 1.0,
+    "observed_ha": 7118.54,
+    "pct_cropland_flooded": 61.01,
+    "region_ha": 7118.54,
+    "shape_id": "7132399B46491882768339"
+   },
+   {
+    "cropland_observed_ha": 4949.4,
+    "flooded_cropland_ha": 2568.51,
+    "flooded_ha": 2894.47,
+    "name": "Nalbari",
+    "observed_frac": 1.0,
+    "observed_ha": 12485.44,
+    "pct_cropland_flooded": 51.9,
+    "region_ha": 12485.44,
+    "shape_id": "7132399B99438018135524"
+   },
+   {
+    "cropland_observed_ha": 3737.18,
+    "flooded_cropland_ha": 2528.58,
+    "flooded_ha": 2681.27,
+    "name": "Banekuchi",
+    "observed_frac": 0.9978,
+    "observed_ha": 6271.57,
+    "pct_cropland_flooded": 67.66,
+    "region_ha": 6285.36,
+    "shape_id": "7132399B50204321717015"
+   },
+   {
+    "cropland_observed_ha": 13603.44,
+    "flooded_cropland_ha": 5395.12,
+    "flooded_ha": 6633.08,
+    "name": "Sipajhar",
+    "observed_frac": 0.9975,
+    "observed_ha": 29896.69,
+    "pct_cropland_flooded": 39.66,
+    "region_ha": 29972.84,
+    "shape_id": "7132399B69074687567513"
+   },
+   {
+    "cropland_observed_ha": 13698.48,
+    "flooded_cropland_ha": 4906.78,
+    "flooded_ha": 7754.79,
+    "name": "Kalgachia",
+    "observed_frac": 0.9947,
+    "observed_ha": 31554.6,
+    "pct_cropland_flooded": 35.82,
+    "region_ha": 31723.21,
+    "shape_id": "7132399B87264860897362"
+   },
+   {
+    "cropland_observed_ha": 20460.25,
+    "flooded_cropland_ha": 5416.6,
+    "flooded_ha": 9658.59,
+    "name": "Baghbor",
+    "observed_frac": 0.9957,
+    "observed_ha": 44431.17,
+    "pct_cropland_flooded": 26.47,
+    "region_ha": 44621.87,
+    "shape_id": "7132399B89893427290405"
+   },
+   {
+    "cropland_observed_ha": 16907.87,
+    "flooded_cropland_ha": 6432.27,
+    "flooded_ha": 7379.86,
+    "name": "Barpeta",
+    "observed_frac": 1.0,
+    "observed_ha": 30579.45,
+    "pct_cropland_flooded": 38.04,
+    "region_ha": 30579.45,
+    "shape_id": "7132399B4668607355253"
+   },
+   {
+    "cropland_observed_ha": 18371.5,
+    "flooded_cropland_ha": 9844.89,
+    "flooded_ha": 10628.41,
+    "name": "Sarthebari",
+    "observed_frac": 1.0,
+    "observed_ha": 27263.28,
+    "pct_cropland_flooded": 53.59,
+    "region_ha": 27263.28,
+    "shape_id": "7132399B21199514073009"
+   }
+  ]
+ },
+ "method": "otsu",
+ "scenes": {
+  "flood": [
+   "s1_2022-06-16_o41_ascending.tif"
+  ],
+  "pre": [
+   "s1_2022-06-04_o41_ascending.tif"
+  ]
+ },
+ "thresholds": {
+  "s1_2022-06-04_o41_ascending.tif": {
+   "otsu": true,
+   "phase": "pre",
+   "vv_db": -12.39
+  },
+  "s1_2022-06-16_o41_ascending.tif": {
+   "otsu": true,
+   "phase": "flood",
+   "vv_db": -11.57
+  }
+ }
+}

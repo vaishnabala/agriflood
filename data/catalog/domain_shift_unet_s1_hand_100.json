@@ -14,14 +14,14 @@
    "n_eval_chips": 37,
    "source": 0.7124,
    "tt_norm": 0.6408,
-   "fewshot": 0.6768
+   "fewshot": 0.6775
   },
   "Bolivia": {
    "n_shots": 5,
    "n_eval_chips": 10,
    "source": 0.673,
    "tt_norm": 0.6691,
-   "fewshot": 0.6964
+   "fewshot": 0.6962
   }
  }
 }

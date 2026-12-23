@@ -1,5 +1,65 @@
 [
  {
+  "key": "aligned/assam_2022/permanent_water.tif",
+  "bytes": 1058849,
+  "uri": "s3://agriflood/aligned/assam_2022/permanent_water.tif"
+ },
+ {
+  "key": "aligned/assam_2022/s1_2022-06-04_o41_ascending.tif",
+  "bytes": 504093521,
+  "uri": "s3://agriflood/aligned/assam_2022/s1_2022-06-04_o41_ascending.tif"
+ },
+ {
+  "key": "aligned/assam_2022/s1_2022-06-16_o41_ascending.tif",
+  "bytes": 510507546,
+  "uri": "s3://agriflood/aligned/assam_2022/s1_2022-06-16_o41_ascending.tif"
+ },
+ {
+  "key": "aligned/assam_2022/slope_flag.tif",
+  "bytes": 946606,
+  "uri": "s3://agriflood/aligned/assam_2022/slope_flag.tif"
+ },
+ {
+  "key": "aligned/assam_2022/worldcover.tif",
+  "bytes": 13664341,
+  "uri": "s3://agriflood/aligned/assam_2022/worldcover.tif"
+ },
+ {
+  "key": "aligned/godavari_2022/permanent_water.tif",
+  "bytes": 2588331,
+  "uri": "s3://agriflood/aligned/godavari_2022/permanent_water.tif"
+ },
+ {
+  "key": "aligned/godavari_2022/s1_2022-07-02_o92_descending.tif",
+  "bytes": 949442433,
+  "uri": "s3://agriflood/aligned/godavari_2022/s1_2022-07-02_o92_descending.tif"
+ },
+ {
+  "key": "aligned/godavari_2022/s1_2022-07-14_o92_descending.tif",
+  "bytes": 950965687,
+  "uri": "s3://agriflood/aligned/godavari_2022/s1_2022-07-14_o92_descending.tif"
+ },
+ {
+  "key": "aligned/godavari_2022/s2_baseline.tif",
+  "bytes": 388405434,
+  "uri": "s3://agriflood/aligned/godavari_2022/s2_baseline.tif"
+ },
+ {
+  "key": "aligned/godavari_2022/s2_flood.tif",
+  "bytes": 129683541,
+  "uri": "s3://agriflood/aligned/godavari_2022/s2_flood.tif"
+ },
+ {
+  "key": "aligned/godavari_2022/slope_flag.tif",
+  "bytes": 2306009,
+  "uri": "s3://agriflood/aligned/godavari_2022/slope_flag.tif"
+ },
+ {
+  "key": "aligned/godavari_2022/worldcover.tif",
+  "bytes": 34601563,
+  "uri": "s3://agriflood/aligned/godavari_2022/worldcover.tif"
+ },
+ {
   "key": "cogs/assam_2022/jrc_gsw_occurrence.tif",
   "bytes": 4872581,
   "uri": "s3://agriflood/cogs/assam_2022/jrc_gsw_occurrence.tif"
@@ -18,5 +78,85 @@
   "key": "cogs/godavari_2022/worldcover_2021.tif",
   "bytes": 40111041,
   "uri": "s3://agriflood/cogs/godavari_2022/worldcover_2021.tif"
+ },
+ {
+  "key": "results/assam_2022/otsu/classes.tif",
+  "bytes": 9477514,
+  "uri": "s3://agriflood/results/assam_2022/otsu/classes.tif"
+ },
+ {
+  "key": "results/assam_2022/otsu/indicators.tif",
+  "bytes": 21831038,
+  "uri": "s3://agriflood/results/assam_2022/otsu/indicators.tif"
+ },
+ {
+  "key": "results/assam_2022/otsu/score.tif",
+  "bytes": 65308929,
+  "uri": "s3://agriflood/results/assam_2022/otsu/score.tif"
+ },
+ {
+  "key": "results/assam_2022/timeseries/damage.tif",
+  "bytes": 313789,
+  "uri": "s3://agriflood/results/assam_2022/timeseries/damage.tif"
+ },
+ {
+  "key": "results/assam_2022/timeseries/ndvi_change.tif",
+  "bytes": 23914,
+  "uri": "s3://agriflood/results/assam_2022/timeseries/ndvi_change.tif"
+ },
+ {
+  "key": "results/assam_2022/timeseries/peak_period.tif",
+  "bytes": 512630,
+  "uri": "s3://agriflood/results/assam_2022/timeseries/peak_period.tif"
+ },
+ {
+  "key": "results/assam_2022/timeseries/season_length.tif",
+  "bytes": 564808,
+  "uri": "s3://agriflood/results/assam_2022/timeseries/season_length.tif"
+ },
+ {
+  "key": "results/assam_2022/timeseries/sos_period.tif",
+  "bytes": 539804,
+  "uri": "s3://agriflood/results/assam_2022/timeseries/sos_period.tif"
+ },
+ {
+  "key": "results/godavari_2022/otsu/classes.tif",
+  "bytes": 8686045,
+  "uri": "s3://agriflood/results/godavari_2022/otsu/classes.tif"
+ },
+ {
+  "key": "results/godavari_2022/otsu/indicators.tif",
+  "bytes": 28383279,
+  "uri": "s3://agriflood/results/godavari_2022/otsu/indicators.tif"
+ },
+ {
+  "key": "results/godavari_2022/otsu/score.tif",
+  "bytes": 108336408,
+  "uri": "s3://agriflood/results/godavari_2022/otsu/score.tif"
+ },
+ {
+  "key": "results/godavari_2022/timeseries/damage.tif",
+  "bytes": 537494,
+  "uri": "s3://agriflood/results/godavari_2022/timeseries/damage.tif"
+ },
+ {
+  "key": "results/godavari_2022/timeseries/ndvi_change.tif",
+  "bytes": 780715,
+  "uri": "s3://agriflood/results/godavari_2022/timeseries/ndvi_change.tif"
+ },
+ {
+  "key": "results/godavari_2022/timeseries/peak_period.tif",
+  "bytes": 941730,
+  "uri": "s3://agriflood/results/godavari_2022/timeseries/peak_period.tif"
+ },
+ {
+  "key": "results/godavari_2022/timeseries/season_length.tif",
+  "bytes": 982984,
+  "uri": "s3://agriflood/results/godavari_2022/timeseries/season_length.tif"
+ },
+ {
+  "key": "results/godavari_2022/timeseries/sos_period.tif",
+  "bytes": 976082,
+  "uri": "s3://agriflood/results/godavari_2022/timeseries/sos_period.tif"
  }
 ]
