@@ -39,7 +39,7 @@ from agriflood.preprocess.s1 import (
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def main(event_key: str, limit: int | None) -> None:
+def main(event_key: str, limit: int | None, only: set[str] | None = None) -> None:
     load_dotenv(ROOT / ".env")
     configure_scratch()
     configure_http()
@@ -70,6 +70,8 @@ def main(event_key: str, limit: int | None) -> None:
         if limit is not None and n >= limit:
             break
         if wanted and f"{date}_o{orbit}" not in wanted:
+            continue
+        if only and f"{date}_o{orbit}" not in only:
             continue
         phase = "pre" if ids[0] in pre_ids else "flood"
         items = list(client.search(collections=["sentinel-1-rtc"], ids=ids).items())
@@ -117,11 +119,20 @@ def main(event_key: str, limit: int | None) -> None:
         rec["cog"] = cog_summary(out)
         usable[phase].append((date, orbit, state))
         results.append(rec)
+    cat_path = ROOT / "data" / "catalog" / f"{event_key}_aligned_s1.json"
+    if cat_path.exists():  # keep groups aligned by earlier runs (--only)
+        done_now = {(g["date"], g["orbit"], g["state"]) for g in results}
+        old = json.loads(cat_path.read_text(encoding="utf-8"))["groups"]
+        results = [g for g in old if (g["date"], g["orbit"], g["state"]) not in done_now] + results
+    usable = {"pre": [], "flood": []}
+    for g in results:
+        if "cog" in g:
+            usable[g["phase"]].append((g["date"], g["orbit"], g["state"]))
     pairs = [
         {"pre": list(p), "flood": list(f)}
         for p, f in pair_pre_flood(usable["pre"], usable["flood"])
     ]
-    (ROOT / "data" / "catalog" / f"{event_key}_aligned_s1.json").write_text(
+    cat_path.write_text(
         json.dumps(
             {"event": event_key, "crs": crs, "groups": results, "same_orbit_pairs": pairs},
             indent=1,
@@ -136,4 +147,5 @@ def main(event_key: str, limit: int | None) -> None:
 if __name__ == "__main__":
     args = sys.argv[1:]
     lim = int(args[args.index("--limit-groups") + 1]) if "--limit-groups" in args else None
-    main(args[0], lim)
+    only = set(args[args.index("--only") + 1].split(",")) if "--only" in args else None
+    main(args[0], lim, only)

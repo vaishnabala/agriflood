@@ -117,7 +117,27 @@ def main(loco: bool) -> None:
         add("mndwi>0", groups, chip.features["mndwi"] > 0, chip)
         for name, model in models.items():
             add(f"rf_{name}", groups, rf_predict(model, chip, name), chip)
-    print(f"test + Bolivia scored {time.time() - t0:.0f}s", flush=True)
+
+    def save(stage: str) -> dict[str, Any]:
+        report = {
+            "config": cfg,
+            "stage": stage,
+            "global_thresholds_db": global_t,
+            "rf_training_rows": int(len(y)),
+            "otsu_per_chip_used": dict(otsu_used),
+            "results": {
+                m: {g: {v: c.scores() for v, c in vs.items()} for g, vs in gs.items()}
+                for m, gs in results.items()
+            },
+            "runtime_s": round(time.time() - t0),
+        }
+        tmp = OUT.with_suffix(".tmp")
+        tmp.write_text(json.dumps(report, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+        tmp.replace(OUT)
+        return report
+
+    save("test_and_bolivia")
+    print(f"test + Bolivia scored and saved {time.time() - t0:.0f}s", flush=True)
 
     if loco:
         for country in sorted({c for c, _, _ in pool}):
@@ -130,20 +150,10 @@ def main(loco: bool) -> None:
                         chip = load(r)
                         add(f"rf_{name}_loco", ["loco", f"loco/{country}"],
                             rf_predict(model, chip, name), chip)  # fmt: skip
-            print(f"  LOCO {country} done {time.time() - t0:.0f}s", flush=True)
+            save(f"loco_through_{country}")
+            print(f"  LOCO {country} done and saved {time.time() - t0:.0f}s", flush=True)
 
-    report = {
-        "config": cfg,
-        "global_thresholds_db": global_t,
-        "rf_training_rows": int(len(y)),
-        "otsu_per_chip_used": dict(otsu_used),
-        "results": {
-            m: {g: {v: c.scores() for v, c in vs.items()} for g, vs in gs.items()}
-            for m, gs in results.items()
-        },
-        "runtime_s": round(time.time() - t0),
-    }
-    OUT.write_text(json.dumps(report, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    report = save("complete")
     for m, gs in report["results"].items():
         line = {g: gs[g]["all_water"]["iou"] for g in ("test", "bolivia", "loco") if g in gs}
         print(f"{m:14s} {line}")

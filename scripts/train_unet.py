@@ -40,7 +40,13 @@ DATA = ROOT / "data" / "raw" / "sen1floods11"
 
 @torch.no_grad()
 def evaluate(
-    model: FloodNet, data: ChipDataset, chips: list[str], device: str, *, hide_s2: bool = False
+    model: FloodNet,
+    data: ChipDataset,
+    chips: list[str],
+    device: str,
+    *,
+    hide_s2: bool = False,
+    amp: bool = False,
 ) -> dict[str, Counts]:
     """Pooled pixel counts, overall ('all') and per country."""
     model.eval()
@@ -50,7 +56,7 @@ def evaluate(
         x = x[None].to(device)
         if hide_s2:
             x = drop_s2(x, 1.0)
-        with torch.autocast(device, enabled=device == "cuda"):
+        with torch.autocast(device, enabled=amp and device == "cuda"):
             pred = (model(x)[0, 0] > 0).cpu().numpy()
         label = y.numpy()
         c = count(pred, label == 1, label >= 0)
@@ -70,7 +76,7 @@ def seed_all(seed: int) -> None:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", required=True, choices=["s1", "s2", "early", "late"])
-    ap.add_argument("--labels", default="hand", choices=list(LABEL_PRODUCTS))
+    ap.add_argument("--labels", default="hand", choices=[*LABEL_PRODUCTS, "both"])
     ap.add_argument("--fraction", type=float, default=1.0)
     ap.add_argument("--epochs", type=int)
     ap.add_argument("--name")
@@ -93,7 +99,11 @@ def main() -> None:
         pairs = [read_chip(DATA, c, bands, product) for c in chips]
         return [p[0] for p in pairs], [p[1] for p in pairs]
 
-    tr_x, tr_y = load(train_chips, LABEL_PRODUCTS[args.labels])
+    if args.labels == "both":  # every train chip appears twice: once per label source
+        (hx, hy), (wx, wy) = (load(train_chips, LABEL_PRODUCTS[k]) for k in ("hand", "weak"))
+        tr_x, tr_y = hx + wx, hy + wy
+    else:
+        tr_x, tr_y = load(train_chips, LABEL_PRODUCTS[args.labels])
     norm: Norm = compute_norm(tr_x)
     train = ChipDataset(tr_x, tr_y, norm, crop=cfg["data"]["crop"], seed=seed)
     evalsets = {s: ChipDataset(*load(splits[s], "LabelHand"), norm) for s in ("valid", "test")}
@@ -107,7 +117,8 @@ def main() -> None:
     opt = torch.optim.AdamW(model.parameters(), lr=tc["lr"], weight_decay=tc["weight_decay"])
     steps = math.ceil(len(loader) / tc["accumulate"]) * epochs
     sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=tc["lr"], total_steps=steps)
-    scaler = torch.amp.GradScaler(device, enabled=device == "cuda")
+    amp = bool(tc["amp"]) and device == "cuda"
+    scaler = torch.amp.GradScaler(device, enabled=amp)
     loss_fn = LOSSES[tc["loss"]]
     ckpt = ROOT / "models" / f"{name}.pt"
     ckpt.parent.mkdir(exist_ok=True)
@@ -131,7 +142,7 @@ def main() -> None:
                 x, y = x.to(device), y.to(device)
                 if args.model in ("early", "late"):
                     x = drop_s2(x, tc["s2_dropout"])
-                with torch.autocast(device, enabled=device == "cuda"):
+                with torch.autocast(device, enabled=amp):
                     loss = loss_fn(model(x), y) / tc["accumulate"]
                 scaler.scale(loss).backward()
                 total += float(loss.detach()) * tc["accumulate"]
@@ -140,7 +151,9 @@ def main() -> None:
                     scaler.update()
                     sched.step()
                     opt.zero_grad(set_to_none=True)
-            val = evaluate(model, evalsets["valid"], splits["valid"], device)["all"].scores()["iou"]
+            val = evaluate(model, evalsets["valid"], splits["valid"], device, amp=amp)[
+                "all"
+            ].scores()["iou"]
             mlflow.log_metrics({"train_loss": total / len(loader), "val_iou": val or 0.0}, epoch)
             if (val or 0.0) > best:
                 best = val or 0.0
@@ -156,12 +169,12 @@ def main() -> None:
             "peak_vram_mb": round(torch.cuda.max_memory_allocated() / 1e6)
             if device == "cuda" else None,
             "test": {k: v.scores() for k, v in
-                     evaluate(model, evalsets["test"], splits["test"], device).items()},
+                     evaluate(model, evalsets["test"], splits["test"], device, amp=amp).items()},
         }  # fmt: skip
         if args.model in ("early", "late"):
             report["test_s2_missing"] = {
                 k: v.scores() for k, v in evaluate(
-                    model, evalsets["test"], splits["test"], device, hide_s2=True).items()
+                    model, evalsets["test"], splits["test"], device, hide_s2=True, amp=amp).items()
             }  # fmt: skip
         mlflow.log_metric("test_iou", report["test"]["all"]["iou"] or 0.0)
     runs = ROOT / "data" / "catalog" / "runs"

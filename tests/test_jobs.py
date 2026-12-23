@@ -35,3 +35,10 @@ def test_second_start_while_running_is_refused(tmp_path: Path) -> None:
     else:
         raise AssertionError("expected refusal")
     assert _wait("slow", tmp_path) == "finished"
+
+
+def test_python_means_the_current_interpreter(tmp_path: Path) -> None:
+    jobs.start("exe", ["python", "-c", "import sys; print(sys.executable)"], tmp_path)
+    assert _wait("exe", tmp_path) == "finished"
+    assert Path(sys.executable).name in (tmp_path / "exe.log").read_text()
+    assert (tmp_path / "exe.log").read_text().strip().lower() == sys.executable.lower()

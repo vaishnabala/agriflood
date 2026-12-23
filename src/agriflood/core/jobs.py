@@ -41,6 +41,8 @@ def start(name: str, command: list[str], log_dir: Path = LOG_DIR) -> int:
     """Start ``command`` detached. Refuses to start a second job with the same name."""
     log, pidfile, exitfile = _paths(name, log_dir)
     log_dir.mkdir(parents=True, exist_ok=True)
+    if command[0] == "python":  # the interpreter running us (the venv), not whatever is on PATH
+        command = [sys.executable, *command[1:]]
     if pidfile.exists() and not exitfile.exists() and pid_alive(int(pidfile.read_text())):
         raise RuntimeError(f"job {name!r} is already running (pid {pidfile.read_text()})")
     exitfile.unlink(missing_ok=True)

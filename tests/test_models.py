@@ -86,3 +86,19 @@ def test_onnx_export_matches_pytorch_and_quantises(tmp_path: Path) -> None:
     int8 = quantise(fp32, tmp_path / "m.int8.onnx")
     assert session(int8)(x).shape == want.shape
     assert int8.stat().st_size < 0.5 * fp32.stat().st_size
+
+
+@pytest.mark.gpu
+@pytest.mark.parametrize("name", list(LOSSES))
+def test_loss_is_finite_for_half_precision_logits_over_many_pixels(name: str) -> None:
+    # 8 x 256 x 256 pixels of probability ~1 sum to > 65504, the fp16 maximum (CUDA half sums
+    # come back as fp16, so the Dice denominator overflowed to inf and the loss became NaN)
+    logits = torch.full((8, 1, 256, 256), 8.0, dtype=torch.float16, device="cuda")
+    target = torch.ones((8, 256, 256), dtype=torch.long, device="cuda")
+    assert torch.isfinite(LOSSES[name](logits, target))
+
+
+def test_dice_is_correct_when_probabilities_sum_past_fp16_range() -> None:
+    logits = torch.full((8, 1, 256, 256), 12.0, dtype=torch.float16)  # all confident water
+    target = torch.ones((8, 256, 256), dtype=torch.long)
+    assert float(LOSSES["dice_bce"](logits, target)) < 0.01  # near-perfect prediction

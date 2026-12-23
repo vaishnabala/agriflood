@@ -11,7 +11,10 @@ def dice_bce(logits: torch.Tensor, target: torch.Tensor, ignore: int = -1) -> to
     valid = target != ignore
     if not valid.any():
         return logits.sum() * 0.0
-    z, t = logits[:, 0][valid], target[valid].float()
+    z, t = (
+        logits[:, 0][valid].float(),
+        target[valid].float(),
+    )  # fp32: sums over 10^5+ px overflow fp16
     bce = F.binary_cross_entropy_with_logits(z, t)
     p = torch.sigmoid(z)
     dice = 1 - (2 * (p * t).sum() + 1) / (p.sum() + t.sum() + 1)
@@ -26,7 +29,7 @@ def focal(
     valid = target != ignore
     if not valid.any():
         return logits.sum() * 0.0
-    z, t = logits[:, 0][valid], target[valid].float()
+    z, t = logits[:, 0][valid].float(), target[valid].float()
     bce = F.binary_cross_entropy_with_logits(z, t, reduction="none")
     pt = torch.exp(-bce)
     weight = alpha * t + (1 - alpha) * (1 - t)
