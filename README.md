@@ -7,8 +7,10 @@ flood water from Sentinel-1 SAR (fused with Sentinel-2 where cloud-free), finds 
 Primary event: Godavari floods, July 2022. Domain-shift test: Assam (Brahmaputra) floods, June 2022.
 Event AOIs and dates live in [config/events.yaml](config/events.yaml).
 
-> Status: **Phases 0 and 1 complete:** district-derived AOIs, STAC item catalogs, Sen1Floods11 hand-labelled
-> chips, and WorldCover/JRC COGs for both events are in place. No models yet.
+> Status: **all phases built and run on real data except cloud deployment.** Event maps are unvalidated
+> SAR-derived estimates (see Limits). Details and sources: [docs/RESULTS.md](docs/RESULTS.md),
+> [docs/DECISIONS.md](docs/DECISIONS.md), [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md),
+> [docs/MODEL_CARD.md](docs/MODEL_CARD.md).
 
 ## Quick start (Windows, uv, Docker)
 
@@ -51,4 +53,36 @@ uv run python scripts/upload_cogs.py                # COGs -> MinIO (served by T
 
 ## Results
 
-Not available yet.
+Held-out countries (India, Sri-Lanka, Bolivia; 125 Sen1Floods11 hand-labelled chips; seed 42; single run each):
+
+| Model | Test IoU |
+| --- | --- |
+| Random forest S1+S2 (baseline) | 0.757 |
+| U-Net, Sentinel-1 only | 0.597 |
+| U-Net, Sentinel-2 only | 0.754 |
+| U-Net, early fusion | 0.727 |
+| **U-Net, late fusion** | **0.762** |
+| Prithvi-EO-2.0 tiny / 100M | 0.715 / 0.727 |
+
+Late fusion falls to 0.453 IoU when Sentinel-2 is hidden. ONNX INT8 is 4x smaller than fp32 (28.9 vs 114.7 MB) at the same
+IoU and about 2x slower on this CPU. Calibration on the test chips: ECE 0.011. Label-efficiency, label-noise,
+domain-shift, event-map and error-gallery results are in [docs/RESULTS.md](docs/RESULTS.md).
+
+Event impact (SAR Otsu thresholding, not the networks): Godavari July 2022 flooded cropland 106,476 ha over the
+observed part of five districts; Assam June 2022 184,491 ha over six districts.
+
+## Limits
+
+- **No ground truth for the events.** The hectare figures are unvalidated SAR-derived estimates that can over- or
+  under-count. Against the two state-wide official figures that could be opened they are 1.72x (Assam) and 3.40x
+  (Andhra Pradesh); causes are not tested. District-wise reports could not be opened, so no district ranking was checked.
+- Two pipelines (Earth Engine GRD and local RTC) agree on 0.409 (Godavari) and 0.482 (Assam) IoU.
+- Models were validated on Sen1Floods11 chips only, not on the 2022 events. Single seeds, small test set.
+- Crop damage cannot be assessed: no cloud-free optical data at the flood dates.
+- Not done: cloud deployment, Prithvi 300M (needs more than the 4 GB GPU), tuned drift thresholds.
+
+## Run the API and dashboard
+
+```powershell
+uv run uvicorn agriflood.api.app:create_app --factory --port 8080   # dashboard at http://localhost:8080/
+```
