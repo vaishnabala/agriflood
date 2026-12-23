@@ -1,5 +1,6 @@
-"""Run the Earth Engine flood map for an event.  NOT YET EXECUTED: needs your EE registration.
+"""Run the Earth Engine flood map for an event.
 
+Needs EE_PROJECT in .env and a completed `earthengine authenticate`.
 Usage: uv run python scripts/gee_flood.py godavari_2022 [--export]
 Requires EE_PROJECT in .env and `uv run earthengine authenticate`.
 """

@@ -1,0 +1,11 @@
+{
+ "event": "godavari_2022",
+ "threshold_db": -12.699173766530427,
+ "flooded_ha": {
+  "East Godavari": 163.23849440543435,
+  "West Godavari": 26219.155768751985,
+  "Bhadradri": 56413.76949978254,
+  "Mulugu": 7895.142824969272,
+  "Jayashankar": 12086.663224816075
+ }
+}
