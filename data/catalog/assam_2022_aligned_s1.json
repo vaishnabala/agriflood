@@ -1,0 +1,102 @@
+{
+ "crs": "EPSG:32646",
+ "event": "assam_2022",
+ "groups": [
+  {
+   "cog": {
+    "blocks": [
+     512,
+     512
+    ],
+    "bounds": [
+     265710.0,
+     2846200.0,
+     531960.0,
+     2953090.0
+    ],
+    "bytes": 504093521,
+    "compression": "DEFLATE",
+    "crs": "EPSG:32646",
+    "dtype": "int16",
+    "nodata": -32768.0,
+    "overviews": [
+     2,
+     4,
+     8,
+     16,
+     32
+    ],
+    "path": "s1_2022-06-04_o41_ascending.tif",
+    "shape": [
+     2,
+     10689,
+     26625
+    ]
+   },
+   "date": "2022-06-04",
+   "district_coverage": 0.9854,
+   "items": [
+    "S1A_IW_GRDH_1SDV_20220604T115709_20220604T115734_043513_053205_rtc",
+    "S1A_IW_GRDH_1SDV_20220604T115734_20220604T115759_043513_053205_rtc"
+   ],
+   "orbit": 41,
+   "phase": "pre",
+   "state": "ascending"
+  },
+  {
+   "cog": {
+    "blocks": [
+     512,
+     512
+    ],
+    "bounds": [
+     265710.0,
+     2846200.0,
+     531960.0,
+     2953090.0
+    ],
+    "bytes": 510507546,
+    "compression": "DEFLATE",
+    "crs": "EPSG:32646",
+    "dtype": "int16",
+    "nodata": -32768.0,
+    "overviews": [
+     2,
+     4,
+     8,
+     16,
+     32
+    ],
+    "path": "s1_2022-06-16_o41_ascending.tif",
+    "shape": [
+     2,
+     10689,
+     26625
+    ]
+   },
+   "date": "2022-06-16",
+   "district_coverage": 0.9855,
+   "items": [
+    "S1A_IW_GRDH_1SDV_20220616T115710_20220616T115735_043688_05373A_rtc",
+    "S1A_IW_GRDH_1SDV_20220616T115735_20220616T115800_043688_05373A_rtc"
+   ],
+   "orbit": 41,
+   "phase": "flood",
+   "state": "ascending"
+  }
+ ],
+ "same_orbit_pairs": [
+  {
+   "flood": [
+    "2022-06-16",
+    41,
+    "ascending"
+   ],
+   "pre": [
+    "2022-06-04",
+    41,
+    "ascending"
+   ]
+  }
+ ]
+}

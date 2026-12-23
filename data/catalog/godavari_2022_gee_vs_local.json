@@ -1,0 +1,40 @@
+{
+ "note": "agreement between pipelines on pixels valid in both; neither is ground truth",
+ "grid": "100 m, local EPSG grid; local reduced by mode",
+ "common_valid_pixels": 2242921,
+ "iou": 0.40891571018077716,
+ "local_flood_ha_common": 165275.0,
+ "gee_flood_ha_common": 99008.0,
+ "per_district": {
+  "East Godavari": {
+   "common_valid_ha": 51660.0,
+   "local_ha": 946.0,
+   "gee_ha": 146.0,
+   "iou": 0.08873379860418744
+  },
+  "West Godavari": {
+   "common_valid_ha": 513356.0,
+   "local_ha": 59086.0,
+   "gee_ha": 27519.0,
+   "iou": 0.26318169221569115
+  },
+  "Bhadradri": {
+   "common_valid_ha": 1089129.0,
+   "local_ha": 70873.0,
+   "gee_ha": 53236.0,
+   "iou": 0.5439131191998606
+  },
+  "Mulugu": {
+   "common_valid_ha": 301617.0,
+   "local_ha": 14812.0,
+   "gee_ha": 7605.0,
+   "iou": 0.3945256609642302
+  },
+  "Jayashankar": {
+   "common_valid_ha": 287159.0,
+   "local_ha": 19558.0,
+   "gee_ha": 10502.0,
+   "iou": 0.3946367263616962
+  }
+ }
+}
