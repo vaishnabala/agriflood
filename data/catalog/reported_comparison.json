@@ -1,0 +1,31 @@
+{
+  "assam_2022": {
+    "districts": [
+      "Barpeta",
+      "Nalbari",
+      "Nagaon",
+      "Morigaon",
+      "Kamrup",
+      "Darrang"
+    ],
+    "ours_flooded_cropland_ha": 184491.0,
+    "reported_state_total_ha": 107370.43,
+    "ratio_ours_to_reported": 1.72,
+    "partially_observed": [],
+    "source": "assam_sitrep1_2022-06-20"
+  },
+  "godavari_2022": {
+    "districts": [
+      "East Godavari",
+      "West Godavari"
+    ],
+    "ours_flooded_cropland_ha": 38330.7,
+    "reported_state_total_ha": 11280.47,
+    "ratio_ours_to_reported": 3.4,
+    "partially_observed": [
+      "East Godavari",
+      "West Godavari"
+    ],
+    "source": "ap_telangana_sitrep1_2022-07-19"
+  }
+}

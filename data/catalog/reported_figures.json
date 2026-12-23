@@ -1,0 +1,46 @@
+{
+  "retrieved": "2026-12-23",
+  "note": "Only documents that were downloaded and read are marked opened=true. Figures are state-wide, not district-wise. Reports count crop area affected on a given day; our maps count cropland pixels under water on one SAR acquisition.",
+  "sources": [
+    {
+      "id": "assam_sitrep1_2022-06-20",
+      "event": "assam_2022",
+      "publisher": "Sphere India, Situation Report 1 (quotes Assam SDMA flood report)",
+      "url": "https://www.sphereindia.org.in/sites/default/files/2023-09/8.%20Flood%20in%20Assam%20-%202nd%20Wave.pdf",
+      "document_date": "2022-06-20",
+      "opened": true,
+      "scope": "Assam, 33 districts",
+      "crop_area_affected_ha": 107370.43
+    },
+    {
+      "id": "ap_telangana_sitrep1_2022-07-19",
+      "event": "godavari_2022",
+      "publisher": "Sphere India, Situation Report 1 (cumulative data as on 18 July 2022, source MHA)",
+      "url": "https://www.sphereindia.org.in/sites/default/files/2023-09/_1.%20SitRep%20-%20Floods%20in%20Andhra%20Pradesh%20and%20Telangana.pdf",
+      "document_date": "2022-07-19",
+      "opened": true,
+      "scope": "Andhra Pradesh, 6 districts affected; no Telangana crop figure",
+      "crop_area_affected_ha": 11280.47
+    },
+    {
+      "id": "thenewsminute_67864",
+      "event": "none (October 2020 rains)",
+      "url": "https://www.thenewsminute.com/andhra-pradesh/andhra-floods-67864-hectares-crops-damaged-across-eight-districts-135455",
+      "document_date": "2020-10-16",
+      "opened": true,
+      "status": "rejected: different event"
+    },
+    {
+      "id": "bhadradri_news_4380ha",
+      "event": "godavari_2022",
+      "opened": false,
+      "status": "from a search summary only; not used for any ratio",
+      "crop_area_affected_ha": 4380
+    },
+    {
+      "id": "asdma_daily_reports_and_nrsc_godavari_report",
+      "opened": false,
+      "status": "links returned a 'Page not found' HTML page or a 196-byte response; not opened"
+    }
+  ]
+}

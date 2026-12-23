@@ -115,24 +115,28 @@ district IoU: Bhadradri 0.544, Mulugu 0.395, Jayashankar 0.395, West Godavari 0.
 The agreement IoU of 0.409 is low. The causes of the area gap were **not tested**; they were not isolated by experiment (threshold, filter, GRD vs RTC, orbit mixing and
 the slope mask are all candidates). Neither map is ground truth.
 
-## 7. Sanity check against publicly reported figures
+## 7. Sanity check against reported figures
 
-Reported figures below are **from search summaries, primary source not opened** (NRSC flood maps, ASDMA daily reports
-and flood memorandum), so they need checking before being cited as fact.
-Different definitions apply: reports count crop area *damaged or affected* on given days, our maps count
-cropland pixels under water on one acquisition date.
+Only figures from documents that were downloaded and read are used for ratios (`data/catalog/reported_figures.json`,
+retrieved 2026-12-23). They are **state-wide** totals of crop area *affected* on a given day. No district-wise table
+could be opened for either event, so **no district rank comparison was run**. ASDMA daily reports and the NRSC Godavari
+report did not open (links returned a "Page not found" page or a 196-byte response). A "67,864 ha, eight districts"
+table found by search was rejected: it describes October 2020, not July 2022.
 
-| Event | Reported | Our estimate | Comparison |
+| Event | Reported (opened source) | Our estimate | Ratio |
 | --- | --- | --- | --- |
-| Godavari, Bhadradri Kothagudem (Telangana), July 2022 | about 10,831 acres (about 4,380 ha) of farmland affected, per a news report | Bhadradri: 44,081 ha flooded cropland (79,009 ha flooded) | Ours is about 10x higher (cause not tested) |
-| Assam, June 2022 | State-wide crop area affected 80,000-113,000 ha on various June dates (ASDMA-based reports) | Six districts together: 184,491 ha flooded cropland | Ours for six districts exceeds the state-wide report (cause not tested) |
+| Assam, June 2022 | 107,370.43 ha crop area affected, 33 districts, 20 June (Sphere India sitrep quoting Assam SDMA) | 184,491 ha flooded cropland in **six** districts, 16 June scene | 1.72x the whole-state report |
+| Godavari, Andhra Pradesh, July 2022 | 11,280.47 ha crop area affected, cumulative to 18 July (Sphere India sitrep, source MHA) | 38,331 ha in East + West Godavari, 14 July scene; both districts partly observed (East 4.9 %, West 65 %) | 3.40x |
+| Godavari, Bhadradri (Telangana) | about 4,380 ha in a news report, **from a search summary, primary source not opened** | 44,081 ha | not used for a conclusion |
 
-Both estimates are higher than the reported figures, and the Assam one is high enough to be suspicious. We
-expect disagreement (reports are damage assessments; we count water over cropland), but a gap this large (about 10x for Bhadradri) means the
-maps may over-count, although they could also under-count elsewhere. Candidate causes, **not tested**: WorldCover "cropland" includes flooded rice paddy and
-seasonal floodplain fields that are wet in the monsoon even without a flood; the Assam pre-flood scene (4 June) may
-already be partly wet; the Otsu threshold is scene-wide; the permanent-water mask (JRC occurrence >= 80%) leaves
-seasonal water in. The numbers here are therefore **unvalidated SAR-derived estimates, which can over- or under-count**, and they are not damage estimates.
+`data/catalog/reported_comparison.json` holds the first two rows. In both opened cases our estimate for a subset of the
+state exceeds the whole-state report. Reports count damage assessed by officials; we count cropland pixels under water on
+one acquisition. Candidate causes, all **not tested**: WorldCover "cropland" includes rice paddy that is wet in the
+monsoon, the Assam pre-flood scene (4 June) may already be partly wet, one scene-wide Otsu threshold, the JRC
+permanent-water mask leaving seasonal water, report lag (the reports are from 1 to 5 days after our scenes), and
+district boundaries that changed in Andhra Pradesh in April 2022. The numbers are **unvalidated SAR-derived estimates,
+which can over- or under-count**, not damage estimates. What would settle it: ASDMA district tables for 14-20 June
+2022 and Andhra Pradesh / Telangana agriculture-department district enumeration, then a rank correlation.
 
 ## 8. Error gallery
 
