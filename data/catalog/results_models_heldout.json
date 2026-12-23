@@ -1,0 +1,110 @@
+{
+ "prithvi_100_hand_10": {
+  "Bolivia": 0.518,
+  "India": 0.466,
+  "Sri-Lanka": 0.567,
+  "all": 0.505
+ },
+ "prithvi_100_hand_100": {
+  "Bolivia": 0.774,
+  "India": 0.667,
+  "Sri-Lanka": 0.811,
+  "all": 0.727
+ },
+ "prithvi_100_hand_25": {
+  "Bolivia": 0.715,
+  "India": 0.533,
+  "Sri-Lanka": 0.644,
+  "all": 0.589
+ },
+ "prithvi_tiny_hand_10": {
+  "Bolivia": 0.536,
+  "India": 0.469,
+  "Sri-Lanka": 0.631,
+  "all": 0.526
+ },
+ "prithvi_tiny_hand_100": {
+  "Bolivia": 0.716,
+  "India": 0.658,
+  "Sri-Lanka": 0.808,
+  "all": 0.715
+ },
+ "prithvi_tiny_hand_25": {
+  "Bolivia": 0.698,
+  "India": 0.557,
+  "Sri-Lanka": 0.72,
+  "all": 0.626
+ },
+ "unet_early_hand_10": {
+  "Bolivia": 0.72,
+  "India": 0.561,
+  "Sri-Lanka": 0.698,
+  "all": 0.626
+ },
+ "unet_early_hand_100": {
+  "Bolivia": 0.753,
+  "India": 0.669,
+  "Sri-Lanka": 0.818,
+  "all": 0.727
+ },
+ "unet_early_hand_25": {
+  "Bolivia": 0.704,
+  "India": 0.568,
+  "Sri-Lanka": 0.755,
+  "all": 0.642
+ },
+ "unet_late_hand_100": {
+  "Bolivia": 0.771,
+  "India": 0.716,
+  "Sri-Lanka": 0.833,
+  "all": 0.762
+ },
+ "unet_s1_both_100": {
+  "Bolivia": 0.691,
+  "India": 0.535,
+  "Sri-Lanka": 0.619,
+  "all": 0.583
+ },
+ "unet_s1_hand_10": {
+  "Bolivia": 0.604,
+  "India": 0.483,
+  "Sri-Lanka": 0.585,
+  "all": 0.533
+ },
+ "unet_s1_hand_100": {
+  "Bolivia": 0.69,
+  "India": 0.526,
+  "Sri-Lanka": 0.694,
+  "all": 0.597
+ },
+ "unet_s1_hand_25": {
+  "Bolivia": 0.697,
+  "India": 0.516,
+  "Sri-Lanka": 0.615,
+  "all": 0.57
+ },
+ "unet_s1_weak_100": {
+  "Bolivia": 0.682,
+  "India": 0.518,
+  "Sri-Lanka": 0.542,
+  "all": 0.547
+ },
+ "unet_s2_hand_10": {
+  "Bolivia": 0.668,
+  "India": 0.568,
+  "Sri-Lanka": 0.627,
+  "all": 0.602
+ },
+ "unet_s2_hand_100": {
+  "Bolivia": 0.773,
+  "India": 0.714,
+  "Sri-Lanka": 0.812,
+  "all": 0.754
+ },
+ "unet_s2_hand_25": {
+  "Bolivia": 0.719,
+  "India": 0.656,
+  "Sri-Lanka": 0.74,
+  "all": 0.693
+ }
+}

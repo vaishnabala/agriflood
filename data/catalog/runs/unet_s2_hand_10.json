@@ -1,0 +1,61 @@
+{
+ "best_val_iou": 0.608,
+ "epochs": 40,
+ "fraction": 0.1,
+ "labels": "hand",
+ "model": "s2",
+ "n_train": 27,
+ "peak_vram_mb": 930,
+ "run": "unet_s2_hand_10",
+ "seed": 42,
+ "split": {
+  "test": [
+   "India",
+   "Sri-Lanka",
+   "Bolivia"
+  ],
+  "train": [
+   "USA",
+   "Paraguay",
+   "Mekong",
+   "Pakistan",
+   "Somalia",
+   "Nigeria",
+   "Spain"
+  ],
+  "valid": [
+   "Ghana"
+  ]
+ },
+ "test": {
+  "Bolivia": {
+   "f1": 0.8012,
+   "iou": 0.6684,
+   "n_pixels": 2824434,
+   "precision": 0.7167,
+   "recall": 0.9084
+  },
+  "India": {
+   "f1": 0.7246,
+   "iou": 0.5682,
+   "n_pixels": 14952415,
+   "precision": 0.721,
+   "recall": 0.7283
+  },
+  "Sri-Lanka": {
+   "f1": 0.7708,
+   "iou": 0.6271,
+   "n_pixels": 9963261,
+   "precision": 0.6863,
+   "recall": 0.879
+  },
+  "all": {
+   "f1": 0.7519,
+   "iou": 0.6024,
+   "n_pixels": 27740110,
+   "precision": 0.7071,
+   "recall": 0.8027
+  }
+ },
+ "train_seconds": 83
+}

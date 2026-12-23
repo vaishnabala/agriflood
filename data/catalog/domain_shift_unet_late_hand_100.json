@@ -1,0 +1,27 @@
+{
+ "checkpoint": "unet_late_hand_100.pt",
+ "shots": 5,
+ "countries": {
+  "India": {
+   "n_shots": 5,
+   "n_eval_chips": 63,
+   "source": 0.7283,
+   "tt_norm": 0.6923,
+   "fewshot": 0.6804
+  },
+  "Sri-Lanka": {
+   "n_shots": 5,
+   "n_eval_chips": 37,
+   "source": 0.844,
+   "tt_norm": 0.8208,
+   "fewshot": 0.8356
+  },
+  "Bolivia": {
+   "n_shots": 5,
+   "n_eval_chips": 10,
+   "source": 0.7688,
+   "tt_norm": 0.6112,
+   "fewshot": 0.7671
+  }
+ }
+}

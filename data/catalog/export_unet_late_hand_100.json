@@ -1,0 +1,14 @@
+{
+ "checkpoint": "unet_late_hand_100.pt",
+ "n_test_chips": 125,
+ "fp32": {
+  "size_mb": 114.67,
+  "cpu_latency_ms_per_512_chip": 225.8,
+  "test_iou": 0.7616
+ },
+ "int8": {
+  "size_mb": 28.88,
+  "cpu_latency_ms_per_512_chip": 456.1,
+  "test_iou": 0.7622
+ }
+}
