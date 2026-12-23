@@ -1,0 +1,114 @@
+{
+ "event": "assam_2022",
+ "layers": {
+  "permanent_water": {
+   "cog": {
+    "blocks": [
+     512,
+     512
+    ],
+    "bounds": [
+     265710.0,
+     2846200.0,
+     531960.0,
+     2953090.0
+    ],
+    "bytes": 1058849,
+    "compression": "DEFLATE",
+    "crs": "EPSG:32646",
+    "dtype": "uint8",
+    "nodata": 255.0,
+    "overviews": [
+     2,
+     4,
+     8,
+     16,
+     32
+    ],
+    "path": "permanent_water.tif",
+    "shape": [
+     1,
+     10689,
+     26625
+    ]
+   },
+   "occurrence_pct": 80
+  },
+  "slope_flag": {
+   "cog": {
+    "blocks": [
+     512,
+     512
+    ],
+    "bounds": [
+     265710.0,
+     2846200.0,
+     531960.0,
+     2953090.0
+    ],
+    "bytes": 946606,
+    "compression": "DEFLATE",
+    "crs": "EPSG:32646",
+    "dtype": "uint8",
+    "nodata": 255.0,
+    "overviews": [
+     2,
+     4,
+     8,
+     16,
+     32
+    ],
+    "path": "slope_flag.tif",
+    "shape": [
+     1,
+     10689,
+     26625
+    ]
+   },
+   "items": [
+    "Copernicus_DSM_COG_10_N25_00_E090_00_DEM",
+    "Copernicus_DSM_COG_10_N25_00_E091_00_DEM",
+    "Copernicus_DSM_COG_10_N25_00_E092_00_DEM",
+    "Copernicus_DSM_COG_10_N25_00_E093_00_DEM",
+    "Copernicus_DSM_COG_10_N26_00_E090_00_DEM",
+    "Copernicus_DSM_COG_10_N26_00_E091_00_DEM",
+    "Copernicus_DSM_COG_10_N26_00_E092_00_DEM",
+    "Copernicus_DSM_COG_10_N26_00_E093_00_DEM"
+   ],
+   "slope_flag_deg": 5.0
+  },
+  "worldcover": {
+   "cog": {
+    "blocks": [
+     512,
+     512
+    ],
+    "bounds": [
+     265710.0,
+     2846200.0,
+     531960.0,
+     2953090.0
+    ],
+    "bytes": 13664341,
+    "compression": "DEFLATE",
+    "crs": "EPSG:32646",
+    "dtype": "uint8",
+    "nodata": 0.0,
+    "overviews": [
+     2,
+     4,
+     8,
+     16,
+     32
+    ],
+    "path": "worldcover.tif",
+    "shape": [
+     1,
+     10689,
+     26625
+    ]
+   },
+   "source": "worldcover_2021.tif"
+  }
+ }
+}

@@ -43,3 +43,34 @@
 
 ## D010 Data provenance
 - Choice: commit STAC item IDs, boundary snapshot URLs and hashes, and the Sen1Floods11 manifest under `data/catalog/`; raw data and COGs stay out of git.
+
+## D011 Alignment and storage
+- Choice: odc-stac onto one UTM 10 m grid per event; S1 stored unfiltered as int16 dB (0.01 dB), speckle filtering applied at use time; Sentinel-2 layers on 20 m.
+- Consequence: the filter is a config choice without reprocessing; optical products are coarser than SAR.
+
+## D012 Which scenes are processed
+- Problem: a bounding-box STAC search returns scenes that barely touch the districts.
+- Choice: compute footprint coverage of the district polygons; process only the same-orbit pre/flood pairs and high-coverage flood passes listed in `config/preprocess.yaml`.
+- Consequence: parts of an AOI can be unobserved on a date; results report the observed fraction and never count unobserved land as dry.
+
+## D013 Remote reads
+- Choice: HTTP timeouts, retries, freshly signed URLs per window, atomic writes (`.part` then rename).
+- Consequence: long jobs fail loudly instead of hanging; a restart redoes only unfinished files.
+
+## D014 Model split
+- Choice: hold out whole countries (India, Sri Lanka, Bolivia) for test, Ghana for validation.
+- Alternative: the official chip-level split, kept only for the classical baselines so they can be compared with published work.
+
+## D015 API jobs
+- Choice: `POST /analyses` computes impact inside a user polygon over an already processed flood map. It does not fetch new imagery.
+- Consequence: seconds instead of hours, and dates outside the processed window are rejected.
+
+## D016 Agent data access
+- Choice: typed tools over parameterised SQL with a read-only database login; no text-to-SQL; new jobs need confirmation.
+
+## D017 Time series resolution
+- Choice: 100 m composites from COG overviews, 10-day periods.
+- Consequence: feasible over whole AOIs on one machine; small fields are mixed pixels.
+
+## D018 Dependency groups
+- Choice: ML packages in a default `ml` group so the API image can be built without them.

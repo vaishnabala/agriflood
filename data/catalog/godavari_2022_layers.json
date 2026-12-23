@@ -1,0 +1,121 @@
+{
+ "event": "godavari_2022",
+ "layers": {
+  "permanent_water": {
+   "cog": {
+    "blocks": [
+     512,
+     512
+    ],
+    "bounds": [
+     349170.0,
+     1803220.0,
+     670360.0,
+     2088290.0
+    ],
+    "bytes": 2588331,
+    "compression": "DEFLATE",
+    "crs": "EPSG:32644",
+    "dtype": "uint8",
+    "nodata": 255.0,
+    "overviews": [
+     2,
+     4,
+     8,
+     16,
+     32,
+     64
+    ],
+    "path": "permanent_water.tif",
+    "shape": [
+     1,
+     28507,
+     32119
+    ]
+   },
+   "occurrence_pct": 80
+  },
+  "slope_flag": {
+   "cog": {
+    "blocks": [
+     512,
+     512
+    ],
+    "bounds": [
+     349170.0,
+     1803220.0,
+     670360.0,
+     2088290.0
+    ],
+    "bytes": 2306009,
+    "compression": "DEFLATE",
+    "crs": "EPSG:32644",
+    "dtype": "uint8",
+    "nodata": 255.0,
+    "overviews": [
+     2,
+     4,
+     8,
+     16,
+     32,
+     64
+    ],
+    "path": "slope_flag.tif",
+    "shape": [
+     1,
+     28507,
+     32119
+    ]
+   },
+   "items": [
+    "Copernicus_DSM_COG_10_N16_00_E079_00_DEM",
+    "Copernicus_DSM_COG_10_N16_00_E080_00_DEM",
+    "Copernicus_DSM_COG_10_N16_00_E081_00_DEM",
+    "Copernicus_DSM_COG_10_N16_00_E082_00_DEM",
+    "Copernicus_DSM_COG_10_N17_00_E079_00_DEM",
+    "Copernicus_DSM_COG_10_N17_00_E080_00_DEM",
+    "Copernicus_DSM_COG_10_N17_00_E081_00_DEM",
+    "Copernicus_DSM_COG_10_N17_00_E082_00_DEM",
+    "Copernicus_DSM_COG_10_N18_00_E079_00_DEM",
+    "Copernicus_DSM_COG_10_N18_00_E080_00_DEM",
+    "Copernicus_DSM_COG_10_N18_00_E081_00_DEM",
+    "Copernicus_DSM_COG_10_N18_00_E082_00_DEM"
+   ],
+   "slope_flag_deg": 5.0
+  },
+  "worldcover": {
+   "cog": {
+    "blocks": [
+     512,
+     512
+    ],
+    "bounds": [
+     349170.0,
+     1803220.0,
+     670360.0,
+     2088290.0
+    ],
+    "bytes": 34601563,
+    "compression": "DEFLATE",
+    "crs": "EPSG:32644",
+    "dtype": "uint8",
+    "nodata": 0.0,
+    "overviews": [
+     2,
+     4,
+     8,
+     16,
+     32,
+     64
+    ],
+    "path": "worldcover.tif",
+    "shape": [
+     1,
+     28507,
+     32119
+    ]
+   },
+   "source": "worldcover_2021.tif"
+  }
+ }
+}
