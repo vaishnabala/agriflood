@@ -139,7 +139,8 @@ The two quantities differ in definition: reports count crop area assessed as dam
 pixels under water on one SAR acquisition. Possible contributors to the gap: WorldCover "cropland" includes rice paddy that is
 wet in the monsoon, the Assam pre-flood scene (4 June) may already be partly wet, one scene-wide Otsu threshold, the JRC
 permanent-water mask leaving seasonal water, a report lag of 1 to 5 days, and Andhra Pradesh district boundaries redrawn in
-April 2022. The figures are SAR-derived estimates of flooded cropland, not damage assessments.
+April 2022. The figures are SAR-derived estimates of flooded cropland, not damage assessments, and they have no ground-truth validation:
+no labelled reference exists for either event.
 
 ## 8. Error gallery
 
