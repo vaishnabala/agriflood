@@ -27,3 +27,6 @@ Thumbs.db
 
 # trained checkpoints (anchored: src/agriflood/models must stay tracked)
 /models/
+
+# detached job logs
+logs/

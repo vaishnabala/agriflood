@@ -9,7 +9,13 @@ from shapely.geometry import box
 
 from agriflood.data import cog
 from agriflood.data.cog import assert_cog
-from agriflood.preprocess.align import event_geobox, to_crs, windows, write_masked_cog
+from agriflood.preprocess.align import (
+    event_geobox,
+    to_crs,
+    windows,
+    write_cog_windows,
+    write_masked_cog,
+)
 
 
 def test_event_geobox_snaps_to_10m_utm_and_covers_the_polygon() -> None:
@@ -129,3 +135,34 @@ def test_translate_to_cog_leaves_no_partial_file_on_failure(
     with pytest.raises(RuntimeError):
         cog.translate_to_cog(tmp_path / "src.tif", out, kind="continuous")
     assert not out.exists()
+
+
+def test_write_cog_windows_resumes_without_rereading_finished_windows(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    from rasterio.windows import Window as Win
+
+    monkeypatch.setenv("AGRIFLOOD_TMP", str(tmp_path / "scratch"))
+    gb = event_geobox(box(80.0, 17.0, 80.05, 17.05), "EPSG:32644", 10)
+    calls: list[tuple[int, int]] = []
+    fail_at = {"n": 3}
+
+    def read(w: Win) -> np.ndarray:
+        calls.append((int(w.row_off), int(w.col_off)))
+        if fail_at["n"] and len(calls) == fail_at["n"]:
+            raise OSError("killed")
+        return np.full((1, int(w.height), int(w.width)), 7, np.uint8)
+
+    out = tmp_path / "o.tif"
+    kw = {"bands": 1, "dtype": "uint8", "nodata": 0, "kind": "categorical", "window": 256}
+    with pytest.raises(OSError):
+        write_cog_windows(read, gb, out, checkpoint_every=1, **kw)  # type: ignore[arg-type]
+    first_pass = list(calls)
+    assert not out.exists()
+    calls.clear()
+    fail_at["n"] = 0
+    write_cog_windows(read, gb, out, checkpoint_every=1, **kw)  # type: ignore[arg-type]
+    assert not set(calls) & set(first_pass[:2])  # the two finished windows are not read again
+    with rasterio.open(out) as ds:
+        assert (ds.read(1) == 7).all()
+    assert not list((tmp_path / "scratch" / "resume").glob("*"))  # work folder cleaned up
