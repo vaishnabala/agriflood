@@ -119,7 +119,7 @@ Assam (Earth Engine run 2026-12-23, six districts, all 100 % observed, same Otsu
 IoU **0.482** over 1,181,131 common 100 m pixels (`data/catalog/assam_2022_gee_vs_local.json`); flooded area on that
 footprint 201,026 ha (local) vs 194,910 ha (EE), so the areas agree within 3 % while the pixels overlap by less than half.
 Per district IoU: Nalbari 0.552, Barpeta 0.505, Kamrup 0.496, Darrang 0.527, Morigaon 0.416, Nagaon 0.330. Earth Engine's own
-server-side area (10 m, `reduceRegions`) is 143,905 ha in total and differs from the 100 m download by 1.09x to 2.05x per
+server-side area (10 m, `reduceRegions`) is 143,906 ha in total and differs from the 100 m download by 1.09x to 2.05x per
 district (Godavari: within about 13 %), so an EE area is only meaningful together with the scale it was evaluated at. The cause
 was **not tested**. The Assam comparison script also needed a one-pixel edge guard (grid origin and pixel size checked first).
 
