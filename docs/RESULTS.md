@@ -114,3 +114,22 @@ have valid pixels: IoU 0.409; flooded area on that footprint 165,275 ha (local) 
 district IoU: Bhadradri 0.544, Mulugu 0.395, Jayashankar 0.395, West Godavari 0.263, East Godavari 0.089.
 The causes of the area gap were not isolated by experiment (threshold, filter, GRD vs RTC, orbit mixing and
 the slope mask are all candidates). Neither map is ground truth.
+
+## 7. Sanity check against publicly reported figures
+
+Reported figures below come from search-result summaries of news and agency pages; I did not open the primary PDFs
+(NRSC flood maps, ASDMA daily reports and flood memorandum), so they need checking before being cited as fact.
+Different definitions apply: reports count crop area *damaged or affected* on given days, our maps count
+cropland pixels under water on one acquisition date.
+
+| Event | Reported | Our estimate | Comparison |
+| --- | --- | --- | --- |
+| Godavari, Bhadradri Kothagudem (Telangana), July 2022 | about 10,831 acres (about 4,380 ha) of farmland affected, per a news report | Bhadradri: 44,081 ha flooded cropland (79,009 ha flooded) | Ours is about 10x higher |
+| Assam, June 2022 | State-wide crop area affected 80,000-113,000 ha on various June dates (ASDMA-based reports) | Six districts together: 184,491 ha flooded cropland | Ours for six districts exceeds the state-wide report |
+
+Both estimates are higher than the reported figures, and the Assam one is high enough to be suspicious. We
+expect disagreement (reports are damage assessments; we count water over cropland), but a factor of 2-10 means the
+maps probably over-detect. Candidate causes, none tested: WorldCover "cropland" includes flooded rice paddy and
+seasonal floodplain fields that are wet in the monsoon even without a flood; the Assam pre-flood scene (4 June) may
+already be partly wet; the Otsu threshold is scene-wide; the permanent-water mask (JRC occurrence >= 80%) leaves
+seasonal water in. The numbers here are therefore **upper bounds on inundated cropland, not damage estimates**.
