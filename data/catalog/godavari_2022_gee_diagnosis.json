@@ -1,0 +1,67 @@
+{
+ "East Godavari": {
+  "otsu_district_db": -12.698779699226252,
+  "otsu_global_db": -12.699173766530425,
+  "vv_p5": -16.374201360777914,
+  "vv_p50": -8.374292516790906,
+  "vv_p95": -4.629670871324598,
+  "water_ha_global_threshold": 157076.2979379921,
+  "removed_by_jrc_ha": 10996.284506953845
+ },
+ "West Godavari": {
+  "otsu_district_db": -11.699619206035278,
+  "otsu_global_db": -12.699173766530425,
+  "vv_p5": -17.62727960852646,
+  "vv_p50": -8.372473085624312,
+  "vv_p95": -5.883656878550269,
+  "water_ha_global_threshold": 183135.43646209707,
+  "removed_by_jrc_ha": 6379.270226153897
+ },
+ "Bhadradri": {
+  "otsu_district_db": -13.898086323511581,
+  "otsu_global_db": -12.699173766530425,
+  "vv_p5": -18.875802085160093,
+  "vv_p50": -7.623745935218243,
+  "vv_p95": -5.633602102435508,
+  "water_ha_global_threshold": 102031.08369160806,
+  "removed_by_jrc_ha": 5555.485958883854
+ },
+ "Mulugu": {
+  "otsu_district_db": -12.898062294994496,
+  "otsu_global_db": -12.699173766530425,
+  "vv_p5": -14.313544033920293,
+  "vv_p50": -7.437229403695885,
+  "vv_p95": -5.940635349480594,
+  "water_ha_global_threshold": 21968.866906335283,
+  "removed_by_jrc_ha": 1061.8321243985208
+ },
+ "Jayashankar": {
+  "otsu_district_db": -12.697990891565553,
+  "otsu_global_db": -12.699173766530425,
+  "vv_p5": -15.119934124608024,
+  "vv_p50": -7.873213922113606,
+  "vv_p95": -6.13523389818578,
+  "water_ha_global_threshold": 28428.139431983363,
+  "removed_by_jrc_ha": 628.8567120742965
+ },
+ "_mosaic_validity_pct": {
+  "pre_flood": {
+   "East Godavari": 4.8,
+   "West Godavari": 65.2,
+   "Bhadradri": 99.4,
+   "Mulugu": 100.0,
+   "Jayashankar": 99.9
+  },
+  "flood": {
+   "East Godavari": 99.6,
+   "West Godavari": 99.9,
+   "Bhadradri": 99.9,
+   "Mulugu": 100.0,
+   "Jayashankar": 99.9
+  }
+ },
+ "_notes": [
+  "slope mask is not part of the Earth Engine pipeline (JRC occurrence>=80 only); local pipeline also uses a slope flag",
+  "water_ha_global_threshold is all pixels below the global threshold in the flood mosaic, before the pre-flood exclusion"
+ ]
+}

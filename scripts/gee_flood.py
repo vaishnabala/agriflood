@@ -11,6 +11,7 @@ import sys
 from pathlib import Path
 
 import ee
+import yaml
 from dotenv import load_dotenv
 from shapely.geometry import mapping
 
@@ -45,10 +46,22 @@ def main(event: str, export: bool) -> None:
     threshold = gf.otsu_from_histogram(ee, histogram)
     flood = gf.flood_image(ee, before, during, threshold, gf.permanent_water(ee))
     areas = gf.area_per_district(ee, flood, districts).getInfo()
+    cover = gf.observed_pct(ee, before, during, districts).getInfo()
+    observed = {f["properties"]["name"]: f["properties"]["mean"] for f in cover["features"]}
+    cutoff = float(yaml.safe_load((ROOT / "config" / "gee.yaml").read_text())["min_observed_pct"])
+    flooded = {f["properties"]["name"]: f["properties"]["sum"] for f in areas["features"]}
+    scenes = {
+        k: gf.scene_list(ee, aoi, (str(a), str(b))).getInfo()
+        for k, (a, b) in (("pre_flood", ev.pre_flood), ("flood", ev.flood))
+    }
     result = {
         "event": event,
         "threshold_db": threshold.getInfo(),
-        "flooded_ha": {f["properties"]["name"]: f["properties"]["sum"] for f in areas["features"]},
+        "min_observed_pct": cutoff,
+        "flooded_ha": flooded,
+        "observed_pct": observed,
+        "status": {k: gf.status_for(observed[k], cutoff) for k in flooded},
+        "scenes": scenes,
     }
     path = ROOT / "data" / "catalog" / f"{event}_gee.json"
     path.write_text(json.dumps(result, indent=1) + "\n", encoding="utf-8")

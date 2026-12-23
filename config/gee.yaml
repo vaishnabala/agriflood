@@ -1,0 +1,3 @@
+# A district observed (valid VV in both mosaics) on less than this share is reported as
+# "partially_observed", never as low flooding.
+min_observed_pct: 80

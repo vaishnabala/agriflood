@@ -29,6 +29,41 @@ def s1_mosaic(ee: Any, aoi: Any, dates: tuple[str, str], orbit: int | None = Non
     return col.median().clip(aoi)
 
 
+def scene_list(ee: Any, aoi: Any, dates: tuple[str, str]) -> Any:
+    """Server-side list of {date, orbit, direction} for the scenes the mosaic is built from."""
+    col = (
+        ee.ImageCollection(S1)
+        .filterBounds(aoi)
+        .filterDate(dates[0], ee.Date(dates[1]).advance(1, "day"))
+        .filter(ee.Filter.eq("instrumentMode", "IW"))
+        .filter(ee.Filter.listContains("transmitterReceiverPolarisation", "VV"))
+        .filter(ee.Filter.listContains("transmitterReceiverPolarisation", "VH"))
+    )
+    return col.toList(500).map(
+        lambda i: ee.Dictionary(
+            {
+                "id": ee.Image(i).id(),
+                "orbit": ee.Image(i).get("relativeOrbitNumber_start"),
+                "direction": ee.Image(i).get("orbitProperties_pass"),
+            }
+        )
+    )
+
+
+def observed_pct(ee: Any, before: Any, during: Any, districts: Any, scale: int = 100) -> Any:
+    """Percent of each district with a valid VV pixel in BOTH mosaics (``mask()`` is 0 where
+    the median had no scene)."""
+    both = before.select("VV").mask().And(during.select("VV").mask()).rename("observed")
+    return both.multiply(100).reduceRegions(
+        collection=districts, reducer=ee.Reducer.mean(), scale=scale, tileScale=4
+    )
+
+
+def status_for(observed: float, min_observed_pct: float) -> str:
+    """Coverage rule: below the cutoff a district is 'partially observed', never 'low flooding'."""
+    return "ok" if observed >= min_observed_pct else "partially_observed"
+
+
 def speckle(ee: Any, image: Any, radius_m: int = 30) -> Any:
     """Focal median. A simpler filter than the local pipeline's Lee (recorded as a difference)."""
     return image.focal_median(radius_m, "circle", "meters")

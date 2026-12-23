@@ -1,11 +1,77 @@
 {
  "event": "godavari_2022",
- "threshold_db": -12.699173766530427,
+ "threshold_db": -12.699173766530425,
+ "min_observed_pct": 80.0,
  "flooded_ha": {
   "East Godavari": 163.23849440543435,
-  "West Godavari": 26219.155768751985,
-  "Bhadradri": 56413.76949978254,
-  "Mulugu": 7895.142824969272,
-  "Jayashankar": 12086.663224816075
+  "West Godavari": 26219.15576874697,
+  "Bhadradri": 56413.76949978714,
+  "Mulugu": 7895.142824976137,
+  "Jayashankar": 12086.663224822776
+ },
+ "observed_pct": {
+  "East Godavari": 4.866430129144674,
+  "West Godavari": 65.32584886795686,
+  "Bhadradri": 99.53302397866516,
+  "Mulugu": 100,
+  "Jayashankar": 100
+ },
+ "status": {
+  "East Godavari": "partially_observed",
+  "West Godavari": "partially_observed",
+  "Bhadradri": "ok",
+  "Mulugu": "ok",
+  "Jayashankar": "ok"
+ },
+ "scenes": {
+  "pre_flood": [
+   {
+    "direction": "DESCENDING",
+    "id": "S1A_IW_GRDH_1SDV_20220702T003034_20220702T003059_043914_053E0E_A1D6",
+    "orbit": 92
+   },
+   {
+    "direction": "DESCENDING",
+    "id": "S1A_IW_GRDH_1SDV_20220702T003059_20220702T003124_043914_053E0E_00C3",
+    "orbit": 92
+   },
+   {
+    "direction": "DESCENDING",
+    "id": "S1A_IW_GRDH_1SDV_20220707T003840_20220707T003905_043987_05402E_1EF1",
+    "orbit": 165
+   }
+  ],
+  "flood": [
+   {
+    "direction": "DESCENDING",
+    "id": "S1A_IW_GRDH_1SDV_20220714T003035_20220714T003100_044089_054346_9B2C",
+    "orbit": 92
+   },
+   {
+    "direction": "DESCENDING",
+    "id": "S1A_IW_GRDH_1SDV_20220714T003100_20220714T003125_044089_054346_63A0",
+    "orbit": 92
+   },
+   {
+    "direction": "ASCENDING",
+    "id": "S1A_IW_GRDH_1SDV_20220716T124350_20220716T124419_044126_05445C_8156",
+    "orbit": 129
+   },
+   {
+    "direction": "ASCENDING",
+    "id": "S1A_IW_GRDH_1SDV_20220716T124419_20220716T124444_044126_05445C_E87B",
+    "orbit": 129
+   },
+   {
+    "direction": "ASCENDING",
+    "id": "S1A_IW_GRDH_1SDV_20220716T124444_20220716T124509_044126_05445C_3B25",
+    "orbit": 129
+   },
+   {
+    "direction": "DESCENDING",
+    "id": "S1A_IW_GRDH_1SDV_20220719T003841_20220719T003906_044162_054572_258A",
+    "orbit": 165
+   }
+  ]
  }
 }

@@ -43,3 +43,9 @@ def test_live_connection() -> None:
     except Exception as exc:
         pytest.skip(f"Earth Engine not available: {type(exc).__name__}")
     assert ee.Number(2).add(3).getInfo() == 5
+
+
+def test_status_rule_uses_the_cutoff() -> None:
+    assert gf.status_for(95.0, 80.0) == "ok"
+    assert gf.status_for(80.0, 80.0) == "ok"
+    assert gf.status_for(40.0, 80.0) == "partially_observed"
