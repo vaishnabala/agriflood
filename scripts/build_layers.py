@@ -158,7 +158,7 @@ def s2(event: str, pre: PreprocessConfig) -> None:
             )
             for r in recs
         }
-        feet = [to_crs(shape(i.geometry), "EPSG:4326", geobox.crs.to_string()) for i in items]
+        feet = [to_crs(shape(i.geometry), "EPSG:4326", str(geobox.crs)) for i in items]
         t0 = time.time()
 
         def read(w: Window, items: list[Any] = items, offset_of: dict[str, int] = offset_of) -> Any:
