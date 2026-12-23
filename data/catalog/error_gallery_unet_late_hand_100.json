@@ -1,0 +1,38 @@
+[
+ {
+  "chip": "Sri-Lanka_49764",
+  "iou": 0.01,
+  "false_pos_px": 0,
+  "false_neg_px": 2462
+ },
+ {
+  "chip": "India_624341",
+  "iou": 0.058,
+  "false_pos_px": 23,
+  "false_neg_px": 3035
+ },
+ {
+  "chip": "Sri-Lanka_63307",
+  "iou": 0.097,
+  "false_pos_px": 60,
+  "false_neg_px": 6323
+ },
+ {
+  "chip": "India_273873",
+  "iou": 0.11,
+  "false_pos_px": 791,
+  "false_neg_px": 4760
+ },
+ {
+  "chip": "India_79637",
+  "iou": 0.176,
+  "false_pos_px": 738,
+  "false_neg_px": 4128
+ },
+ {
+  "chip": "India_118868",
+  "iou": 0.182,
+  "false_pos_px": 861,
+  "false_neg_px": 8586
+ }
+]

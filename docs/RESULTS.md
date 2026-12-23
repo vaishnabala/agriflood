@@ -133,3 +133,13 @@ maps probably over-detect. Candidate causes, none tested: WorldCover "cropland" 
 seasonal floodplain fields that are wet in the monsoon even without a flood; the Assam pre-flood scene (4 June) may
 already be partly wet; the Otsu threshold is scene-wide; the permanent-water mask (JRC occurrence >= 80%) leaves
 seasonal water in. The numbers here are therefore **upper bounds on inundated cropland, not damage estimates**.
+
+## 8. Error gallery
+
+`docs/assets/error_gallery_unet_late_hand_100.png` shows the six worst test chips (late-fusion U-Net, chips with
+at least 2,000 water pixels). Read from the image, not from a labelled error taxonomy:
+* Thin rivers a few pixels wide are missed (Sri-Lanka_49764, India_624341): the largest error is false negatives.
+* In steep terrain with layover and radar shadow (India_273873) the model marks a shadowed corner as water and
+  misses the real river.
+* Coastal chip (India_118868): the model labels the sea, which lies outside the labelled area.
+* Chips with many small ponds (India_79637) are partly recovered.
