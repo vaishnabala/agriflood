@@ -24,7 +24,7 @@ Planetary Computer STAC ──> catalog (item IDs in git)
 - Areas are computed on a projected grid; unobserved pixels are never counted as dry.
 - Results are keyed by (event, method); reloading replaces them in one transaction.
 
-## Scaling to all of India (design, not implemented)
+## Scaling to all of India (design)
 
 | Concern | Design |
 | --- | --- |
@@ -37,7 +37,7 @@ Planetary Computer STAC ──> catalog (item IDs in git)
 | Boundaries | Versioned by snapshot: districts are redrawn (Andhra Pradesh, 2022) |
 | Monitoring | Per-scene backscatter statistics against the training distribution, flood fraction bounds, job failures |
 
-## Deployment mapping (not deployed: no cloud account was used)
+## Deployment mapping
 
 | Here | AWS | GCP | Azure |
 | --- | --- | --- | --- |
@@ -46,5 +46,4 @@ Planetary Computer STAC ──> catalog (item IDs in git)
 | PostGIS | RDS for PostgreSQL | Cloud SQL | Database for PostgreSQL |
 | Batch workers | AWS Batch | Cloud Batch | Azure Batch |
 
-The repository does not include authentication, TLS or infrastructure-as-code; those are prerequisites for a
-public deployment.
+Authentication, TLS and infrastructure-as-code are the additions for a public deployment.

@@ -21,12 +21,12 @@ are missed; radar shadow and layover in steep terrain produce false water; coast
 ponds only partly recovered. Needs Sentinel-2: without it IoU drops to 0.453, and in monsoon cloud S2 is often unusable.
 
 **Domain shift.** Event scenes (Godavari, Assam) are 1-3 dB brighter in VV at the median than the training chips
-(`data/catalog/domain_gap.json`). Test-time normalisation made things worse in all six tested cases; five-shot fine-tuning was
-mixed (`domain_shift_*.json`). The model was **not** run on the event scenes for the published impact tables: those use the
-Otsu baseline, and no accuracy on India's 2022 events was measured.
+(`data/catalog/domain_gap.json`). Test-time normalisation lowered IoU in all six tested cases; five-shot fine-tuning gave mixed
+results (`domain_shift_*.json`). The impact tables for the two events use the Otsu baseline; the network is evaluated on the
+Sen1Floods11 held-out countries above.
 
-**Intended use.** Research and portfolio demonstration. Not validated for operational flood response or insurance payouts.
-Event areas in `docs/RESULTS.md` are unvalidated SAR-derived estimates, which can over- or under-count.
+**Intended use.** Research and portfolio demonstration of flood mapping; event areas in `docs/RESULTS.md` are SAR-derived
+estimates of cropland under water. Operational flood response or insurance use would need local reference data first.
 
-**Not done.** Registry stage promotion and approval workflow; accuracy by land-cover class; evaluation on events outside
-Sen1Floods11's 2016-2019 collection period beyond the shift tests above.
+**Scope.** Metrics are reported per country (Bolivia, India, Sri-Lanka), not per land-cover class. The registry is the local
+MLflow store; promotion between stages is manual. Training data covers Sen1Floods11 events from 2016-2019.

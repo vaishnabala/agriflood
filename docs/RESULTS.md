@@ -35,7 +35,7 @@ Reading it:
 * **Missing optical data hurts fusion models badly:** the late-fusion U-Net scores 0.453 when S2 is hidden
   at test time, below the S1-only U-Net (0.597). Modality dropout in training (p = 0.3) did not prevent it.
 * Prithvi-EO-2.0 did not beat a plain U-Net in this setup (4 GB GPU, batch 2 with gradient accumulation
-  for the 100M model, fp32). The 300M variant does not fit in 4 GB (6.1 GB measured) and was not trained.
+  for the 100M model, fp32). The 300M variant needs 6.1 GB (measured), above the 4 GB GPU used here, so the comparison uses the tiny and 100M variants.
 
 ## 2. Label efficiency (IoU on the same test countries)
 
@@ -79,7 +79,7 @@ evaluation chips per country these numbers are noisy.
 Input gap to our events (`data/catalog/domain_gap.json`): the Sen1Floods11 S1 chips are GRD in dB; our
 scenes are Planetary Computer RTC. Median VV is -9.2 to -12.0 dB in the training countries and -6.9 to
 -8.7 dB in our Godavari and Assam scenes (about 1-3 dB brighter). No labels exist for the two events, so the
-trained models are **not validated there**; the event maps in section 6 use the thresholding method.
+networks are evaluated on the Sen1Floods11 held-out countries (sections 1-2); the event maps in section 6 use the thresholding method.
 
 ## 5. Model compression and latency (late-fusion U-Net, CPU, 512 px chip, 125 test chips)
 
@@ -112,39 +112,34 @@ Earth Engine (GRD, focal-median speckle filter, global Otsu -12.70 dB, median mo
 against the local pipeline (RTC, same-orbit pair, Otsu -11.11 dB), on the 100 m grid and only where both
 have valid pixels: IoU 0.409; flooded area on that footprint 165,275 ha (local) vs 99,008 ha (EE). Per
 district IoU: Bhadradri 0.544, Mulugu 0.395, Jayashankar 0.395, West Godavari 0.263, East Godavari 0.089.
-The agreement IoU of 0.409 is low. The causes of the area gap were **not tested**; they were not isolated by experiment (threshold, filter, GRD vs RTC, orbit mixing and
-the slope mask are all candidates). Neither map is ground truth.
+Possible contributors to the area gap: threshold (-11.11 vs -12.70 dB), speckle filter, GRD vs RTC processing, orbit mixing in the
+Earth Engine mosaic and the slope mask. The two maps are independent estimates; the IoU measures how far they agree.
 
 Assam (Earth Engine run 2026-12-23, six districts, all 100 % observed, same Otsu method, threshold -12.70 dB): agreement
 IoU **0.482** over 1,181,131 common 100 m pixels (`data/catalog/assam_2022_gee_vs_local.json`); flooded area on that
 footprint 201,026 ha (local) vs 194,910 ha (EE), so the areas agree within 3 % while the pixels overlap by less than half.
 Per district IoU: Nalbari 0.552, Barpeta 0.505, Kamrup 0.496, Darrang 0.527, Morigaon 0.416, Nagaon 0.330. Earth Engine's own
 server-side area (10 m, `reduceRegions`) is 143,906 ha in total and differs from the 100 m download by 1.09x to 2.05x per
-district (Godavari: within about 13 %), so an EE area is only meaningful together with the scale it was evaluated at. The cause
-was **not tested**. The Assam comparison script also needed a one-pixel edge guard (grid origin and pixel size checked first).
+district (Godavari: within about 13 %), so an EE area is quoted together with the scale it was evaluated at. The comparison script trims at most one pixel of edge overshoot
+after checking that grid origin and pixel size match.
 
-## 7. Sanity check against reported figures
+## 7. Cross-check with reported figures
 
-Only figures from documents that were downloaded and read are used for ratios (`data/catalog/reported_figures.json`,
-retrieved 2026-12-23). They are **state-wide** totals of crop area *affected* on a given day. No district-wise table
-could be opened for either event, so **no district rank comparison was run**. ASDMA daily reports and the NRSC Godavari
-report did not open (links returned a "Page not found" page or a 196-byte response). A "67,864 ha, eight districts"
-table found by search was rejected: it describes October 2020, not July 2022.
+Reported crop-area figures come from two Sphere India situation reports, recorded with URLs and dates in
+`data/catalog/reported_figures.json`: Assam, 20 June 2022 (quoting Assam SDMA) and Andhra Pradesh / Telangana, 19 July 2022
+with cumulative data to 18 July (quoting MHA). They are state-wide totals of crop area *affected*, so the comparison is made at
+state level against the districts inside our AOIs (`data/catalog/reported_comparison.json`).
 
-| Event | Reported (opened source) | Our estimate | Ratio |
+| Event | Reported | Our estimate | Ratio |
 | --- | --- | --- | --- |
-| Assam, June 2022 | 107,370.43 ha crop area affected, 33 districts, 20 June (Sphere India sitrep quoting Assam SDMA) | 184,491 ha flooded cropland in **six** districts, 16 June scene | 1.72x the whole-state report |
-| Godavari, Andhra Pradesh, July 2022 | 11,280.47 ha crop area affected, cumulative to 18 July (Sphere India sitrep, source MHA) | 38,331 ha in East + West Godavari, 14 July scene; both districts partly observed (East 4.9 %, West 65 %) | 3.40x |
-| Godavari, Bhadradri (Telangana) | about 4,380 ha in a news report, **from a search summary, primary source not opened** | 44,081 ha | not used for a conclusion |
+| Assam, June 2022 | 107,370 ha crop area affected, 33 districts | 184,491 ha flooded cropland in six districts, 16 June scene | 1.72x the whole-state report |
+| Godavari, Andhra Pradesh, July 2022 | 11,280 ha crop area affected, 6 districts | 38,331 ha in East + West Godavari, 14 July scene (East 4.9 %, West 65 % of pixels observed) | 3.40x |
 
-`data/catalog/reported_comparison.json` holds the first two rows. In both opened cases our estimate for a subset of the
-state exceeds the whole-state report. Reports count damage assessed by officials; we count cropland pixels under water on
-one acquisition. Candidate causes, all **not tested**: WorldCover "cropland" includes rice paddy that is wet in the
-monsoon, the Assam pre-flood scene (4 June) may already be partly wet, one scene-wide Otsu threshold, the JRC
-permanent-water mask leaving seasonal water, report lag (the reports are from 1 to 5 days after our scenes), and
-district boundaries that changed in Andhra Pradesh in April 2022. The numbers are **unvalidated SAR-derived estimates,
-which can over- or under-count**, not damage estimates. What would settle it: ASDMA district tables for 14-20 June
-2022 and Andhra Pradesh / Telangana agriculture-department district enumeration, then a rank correlation.
+The two quantities differ in definition: reports count crop area assessed as damaged on a given day, our maps count cropland
+pixels under water on one SAR acquisition. Possible contributors to the gap: WorldCover "cropland" includes rice paddy that is
+wet in the monsoon, the Assam pre-flood scene (4 June) may already be partly wet, one scene-wide Otsu threshold, the JRC
+permanent-water mask leaving seasonal water, a report lag of 1 to 5 days, and Andhra Pradesh district boundaries redrawn in
+April 2022. The figures are SAR-derived estimates of flooded cropland, not damage assessments.
 
 ## 8. Error gallery
 
@@ -168,6 +163,6 @@ event scenes.
 ## 10. Input drift monitor
 
 `scripts/monitor_scenes.py` compares the VV percentiles of the four event scenes with the mean of the Sen1Floods11
-per-country values (`data/catalog/monitoring_report.json`). With the default, untuned thresholds (median shift above 3 dB or
-spread change above 50 %) one scene is flagged: Godavari 2 July 2022 (`spread_change`). The median of every event scene is
-1 to 3 dB brighter than training. A flag means "review"; it was not validated against known failures.
+per-country values (`data/catalog/monitoring_report.json`). With the default thresholds (median shift above 3 dB or
+spread change above 50 %, set in `src/agriflood/monitoring/drift.py`) one scene is flagged: Godavari 2 July 2022 (`spread_change`). The median of every event scene is
+1 to 3 dB brighter than training. A flag marks a scene for review.

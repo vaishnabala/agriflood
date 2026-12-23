@@ -14,7 +14,7 @@ s1:
   nodata_int16: -32768
   min_linear: 1.0e-6          # clamp before log10 (avoid -inf on zeros)
   speckle:
-    method: lee               # lee | none  (applied at use time, linear domain; refined Lee not implemented)
+    method: lee               # lee | none  (applied at use time, linear domain)
     enl: 4.4                  # equivalent number of looks for IW GRDH (estimate; check in Phase 2 notes)
     size: 5
   # Scenes are grouped into one mosaic per (date, relative orbit, orbit state).

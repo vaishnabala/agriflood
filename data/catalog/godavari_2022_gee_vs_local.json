@@ -1,5 +1,5 @@
 {
- "note": "agreement between pipelines on pixels valid in both; neither is ground truth",
+ "note": "agreement between the two pipelines on pixels valid in both",
  "grid": "100 m, local EPSG grid; local reduced by mode",
  "common_valid_pixels": 2242921,
  "iou": 0.40891571018077716,

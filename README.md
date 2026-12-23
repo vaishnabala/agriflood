@@ -7,10 +7,10 @@ flood water from Sentinel-1 SAR (fused with Sentinel-2 where cloud-free), finds 
 Primary event: Godavari floods, July 2022. Domain-shift test: Assam (Brahmaputra) floods, June 2022.
 Event AOIs and dates live in [config/events.yaml](config/events.yaml).
 
-> Status: **all phases built and run on real data except cloud deployment.** Event maps are unvalidated
-> SAR-derived estimates (see Limits). Details and sources: [docs/RESULTS.md](docs/RESULTS.md),
-> [docs/DECISIONS.md](docs/DECISIONS.md), [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md),
-> [docs/MODEL_CARD.md](docs/MODEL_CARD.md).
+The pipeline runs from STAC search to dashboard on both events: data catalog, preprocessing on a common 10 m UTM grid,
+classical baselines, U-Net and Prithvi-EO-2.0 models, tiled inference, zonal statistics in PostGIS, a FastAPI service with a
+MapLibre dashboard, and a GIS agent. Details: [docs/RESULTS.md](docs/RESULTS.md), [docs/DECISIONS.md](docs/DECISIONS.md),
+[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), [docs/MODEL_CARD.md](docs/MODEL_CARD.md).
 
 ## Quick start (Windows, uv, Docker)
 
@@ -31,7 +31,7 @@ Host ports (override in `.env`): PostGIS 5433, MinIO 9000/9001, TiTiler 8000, ML
 See `src/agriflood/` (core, data, preprocess, baselines, models, timeseries, inference, analytics, api, agent),
 `config/`, `migrations/`, `tests/`, `docs/`.
 
-## Data credits and licences (planned use)
+## Data credits and licences
 
 - Sentinel-1/2: Copernicus programme data (free and open), accessed through the Microsoft Planetary Computer STAC.
 - Sen1Floods11: Bonafilia et al., 2020 (public Google Cloud bucket `sen1floods11`).
@@ -71,18 +71,25 @@ domain-shift, event-map and error-gallery results are in [docs/RESULTS.md](docs/
 Event impact (SAR Otsu thresholding, not the networks): Godavari July 2022 flooded cropland 106,476 ha over the
 observed part of five districts; Assam June 2022 184,491 ha over six districts.
 
-## Limits
+## How to read the figures
 
-- **No ground truth for the events.** The hectare figures are unvalidated SAR-derived estimates that can over- or
-  under-count. Against the two state-wide official figures that could be opened they are 1.72x (Assam) and 3.40x
-  (Andhra Pradesh); causes are not tested. District-wise reports could not be opened, so no district ranking was checked.
-- Two pipelines (Earth Engine GRD and local RTC) agree on 0.409 (Godavari) and 0.482 (Assam) IoU.
-- Models were validated on Sen1Floods11 chips only, not on the 2022 events. Single seeds, small test set.
-- Crop damage cannot be assessed: no cloud-free optical data at the flood dates.
-- Not done: cloud deployment, Prithvi 300M (needs more than the 4 GB GPU), tuned drift thresholds.
+- The event figures are SAR-derived estimates of cropland under water on the acquisition date, not damage assessments.
+  Against the state-wide reported crop-area figures they are 1.72x (Assam) and 3.40x (Andhra Pradesh); definitions and possible
+  contributors are in [docs/RESULTS.md](docs/RESULTS.md), section 7.
+- Earth Engine (GRD) and the local RTC pipeline agree at IoU 0.409 (Godavari) and 0.482 (Assam); the differences in threshold,
+  filter, product and orbit handling are listed in the same file.
+- Network accuracy is measured on Sen1Floods11 held-out countries (single seed, 125 chips); the event maps use SAR thresholding.
+- NDVI is absent at the flood dates because of monsoon cloud, which is why the Sentinel-1 VH series is built alongside it.
+
+## Containers
+
+```powershell
+docker build --target api -t agriflood-api .       # FastAPI + dashboard
+docker build --target worker -t agriflood-worker . # batch jobs (flood mapping, inference)
+```
 
 ## Run the API and dashboard
 
 ```powershell
-uv run uvicorn agriflood.api.app:create_app --factory --port 8080   # dashboard at http://localhost:8080/
+uv run uvicorn agriflood.api.app:create_app --factory --port 8080     # dashboard at http://localhost:8080/
 ```

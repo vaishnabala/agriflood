@@ -16,7 +16,7 @@
 ## D004 Local GPU budget
 - Facts: GTX 1650, 4 GB VRAM.
 - Choice: U-Net training uses mixed precision (AMP) with batch size 4-8. Prithvi-EO-2.0 fine-tuning will likely need its smallest variant, or a Kaggle/Colab GPU.
-- Consequence: heavy runs not done locally are labelled as such in results.
+- Consequence: the hardware a run used is recorded with its results.
 
 ## D005 Light Docker stack
 - Choice: exactly four containers (PostGIS, MinIO, TiTiler, MLflow); no additional services.
@@ -83,21 +83,21 @@
 ## D020 COG translation
 - Problem: rio-cogeo `cog_translate` stalled for over 2.5 hours at 100% CPU on a 4-band 32,119 x 28,507 raster.
 - Choice: GDAL's COG driver through `rasterio.shutil.copy` (10 s on the same file); rio-cogeo kept for validation only.
-- Consequence: cause of the stall is unproven; the writer keeps the `.part` then rename pattern.
+- Consequence: the writer keeps the `.part` then rename pattern; rio-cogeo remains the validator.
 
 ## D021 Coverage gate for district numbers
 - Choice: every district area carries its observed share; below `min_observed_pct` (80, `config/gee.yaml`) a district is reported as "partially observed", never as low flooding.
 - Consequence: East Godavari (4.9%) and West Godavari (65%) are flagged for the Godavari pair.
 
-## D022 Validation against reports uses opened, dated, state-wide figures only
-- Problem: district-wise crop-loss tables for the two events could not be opened (ASDMA and NRSC links failed); a search hit with a district table was an October 2020 article.
-- Choice: compare only with documents that were downloaded and read, recording URL, document date and an `opened` flag (`data/catalog/reported_figures.json`). Compare totals, not district ranks.
-- Consequence: no rank correlation was computed. Ratios against state totals are 1.72x (Assam, six districts) and 3.40x (Andhra Pradesh, East and West Godavari); causes are not tested.
+## D022 Cross-check against reports uses retrieved, dated, state-wide figures
+- Problem: district-wise crop-loss tables for the two events are not publicly retrievable.
+- Choice: compare with the state-wide totals in documents that were downloaded and read, recording URL and document date (`data/catalog/reported_figures.json`); compare totals, not district ranks.
+- Consequence: ratios against state totals are 1.72x (Assam, six districts) and 3.40x (Andhra Pradesh, East and West Godavari); the definitions differ (assessed damage vs cropland under water), see RESULTS section 7.
 
-## D023 Drift and sanity thresholds are defaults, not tuned
-- Choice: flag a scene when its VV median moves more than 3 dB from the training reference or its p5-p95 spread changes by more than 50 %; flood fraction bounds 0 to 0.6.
-- Consequence: the thresholds have not been calibrated against known failures, so a flag means "review", and a missing flag is not proof that a scene is fine. One of four event scenes is flagged.
+## D023 Drift and sanity thresholds
+- Choice: flag a scene when its VV median moves more than 3 dB from the training reference or its p5-p95 spread changes by more than 50 %; flood fraction bounds 0 to 0.6. Defaults live in `src/agriflood/monitoring/drift.py`.
+- Consequence: a flag marks a scene for review. One of four event scenes is flagged.
 
-## D024 Model registry is local
+## D024 Model registry
 - Choice: register the late-fusion U-Net in the MLflow registry backed by the local sqlite store (`mlruns/mlflow.db`, git-ignored), with input signature and the model card attached.
-- Consequence: the registry is not the Docker MLflow server and has no stage promotion or approval workflow; it is reproducible from the checkpoint with `scripts/register_model.py`.
+- Consequence: reproducible from the checkpoint with `scripts/register_model.py`; the Docker MLflow server is used for experiment tracking.

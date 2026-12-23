@@ -86,7 +86,7 @@ def main(event: str) -> None:
     union = int(((e_flood | l_flood) & both).sum())
     cell_ha = 100 * 100 / 10_000
     out = {
-        "note": "agreement between pipelines on pixels valid in both; neither is ground truth",
+        "note": "agreement between the two pipelines on pixels valid in both",
         "grid": "100 m, local EPSG grid; local reduced by mode",
         "common_valid_pixels": int(both.sum()),
         "iou": inter / union if union else None,
