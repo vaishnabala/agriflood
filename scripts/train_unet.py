@@ -75,7 +75,11 @@ def seed_all(seed: int) -> None:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--model", required=True, choices=["s1", "s2", "early", "late"])
+    ap.add_argument(
+        "--model",
+        required=True,
+        choices=["s1", "s2", "early", "late", "prithvi_tiny", "prithvi_100"],
+    )
     ap.add_argument("--labels", default="hand", choices=[*LABEL_PRODUCTS, "both"])
     ap.add_argument("--fraction", type=float, default=1.0)
     ap.add_argument("--epochs", type=int)
@@ -105,18 +109,32 @@ def main() -> None:
     else:
         tr_x, tr_y = load(train_chips, LABEL_PRODUCTS[args.labels])
     norm: Norm = compute_norm(tr_x)
-    train = ChipDataset(tr_x, tr_y, norm, crop=cfg["data"]["crop"], seed=seed)
+    is_prithvi = args.model.startswith("prithvi")
+    crop = 224 if is_prithvi else cfg["data"]["crop"]  # Prithvi is built for 224 x 224 inputs
+    train = ChipDataset(tr_x, tr_y, norm, crop=crop, seed=seed)
     evalsets = {s: ChipDataset(*load(splits[s], "LabelHand"), norm) for s in ("valid", "test")}
     loader = DataLoader(
         train, batch_size=tc["batch_size"], shuffle=True, drop_last=len(train) > tc["batch_size"],
         num_workers=tc["num_workers"],
     )  # fmt: skip
-    model = FloodNet(
-        args.model, len(bands), cfg["model"]["encoder"], cfg["model"]["pretrained"]
-    ).to(device)
-    opt = torch.optim.AdamW(model.parameters(), lr=tc["lr"], weight_decay=tc["weight_decay"])
+    if is_prithvi:
+        from agriflood.models.prithvi import PrithviSeg
+
+        model: Any = PrithviSeg(args.model).to(device)
+        groups = [  # pretrained encoder learns slowly, the new head quickly
+            {"params": model.backbone.parameters(), "lr": tc["lr"] * tc["backbone_lr_scale"]},
+            {"params": model.head.parameters(), "lr": tc["lr"]},
+        ]
+        opt = torch.optim.AdamW(groups, weight_decay=tc["weight_decay"])
+    else:
+        model = FloodNet(
+            args.model, len(bands), cfg["model"]["encoder"], cfg["model"]["pretrained"]
+        ).to(device)
+        opt = torch.optim.AdamW(model.parameters(), lr=tc["lr"], weight_decay=tc["weight_decay"])
     steps = math.ceil(len(loader) / tc["accumulate"]) * epochs
-    sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=tc["lr"], total_steps=steps)
+    sched = torch.optim.lr_scheduler.OneCycleLR(
+        opt, max_lr=[g["lr"] for g in opt.param_groups], total_steps=steps
+    )
     amp = bool(tc["amp"]) and device == "cuda"
     scaler = torch.amp.GradScaler(device, enabled=amp)
     loss_fn = LOSSES[tc["loss"]]

@@ -21,6 +21,7 @@ train:
   # fp16 autocast gives all-NaN output with cuDNN on this GTX 1650 (measured 2026-12-23); fp32 at
   # batch 8 peaks at ~0.9 GB, so AMP is not needed here. Turn on for other GPUs after a NaN check.
   amp: false
+  backbone_lr_scale: 0.1    # Prithvi: pretrained encoder lr = lr x this
   num_workers: 0            # Windows: chips are preloaded in RAM, workers add only overhead
   loss: dice_bce            # dice_bce | focal
   s2_dropout: 0.3           # probability of hiding S2 (clouds) for fusion models
