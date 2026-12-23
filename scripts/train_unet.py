@@ -83,10 +83,18 @@ def main() -> None:
     ap.add_argument("--labels", default="hand", choices=[*LABEL_PRODUCTS, "both"])
     ap.add_argument("--fraction", type=float, default=1.0)
     ap.add_argument("--epochs", type=int)
+    ap.add_argument("--batch-size", type=int)
+    ap.add_argument("--accumulate", type=int)
     ap.add_argument("--name")
     args = ap.parse_args()
     cfg: dict[str, Any] = yaml.safe_load((ROOT / "config" / "train.yaml").read_text("utf-8"))
     tc, seed = cfg["train"], cfg["seed"]
+    tc = {
+        **tc,
+        **{
+            k: v for k, v in (("batch_size", args.batch_size), ("accumulate", args.accumulate)) if v
+        },
+    }
     epochs = args.epochs or tc["epochs"]
     name = args.name or f"unet_{args.model}_{args.labels}_{int(100 * args.fraction)}"
     seed_all(seed)
