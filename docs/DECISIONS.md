@@ -74,3 +74,17 @@
 
 ## D018 Dependency groups
 - Choice: ML packages in a default `ml` group so the API image can be built without them.
+
+## D019 Training precision (supersedes the AMP part of D004)
+- Problem: fp16 autocast produced all-NaN output with cuDNN on this GTX 1650 (also with random weights; fine with cuDNN off).
+- Choice: train in fp32; loss computed in fp32. fp32 at batch 8 and 256 px peaks at 929 MB, so AMP is not needed here.
+- Consequence: `train.amp: false`; enable AMP on other GPUs only after a NaN check.
+
+## D020 COG translation
+- Problem: rio-cogeo `cog_translate` stalled for over 2.5 hours at 100% CPU on a 4-band 32,119 x 28,507 raster.
+- Choice: GDAL's COG driver through `rasterio.shutil.copy` (10 s on the same file); rio-cogeo kept for validation only.
+- Consequence: cause of the stall is unproven; the writer keeps the `.part` then rename pattern.
+
+## D021 Coverage gate for district numbers
+- Choice: every district area carries its observed share; below `min_observed_pct` (80, `config/gee.yaml`) a district is reported as "partially observed", never as low flooding.
+- Consequence: East Godavari (4.9%) and West Godavari (65%) are flagged for the Godavari pair.
