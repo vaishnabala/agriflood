@@ -74,6 +74,7 @@ observed part of five districts; Assam June 2022 184,491 ha over six districts.
 ## How to read the figures
 
 - The event figures are SAR-derived estimates of cropland under water on the acquisition date, not damage assessments.
+  They have no ground-truth validation: no labelled reference exists for either event.
   Against the state-wide reported crop-area figures they are 1.72x (Assam) and 3.40x (Andhra Pradesh); definitions and possible
   contributors are in [docs/RESULTS.md](docs/RESULTS.md), section 7.
 - Earth Engine (GRD) and the local RTC pipeline agree at IoU 0.409 (Godavari) and 0.482 (Assam); the differences in threshold,
