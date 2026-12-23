@@ -1,0 +1,46 @@
+{
+ "note": "agreement between pipelines on pixels valid in both; neither is ground truth",
+ "grid": "100 m, local EPSG grid; local reduced by mode",
+ "common_valid_pixels": 1181131,
+ "iou": 0.48226793703086684,
+ "local_flood_ha_common": 201026.0,
+ "gee_flood_ha_common": 194910.0,
+ "per_district": {
+  "Barpeta": {
+   "common_valid_ha": 234917.0,
+   "local_ha": 59484.0,
+   "gee_ha": 50783.0,
+   "iou": 0.5049817109788721
+  },
+  "Nalbari": {
+   "common_valid_ha": 105215.0,
+   "local_ha": 30372.0,
+   "gee_ha": 24749.0,
+   "iou": 0.5521358375806042
+  },
+  "Nagaon": {
+   "common_valid_ha": 232977.0,
+   "local_ha": 16954.0,
+   "gee_ha": 27656.0,
+   "iou": 0.32985541809509616
+  },
+  "Morigaon": {
+   "common_valid_ha": 150483.0,
+   "local_ha": 14759.0,
+   "gee_ha": 20246.0,
+   "iou": 0.41611715684291434
+  },
+  "Kamrup": {
+   "common_valid_ha": 293567.0,
+   "local_ha": 47763.0,
+   "gee_ha": 42382.0,
+   "iou": 0.4959342847660139
+  },
+  "Darrang": {
+   "common_valid_ha": 163972.0,
+   "local_ha": 31694.0,
+   "gee_ha": 29094.0,
+   "iou": 0.5269530268776689
+  }
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "event": "assam_2022",
+ "threshold_db": -12.699054672410194,
+ "min_observed_pct": 80.0,
+ "flooded_ha": {
+  "Barpeta": 33716.31693124133,
+  "Nalbari": 22802.758901132835,
+  "Nagaon": 20343.010296464643,
+  "Morigaon": 9855.392505217342,
+  "Kamrup": 31352.61327285439,
+  "Darrang": 25836.01013157853
+ },
+ "observed_pct": {
+  "Barpeta": 100,
+  "Nalbari": 100,
+  "Nagaon": 100,
+  "Morigaon": 100,
+  "Kamrup": 100,
+  "Darrang": 100
+ },
+ "status": {
+  "Barpeta": "ok",
+  "Nalbari": "ok",
+  "Nagaon": "ok",
+  "Morigaon": "ok",
+  "Kamrup": "ok",
+  "Darrang": "ok"
+ },
+ "scenes": {
+  "pre_flood": [
+   {
+    "direction": "ASCENDING",
+    "id": "S1A_IW_GRDH_1SDV_20220604T115709_20220604T115734_043513_053205_FD80",
+    "orbit": 41
+   },
+   {
+    "direction": "DESCENDING",
+    "id": "S1A_IW_GRDH_1SDV_20220606T234717_20220606T234742_043549_05332B_1A73",
+    "orbit": 77
+   },
+   {
+    "direction": "ASCENDING",
+    "id": "S1A_IW_GRDH_1SDV_20220609T120526_20220609T120551_043586_053436_7CC2",
+    "orbit": 114
+   }
+  ],
+  "flood": [
+   {
+    "direction": "ASCENDING",
+    "id": "S1A_IW_GRDH_1SDV_20220616T115710_20220616T115735_043688_05373A_2FBB",
+    "orbit": 41
+   },
+   {
+    "direction": "DESCENDING",
+    "id": "S1A_IW_GRDH_1SDV_20220618T234718_20220618T234743_043724_05385D_5902",
+    "orbit": 77
+   },
+   {
+    "direction": "ASCENDING",
+    "id": "S1A_IW_GRDH_1SDV_20220621T120527_20220621T120552_043761_053978_E987",
+    "orbit": 114
+   },
+   {
+    "direction": "ASCENDING",
+    "id": "S1A_IW_GRDH_1SDV_20220623T114903_20220623T114928_043790_053A4D_E656",
+    "orbit": 143
+   },
+   {
+    "direction": "DESCENDING",
+    "id": "S1A_IW_GRDH_1SDV_20220623T235511_20220623T235536_043797_053A82_856A",
+    "orbit": 150
+   },
+   {
+    "direction": "DESCENDING",
+    "id": "S1A_IW_GRDH_1SDV_20220623T235536_20220623T235601_043797_053A82_222E",
+    "orbit": 150
+   }
+  ]
+ }
+}

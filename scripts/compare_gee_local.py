@@ -67,7 +67,16 @@ def main(event: str) -> None:
         blob = z.read(z.namelist()[0])
     with rasterio.MemoryFile(blob) as mf, mf.open() as ds:
         a = ds.read()
-        assert (ds.height, ds.width) == (h, w), (ds.height, ds.width, h, w)
+        # EE can round the right/bottom edge up by one pixel when the region edge sits on a pixel
+        # boundary. Trim at most one pixel, and only if the origin and pixel size match exactly.
+        t_ee = ds.transform
+        aligned = (
+            abs(t_ee.c - tr.c) < 1e-6 and abs(t_ee.f - tr.f) < 1e-6
+            and abs(t_ee.a - tr.a) < 1e-9 and abs(t_ee.e - tr.e) < 1e-9
+        )  # fmt: skip
+        assert aligned, (t_ee, tr)
+        assert 0 <= ds.height - h <= 1 and 0 <= ds.width - w <= 1, (ds.height, ds.width, h, w)
+        a = a[:, :h, :w]
     e_flood, e_valid = a[0] == 1, a[1] == 1
     l_flood, l_valid = local == 1, local != 255
     inside = rasterize([(g, 1) for g in sel.geometry.to_crs(crs)], (h, w), transform=tr,
